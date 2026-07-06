@@ -1,0 +1,10 @@
+{
+  "idf.pythonInstallPath": "C:\\Espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[c]": {
+    "editor.defaultFormatter": "ms-vscode.cpptools"
+  },
+  "idf.currentSetup": "C:/Espressif/frameworks/esp-idf-v5.4.3/",
+  "idf.flashType": "JTAG"
+}

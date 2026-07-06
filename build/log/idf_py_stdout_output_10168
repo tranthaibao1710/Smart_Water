@@ -1,0 +1,1186 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FA�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=3309ch (209052) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=000430c4 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=000470b8 vaddr=40080000 size=08f60h ( 36704) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a5158h (676184) map[0m
+[0;32mI (413) esp_image: segment 4: paddr=000f5180 vaddr=40088f60 size=10020h ( 65568) load[0m
+[0;32mI (438) esp_image: segment 5: paddr=001051a8 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (450) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (461) cpu_start: Multicore app[0m
+[0;32mI (469) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (470) app_init: Project name:     iot[0m
+[0;32mI (473) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 27 2026 18:36:26[0m
+[0;32mI (481) app_init: ELF file SHA256:  d7d51382f...[0m
+[0;32mI (486) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (491) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (503) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (509) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8778 len 00027888 (158 KiB): DRAM[0m
+[0;32mI (519) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (524) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (530) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (537) spi_flash: detected chip: generic[0m
+[0;32mI (539) spi_flash: flash io: dio[0m
+[0;33mW (542) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (554) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (565) main_task: Started on CPU0[0m
+[0;32mI (575) main_task: Calling app_main()[0m
+[0;32mI (605) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (605) WIFI_PORTAL: Dang ket noi WiFi SSID: ipx[0m
+[0;32mI (615) wifi:wifi driver task: 3ffc11b4, prio:23, stack:6656, core=0[0m
+[0;32mI (635) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (635) wifi:wifi certification version: v7.0[0m
+[0;32mI (635) wifi:config NVS flash: enabled[0m
+[0;32mI (635) wifi:config nano formatting: disabled[0m
+[0;32mI (635) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (645) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (645) wifi:Init management short buffer num: 32[0m
+[0;32mI (645) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (655) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (655) wifi:Init static rx buffer num: 10[0m
+[0;32mI (665) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (665) wifi_init: rx ba win: 6[0m
+[0;32mI (665) wifi_init: accept mbox: 6[0m
+[0;32mI (675) wifi_init: tcpip mbox: 32[0m
+[0;32mI (675) wifi_init: udp mbox: 6[0m
+[0;32mI (675) wifi_init: tcp mbox: 6[0m
+[0;32mI (675) wifi_init: tcp tx win: 5760[0m
+[0;32mI (685) wifi_init: tcp rx win: 5760[0m
+[0;32mI (685) wifi_init: tcp mss: 1440[0m
+[0;32mI (685) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (695) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (695) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (705) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (785) wifi:mode : sta (78:1c:3c:b7:7e:c0)[0m
+[0;32mI (785) wifi:enable tsf[0m
+[0;32mI (805) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (805) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1545) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1545) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1555) WATER_CTRL: Dang khoi tao LCD I2C addr=0x27 SDA=21 SCL=22[0m
+[0;32mI (1645) WATER_CTRL: Da gui chuoi khoi dong len LCD: Water Ctrl Init[0m
+[0;32mI (1645) gpio: GPIO[32]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1645) gpio: GPIO[33]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1655) PH: raw=3210.3 voltage=2.587 V[0m
+[0;32mI (2115) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2125) wifi:Association refused temporarily time 196, comeback time 296 (TUs)[0m
+[0;32mI (2285) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (2285) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (2425) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (3735) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3745) PH: raw=3190.8 voltage=2.571 V[0m
+[1;31mE (3755) wifi:Association refused too many times, max allowed 1[0m
+[0;32mI (3755) wifi:state: assoc -> init (0xd010)[0m
+[0;32mI (3765) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (3765) WIFI_PORTAL: WiFi mat ket noi, reason=208 (unknown), dang thu ket noi lai[0m
+[0;32mI (3945) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (3945) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (4995) PH: raw=3208.8 voltage=2.586 V[0m
+[0;32mI (5195) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (5195) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;33mW (6185) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (6195) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (6195) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (6955) PH: raw=3209.0 voltage=2.586 V[0m
+[0;32mI (7505) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (7505) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (7555) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (7555) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (8595) PH: raw=3194.2 voltage=2.574 V[0m
+[0;32mI (8795) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (8795) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (9835) PH: raw=3188.9 voltage=2.570 V[0m
+[0;32mI (10035) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (10035) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (11075) PH: raw=3187.2 voltage=2.568 V[0m
+[0;32mI (11275) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (11275) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (12315) PH: raw=3186.4 voltage=2.568 V[0m
+[0;32mI (12515) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (12515) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (13555) PH: raw=3189.6 voltage=2.570 V[0m
+[0;32mI (13755) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (13755) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (14795) PH: raw=3197.2 voltage=2.576 V[0m
+[0;32mI (14995) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (14995) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (16035) PH: raw=3205.2 voltage=2.583 V[0m
+[0;32mI (16235) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (16235) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (17275) PH: raw=3212.7 voltage=2.589 V[0m
+[0;32mI (17475) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (17475) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (17515) wifi:state: run -> init (0xcc00)[0m
+[0;32mI (17525) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (17525) WIFI_PORTAL: WiFi mat ket noi, reason=204 (unknown), dang thu ket noi lai[0m
+[0;32mI (18535) PH: raw=3210.5 voltage=2.587 V[0m
+[0;32mI (18735) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (18735) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (19785) PH: raw=3194.7 voltage=2.574 V[0m
+[0;33mW (19945) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (19955) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (19955) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (20745) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (20745) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (21265) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (21275) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (21325) wifi:connected with ipx, aid = 2, channel 6, BW20, bssid = 2e:70:ac:85:f1:7e[0m
+[0;32mI (21335) wifi:security: WPA3-SAE, phy: bgn, rssi: -31[0m
+[0;32mI (21335) wifi:pm start, type: 1[0m
+
+[0;32mI (21335) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (21345) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (21555) wifi:<ba-add>idx:0 (ifx:0, 2e:70:ac:85:f1:7e), tid:0, ssn:2, winSize:64[0m
+[0;32mI (21785) PH: raw=3210.3 voltage=2.587 V[0m
+[0;32mI (21985) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (21985) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (22575) esp_netif_handlers: sta ip: 172.20.10.8, mask: 255.255.255.240, gw: 172.20.10.1[0m
+[0;32mI (22575) WIFI_PORTAL: Da ket noi WiFi, IP: 172.20.10.8[0m
+[0;32mI (23025) PH: raw=3211.9 voltage=2.588 V[0m
+[0;32mI (23115) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (23225) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (23225) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (23915) WIFI_PORTAL: Blynk MQTT connected[0m
+[0;32mI (24265) PH: raw=3212.4 voltage=2.589 V[0m
+[0;32mI (24465) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (24465) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (25525) PH: raw=3197.0 voltage=2.576 V[0m
+[0;32mI (25725) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (25725) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (26785) PH: raw=3189.9 voltage=2.571 V[0m
+[0;32mI (26985) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (26985) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (28045) PH: raw=3190.1 voltage=2.571 V[0m
+[0;32mI (28245) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (28245) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (29305) PH: raw=3194.3 voltage=2.574 V[0m
+[0;32mI (29505) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (29505) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (30575) PH: raw=3194.4 voltage=2.574 V[0m
+[0;32mI (30775) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (30775) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (31835) PH: raw=3186.4 voltage=2.568 V[0m
+[0;32mI (32035) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (32035) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (33095) PH: raw=3193.1 voltage=2.573 V[0m
+[0;32mI (33295) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (33295) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (34365) PH: raw=3216.1 voltage=2.592 V[0m
+[0;32mI (34565) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (34565) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (35625) PH: raw=3209.5 voltage=2.586 V[0m
+[0;32mI (35825) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (35825) WATER_CTRL: dist=3.3 cm, level=2.5 cm, mode=FILLING[0m
+[0;32mI (36885) PH: raw=3197.5 voltage=2.577 V[0m
+[0;32mI (37085) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (37085) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (38155) PH: raw=3202.7 voltage=2.581 V[0m
+[0;32mI (38355) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (38355) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (39415) PH: raw=3209.8 voltage=2.587 V[0m
+[0;32mI (39615) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (39615) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (40675) PH: raw=3214.2 voltage=2.590 V[0m
+[0;32mI (40875) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (40875) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (41945) PH: raw=3192.7 voltage=2.573 V[0m
+[0;32mI (42175) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (42175) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (43235) PH: raw=3198.0 voltage=2.577 V[0m
+[0;32mI (43435) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (43435) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (44505) PH: raw=3198.5 voltage=2.578 V[0m
+[0;32mI (44735) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (44735) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (45795) PH: raw=3187.5 voltage=2.569 V[0m
+[0;32mI (45995) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (45995) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (47065) PH: raw=3211.4 voltage=2.588 V[0m
+[0;32mI (47295) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (47295) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (48365) PH: raw=3212.0 voltage=2.588 V[0m
+[0;32mI (48565) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (48565) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (49635) PH: raw=3191.3 voltage=2.572 V[0m
+[0;32mI (49835) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (49835) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (50895) PH: raw=3187.1 voltage=2.568 V[0m
+[0;32mI (51095) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (51095) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (52155) PH: raw=3189.3 voltage=2.570 V[0m
+[0;32mI (52355) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (52355) WATER_CTRL: dist=3.3 cm, level=2.5 cm, mode=FILLING[0m
+[0;32mI (53415) PH: raw=3187.9 voltage=2.569 V[0m
+[0;32mI (53615) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (53615) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (54675) PH: raw=3188.9 voltage=2.570 V[0m
+[0;32mI (54875) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (54875) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (55935) PH: raw=3190.9 voltage=2.571 V[0m
+[0;32mI (56135) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (56135) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (57205) PH: raw=3208.2 voltage=2.585 V[0m
+[0;32mI (57405) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (57405) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (58465) PH: raw=3209.6 voltage=2.586 V[0m
+[0;32mI (58665) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (58665) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (59725) PH: raw=3212.9 voltage=2.589 V[0m
+[0;32mI (59925) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (59925) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (60995) PH: raw=3186.1 voltage=2.568 V[0m
+[0;32mI (61195) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (61195) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (62255) PH: raw=3184.9 voltage=2.567 V[0m
+[0;32mI (62455) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (62455) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (63515) PH: raw=3185.8 voltage=2.567 V[0m
+[0;32mI (63715) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (63715) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (64775) PH: raw=3185.4 voltage=2.567 V[0m
+[0;32mI (64975) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (64975) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (66035) PH: raw=3184.4 voltage=2.566 V[0m
+[0;32mI (66235) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (66235) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (67295) PH: raw=3187.6 voltage=2.569 V[0m
+[0;32mI (67495) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (67495) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (68565) PH: raw=3193.9 voltage=2.574 V[0m
+[0;32mI (68765) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (68765) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (69825) PH: raw=3187.4 voltage=2.569 V[0m
+[0;32mI (70025) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (70025) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (71095) PH: raw=3209.4 voltage=2.586 V[0m
+[0;32mI (71325) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (71325) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (72385) PH: raw=3182.3 voltage=2.564 V[0m
+[0;32mI (72615) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (72615) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (73685) PH: raw=3184.8 voltage=2.567 V[0m
+[0;32mI (73885) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (73885) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (74945) PH: raw=3198.2 voltage=2.577 V[0m
+[0;32mI (75145) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (75145) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (76205) PH: raw=3208.0 voltage=2.585 V[0m
+[0;32mI (76405) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (76405) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (77475) PH: raw=3183.2 voltage=2.565 V[0m
+[0;32mI (77675) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (77675) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (78735) PH: raw=3190.2 voltage=2.571 V[0m
+[0;32mI (78935) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (78935) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (79995) PH: raw=3206.3 voltage=2.584 V[0m
+[0;32mI (80195) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (80195) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (81265) PH: raw=3183.0 voltage=2.565 V[0m
+[0;32mI (81465) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (81465) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (82525) PH: raw=3186.7 voltage=2.568 V[0m
+[0;32mI (82725) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (82725) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (83795) PH: raw=3186.9 voltage=2.568 V[0m
+[0;32mI (83995) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (83995) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (85065) PH: raw=3209.5 voltage=2.586 V[0m
+[0;32mI (85265) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (85265) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (86325) PH: raw=3194.9 voltage=2.575 V[0m
+[0;32mI (86525) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (86525) WATER_CTRL: dist=3.3 cm, level=2.5 cm, mode=FILLING[0m
+[0;32mI (87595) PH: raw=3196.3 voltage=2.576 V[0m
+[0;32mI (87795) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (87795) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (88865) PH: raw=3180.3 voltage=2.563 V[0m
+[0;32mI (89065) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (89065) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (90125) PH: raw=3179.1 voltage=2.562 V[0m
+[0;32mI (90325) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (90325) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (91385) PH: raw=3192.7 voltage=2.573 V[0m
+[0;32mI (91585) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (91585) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (92655) PH: raw=3184.7 voltage=2.566 V[0m
+[0;32mI (92885) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (92885) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (93955) PH: raw=3177.6 voltage=2.561 V[0m
+[0;32mI (94155) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (94155) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (95215) PH: raw=3191.7 voltage=2.572 V[0m
+[0;32mI (95445) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (95445) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (96515) PH: raw=3206.2 voltage=2.584 V[0m
+[0;32mI (96715) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (96715) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (97775) PH: raw=3203.5 voltage=2.582 V[0m
+[0;32mI (98005) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (98005) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (99075) PH: raw=3194.0 voltage=2.574 V[0m
+[0;32mI (99275) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (99275) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (100335) PH: raw=3182.4 voltage=2.565 V[0m
+[0;32mI (100565) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (100565) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (101635) PH: raw=3177.2 voltage=2.560 V[0m
+[0;32mI (101835) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (101835) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (102895) PH: raw=3188.3 voltage=2.569 V[0m
+[0;32mI (103095) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (103095) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (104155) PH: raw=3205.5 voltage=2.583 V[0m
+[0;32mI (104355) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (104355) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (105415) PH: raw=3202.2 voltage=2.580 V[0m
+[0;32mI (105615) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (105615) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (106685) PH: raw=3175.8 voltage=2.559 V[0m
+[0;32mI (106885) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (106885) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (107945) PH: raw=3189.3 voltage=2.570 V[0m
+[0;32mI (108145) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (108145) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (109215) PH: raw=3188.5 voltage=2.569 V[0m
+[0;32mI (109415) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (109415) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (110475) PH: raw=3181.4 voltage=2.564 V[0m
+[0;32mI (110675) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (110675) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (111735) PH: raw=3178.1 voltage=2.561 V[0m
+[0;32mI (111935) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (111935) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (112995) PH: raw=3173.6 voltage=2.557 V[0m
+[0;32mI (113195) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (113195) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (114255) PH: raw=3173.2 voltage=2.557 V[0m
+[0;32mI (114455) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (114455) WATER_CTRL: dist=3.3 cm, level=2.5 cm, mode=FILLING[0m
+[0;32mI (115515) PH: raw=3180.9 voltage=2.563 V[0m
+[0;32mI (115745) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (115745) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (116815) PH: raw=3188.0 voltage=2.569 V[0m
+[0;32mI (117015) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (117015) WATER_CTRL: dist=3.3 cm, level=2.5 cm, mode=FILLING[0m
+[0;32mI (118075) PH: raw=3193.7 voltage=2.574 V[0m
+[0;32mI (118305) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (118305) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (119375) PH: raw=3204.1 voltage=2.582 V[0m
+[0;32mI (119575) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (119575) WATER_CTRL: dist=3.3 cm, level=2.5 cm, mode=FILLING[0m
+[0;32mI (120635) PH: raw=3207.6 voltage=2.585 V[0m
+[0;32mI (120865) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (120865) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (121935) PH: raw=3211.6 voltage=2.588 V[0m
+[0;32mI (122135) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (122135) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (123195) PH: raw=3206.1 voltage=2.584 V[0m
+[0;32mI (123425) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (123425) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (124495) PH: raw=3198.0 voltage=2.577 V[0m
+[0;32mI (124695) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (124695) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (125755) PH: raw=3192.9 voltage=2.573 V[0m
+[0;32mI (125985) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (125985) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (127055) PH: raw=3189.9 voltage=2.571 V[0m
+[0;32mI (127255) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (127255) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (128315) PH: raw=3181.4 voltage=2.564 V[0m
+[0;32mI (128545) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (128545) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (129615) PH: raw=3177.0 voltage=2.560 V[0m
+[0;32mI (129815) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (129815) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (130875) PH: raw=3175.6 voltage=2.559 V[0m
+[0;32mI (131075) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (131075) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (132145) PH: raw=3202.6 voltage=2.581 V[0m
+[0;32mI (132345) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (132345) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (133405) PH: raw=3189.1 voltage=2.570 V[0m
+[0;32mI (133605) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (133605) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (134665) PH: raw=3184.9 voltage=2.567 V[0m
+[0;32mI (134865) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (134865) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (135935) PH: raw=3209.1 voltage=2.586 V[0m
+[0;32mI (136135) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (136135) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (137195) PH: raw=3202.7 voltage=2.581 V[0m
+[0;32mI (137395) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (137395) WATER_CTRL: dist=3.3 cm, level=2.5 cm, mode=FILLING[0m
+[0;32mI (138455) PH: raw=3190.8 voltage=2.571 V[0m
+[0;32mI (138655) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (138655) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (139725) PH: raw=3199.8 voltage=2.579 V[0m
+[0;32mI (139925) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (139925) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (140985) PH: raw=3202.0 voltage=2.580 V[0m
+[0;32mI (141185) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (141185) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (142245) PH: raw=3200.4 voltage=2.579 V[0m
+[0;32mI (142445) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (142445) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (143515) PH: raw=3182.4 voltage=2.565 V[0m
+[0;32mI (143715) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (143715) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (144775) PH: raw=3204.7 voltage=2.583 V[0m
+[0;32mI (144975) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (144975) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (146035) PH: raw=3207.0 voltage=2.584 V[0m
+[0;32mI (146235) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (146235) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (147305) PH: raw=3182.6 voltage=2.565 V[0m
+[0;32mI (147505) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (147505) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (148565) PH: raw=3201.3 voltage=2.580 V[0m
+[0;32mI (148765) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (148765) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (149825) PH: raw=3210.4 voltage=2.587 V[0m
+[0;32mI (150025) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (150025) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (151085) PH: raw=3189.1 voltage=2.570 V[0m
+[0;32mI (151285) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (151285) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (152345) PH: raw=3186.6 voltage=2.568 V[0m
+[0;32mI (152545) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (152545) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (153605) PH: raw=3183.3 voltage=2.565 V[0m
+[0;32mI (153805) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (153805) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (154865) PH: raw=3177.4 voltage=2.561 V[0m
+[0;32mI (155065) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (155065) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (156135) PH: raw=3194.4 voltage=2.574 V[0m
+[0;32mI (156335) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (156335) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (157395) PH: raw=3187.9 voltage=2.569 V[0m
+[0;32mI (157625) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (157625) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (158695) PH: raw=3180.5 voltage=2.563 V[0m
+[0;32mI (158895) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (158895) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (159955) PH: raw=3184.7 voltage=2.566 V[0m
+[0;32mI (160185) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (160185) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (161255) PH: raw=3198.5 voltage=2.578 V[0m
+[0;32mI (161455) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (161455) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (162515) PH: raw=3204.9 voltage=2.583 V[0m
+[0;32mI (162715) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (162715) WATER_CTRL: dist=3.3 cm, level=2.5 cm, mode=FILLING[0m
+[0;32mI (163785) PH: raw=3183.3 voltage=2.565 V[0m
+[0;32mI (163985) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (163985) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (165045) PH: raw=3185.1 voltage=2.567 V[0m
+[0;32mI (165245) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (165245) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (166305) PH: raw=3192.2 voltage=2.573 V[0m
+[0;32mI (166535) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (166535) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (167595) PH: raw=3187.6 voltage=2.569 V[0m
+[0;32mI (167795) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (167795) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (168855) PH: raw=3184.2 voltage=2.566 V[0m
+[0;32mI (169055) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (169055) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (170115) PH: raw=3183.5 voltage=2.565 V[0m
+[0;32mI (170315) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (170315) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (171385) PH: raw=3204.1 voltage=2.582 V[0m
+[0;32mI (171615) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (171615) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (172675) PH: raw=3183.5 voltage=2.565 V[0m
+[0;32mI (172875) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (172875) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (173945) PH: raw=3200.5 voltage=2.579 V[0m
+[0;32mI (174175) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (174175) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (175235) PH: raw=3184.3 voltage=2.566 V[0m
+[0;32mI (175435) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (175435) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (176505) PH: raw=3197.4 voltage=2.577 V[0m
+[0;32mI (176735) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (176735) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (177795) PH: raw=3186.3 voltage=2.568 V[0m
+[0;32mI (177995) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (177995) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (179065) PH: raw=3201.6 voltage=2.580 V[0m
+[0;32mI (179295) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (179295) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (180355) PH: raw=3185.3 voltage=2.567 V[0m
+[0;32mI (180555) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (180555) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (181625) PH: raw=3204.2 voltage=2.582 V[0m
+[0;32mI (181825) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (181825) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (182885) PH: raw=3205.5 voltage=2.583 V[0m
+[0;32mI (183085) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (183085) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (184155) PH: raw=3192.4 voltage=2.573 V[0m
+[0;32mI (184355) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (184355) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (185415) PH: raw=3193.2 voltage=2.573 V[0m
+[0;32mI (185615) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (185615) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (186675) PH: raw=3192.4 voltage=2.573 V[0m
+[0;32mI (186875) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (186875) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (187935) PH: raw=3196.7 voltage=2.576 V[0m
+[0;32mI (188135) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (188135) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (189205) PH: raw=3192.5 voltage=2.573 V[0m
+[0;32mI (189405) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (189405) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (190465) PH: raw=3191.3 voltage=2.572 V[0m
+[0;32mI (190665) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (190665) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (191735) PH: raw=3189.7 voltage=2.570 V[0m
+[0;32mI (191935) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (191935) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (192995) PH: raw=3200.0 voltage=2.579 V[0m
+[0;32mI (193195) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (193195) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (194255) PH: raw=3199.4 voltage=2.578 V[0m
+[0;32mI (194455) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (194455) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (195515) PH: raw=3201.3 voltage=2.580 V[0m
+[0;32mI (195715) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (195715) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (196775) PH: raw=3198.3 voltage=2.577 V[0m
+[0;32mI (196975) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (196975) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (198035) PH: raw=3190.9 voltage=2.571 V[0m
+[0;32mI (198235) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (198235) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (199295) PH: raw=3189.4 voltage=2.570 V[0m
+[0;32mI (199495) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (199495) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (200555) PH: raw=3189.5 voltage=2.570 V[0m
+[0;32mI (200755) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (200755) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (201815) PH: raw=3191.7 voltage=2.572 V[0m
+[0;32mI (202015) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (202015) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (203075) PH: raw=3199.3 voltage=2.578 V[0m
+[0;32mI (203275) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (203275) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (204335) PH: raw=3195.7 voltage=2.575 V[0m
+[0;32mI (204535) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (204535) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (205595) PH: raw=3198.1 voltage=2.577 V[0m
+[0;32mI (205795) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (205795) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (206855) PH: raw=3189.4 voltage=2.570 V[0m
+[0;32mI (207085) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (207085) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (208145) PH: raw=3205.0 voltage=2.583 V[0m
+[0;32mI (208375) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (208375) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (209435) PH: raw=3194.2 voltage=2.574 V[0m
+[0;32mI (209635) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (209635) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (210695) PH: raw=3204.0 voltage=2.582 V[0m
+[0;32mI (210895) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (210895) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (211955) PH: raw=3196.7 voltage=2.576 V[0m
+[0;32mI (212155) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (212155) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (213215) PH: raw=3190.3 voltage=2.571 V[0m
+[0;32mI (213415) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (213415) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (214475) PH: raw=3197.3 voltage=2.577 V[0m
+[0;32mI (214675) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (214675) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (215735) PH: raw=3199.2 voltage=2.578 V[0m
+[0;32mI (215935) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (215935) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (216995) PH: raw=3204.5 voltage=2.582 V[0m
+[0;32mI (217195) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (217195) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (218255) PH: raw=3192.2 voltage=2.572 V[0m
+[0;32mI (218455) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (218455) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (219515) PH: raw=3193.6 voltage=2.574 V[0m
+[0;32mI (219715) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (219715) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (220775) PH: raw=3195.5 voltage=2.575 V[0m
+[0;32mI (221005) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (221005) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (222065) PH: raw=3190.5 voltage=2.571 V[0m
+[0;32mI (222265) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (222265) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (223325) PH: raw=3193.0 voltage=2.573 V[0m
+[0;32mI (223525) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (223525) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (224585) PH: raw=3192.3 voltage=2.573 V[0m
+[0;32mI (224785) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (224785) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (225845) PH: raw=3198.7 voltage=2.578 V[0m
+[0;32mI (226045) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (226045) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (227105) PH: raw=3203.0 voltage=2.581 V[0m
+[0;32mI (227305) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (227305) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (228365) PH: raw=3202.7 voltage=2.581 V[0m
+[0;32mI (228565) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (228565) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (229625) PH: raw=3192.9 voltage=2.573 V[0m
+[0;32mI (229825) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (229825) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (230885) PH: raw=3191.3 voltage=2.572 V[0m
+[0;32mI (231085) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (231085) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (232145) PH: raw=3193.3 voltage=2.573 V[0m
+[0;32mI (232345) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (232345) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (233415) PH: raw=3200.0 voltage=2.579 V[0m
+[0;32mI (233615) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (233615) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (234675) PH: raw=3195.2 voltage=2.575 V[0m
+[0;32mI (234875) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (234875) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (235935) PH: raw=3192.5 voltage=2.573 V[0m
+[0;32mI (236165) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (236165) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (237225) PH: raw=3203.9 voltage=2.582 V[0m
+[0;32mI (237425) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (237425) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (238485) PH: raw=3206.1 voltage=2.584 V[0m
+[0;32mI (238685) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (238685) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (239745) PH: raw=3204.5 voltage=2.582 V[0m
+[0;32mI (239945) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (239945) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (241015) PH: raw=3195.9 voltage=2.575 V[0m
+[0;32mI (241245) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (241245) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (242305) PH: raw=3195.7 voltage=2.575 V[0m
+[0;32mI (242505) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (242505) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (243565) PH: raw=3189.2 voltage=2.570 V[0m
+[0;32mI (243765) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (243765) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (244825) PH: raw=3192.3 voltage=2.573 V[0m
+[0;32mI (245025) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (245025) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (246085) PH: raw=3192.9 voltage=2.573 V[0m
+[0;32mI (246285) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (246285) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (247355) PH: raw=3206.2 voltage=2.584 V[0m
+[0;32mI (247555) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (247555) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (248615) PH: raw=3202.4 voltage=2.581 V[0m
+[0;32mI (248815) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (248815) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (249885) PH: raw=3192.6 voltage=2.573 V[0m
+[0;32mI (250085) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (250085) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (251155) PH: raw=3199.2 voltage=2.578 V[0m
+[0;32mI (251355) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (251355) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (252415) PH: raw=3198.1 voltage=2.577 V[0m
+[0;32mI (252615) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (252615) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (253685) PH: raw=3193.6 voltage=2.574 V[0m
+[0;32mI (253885) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (253885) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (254955) PH: raw=3196.1 voltage=2.576 V[0m
+[0;32mI (255155) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (255155) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (256215) PH: raw=3192.0 voltage=2.572 V[0m
+[0;32mI (256415) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (256415) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (257475) PH: raw=3187.5 voltage=2.569 V[0m
+[0;32mI (257675) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (257675) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (258735) PH: raw=3194.5 voltage=2.574 V[0m
+[0;32mI (258935) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (258935) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (259995) PH: raw=3193.1 voltage=2.573 V[0m
+[0;32mI (260195) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (260195) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (261255) PH: raw=3193.9 voltage=2.574 V[0m
+[0;32mI (261455) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (261455) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (262515) PH: raw=3193.6 voltage=2.574 V[0m
+[0;32mI (262715) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (262715) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (263775) PH: raw=3193.6 voltage=2.574 V[0m
+[0;32mI (263975) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (263975) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (265035) PH: raw=3192.0 voltage=2.572 V[0m
+[0;32mI (265235) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (265235) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (266305) PH: raw=3203.0 voltage=2.581 V[0m
+[0;32mI (266505) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (266505) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (267565) PH: raw=3204.7 voltage=2.583 V[0m
+[0;32mI (267765) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (267765) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (268835) PH: raw=3191.1 voltage=2.572 V[0m
+[0;32mI (269035) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (269035) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (270105) PH: raw=3204.0 voltage=2.582 V[0m
+[0;32mI (270305) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (270305) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (271365) PH: raw=3204.5 voltage=2.582 V[0m
+[0;32mI (271565) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (271565) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (272625) PH: raw=3204.6 voltage=2.582 V[0m
+[0;32mI (272825) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (272825) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (273885) PH: raw=3200.5 voltage=2.579 V[0m
+[0;32mI (274085) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (274085) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (275145) PH: raw=3200.5 voltage=2.579 V[0m
+[0;32mI (275345) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (275345) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (276405) PH: raw=3201.9 voltage=2.580 V[0m
+[0;32mI (276605) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (276605) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (277665) PH: raw=3204.6 voltage=2.582 V[0m
+[0;32mI (277865) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (277865) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (278925) PH: raw=3200.8 voltage=2.579 V[0m
+[0;32mI (279125) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (279125) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (280185) PH: raw=3196.8 voltage=2.576 V[0m
+[0;32mI (280385) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (280385) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (281455) PH: raw=3193.7 voltage=2.574 V[0m
+[0;32mI (281655) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (281655) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (282715) PH: raw=3188.1 voltage=2.569 V[0m
+[0;32mI (282915) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (282915) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (283975) PH: raw=3192.6 voltage=2.573 V[0m
+[0;32mI (284175) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (284175) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (285245) PH: raw=3192.8 voltage=2.573 V[0m
+[0;32mI (285445) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (285445) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (286505) PH: raw=3194.7 voltage=2.574 V[0m
+[0;32mI (286735) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (286735) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (287795) PH: raw=3199.0 voltage=2.578 V[0m
+[0;32mI (287995) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (287995) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (289055) PH: raw=3196.5 voltage=2.576 V[0m
+[0;32mI (289255) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (289255) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (290315) PH: raw=3196.5 voltage=2.576 V[0m
+[0;32mI (290515) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (290515) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (291575) PH: raw=3191.5 voltage=2.572 V[0m
+[0;32mI (291775) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (291775) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (292845) PH: raw=3192.3 voltage=2.573 V[0m
+[0;32mI (293045) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (293045) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (294105) PH: raw=3193.5 voltage=2.574 V[0m
+[0;32mI (294305) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (294305) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (295375) PH: raw=3204.2 voltage=2.582 V[0m
+[0;32mI (295575) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (295575) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (296635) PH: raw=3200.2 voltage=2.579 V[0m
+[0;32mI (296835) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (296835) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (297895) PH: raw=3200.4 voltage=2.579 V[0m
+[0;32mI (298095) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (298095) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (299155) PH: raw=3194.7 voltage=2.575 V[0m
+[0;32mI (299355) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (299355) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (300415) PH: raw=3203.5 voltage=2.582 V[0m
+[0;32mI (300615) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (300615) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (301675) PH: raw=3201.6 voltage=2.580 V[0m
+[0;32mI (301875) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (301875) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (302935) PH: raw=3204.0 voltage=2.582 V[0m
+[0;32mI (303135) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (303135) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (304195) PH: raw=3204.1 voltage=2.582 V[0m
+[0;32mI (304395) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (304395) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (305455) PH: raw=3200.6 voltage=2.579 V[0m
+[0;32mI (305655) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (305655) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (306715) PH: raw=3199.7 voltage=2.579 V[0m
+[0;32mI (306915) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (306915) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (307975) PH: raw=3199.9 voltage=2.579 V[0m
+[0;32mI (308175) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (308175) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (309235) PH: raw=3195.0 voltage=2.575 V[0m
+[0;32mI (309435) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (309435) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (310495) PH: raw=3191.8 voltage=2.572 V[0m
+[0;32mI (310695) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (310695) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (311755) PH: raw=3196.1 voltage=2.576 V[0m
+[0;32mI (311955) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (311955) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (313015) PH: raw=3191.0 voltage=2.571 V[0m
+[0;32mI (313215) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (313215) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (314275) PH: raw=3185.2 voltage=2.567 V[0m
+[0;32mI (314475) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (314475) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (315535) PH: raw=3190.8 voltage=2.571 V[0m
+[0;32mI (315735) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (315735) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (316795) PH: raw=3188.9 voltage=2.570 V[0m
+[0;32mI (316995) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (316995) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (318055) PH: raw=3189.5 voltage=2.570 V[0m
+[0;32mI (318285) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (318285) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (319345) PH: raw=3200.3 voltage=2.579 V[0m
+[0;32mI (319545) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (319545) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (320605) PH: raw=3199.5 voltage=2.578 V[0m
+[0;32mI (320805) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (320805) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (321875) PH: raw=3185.1 voltage=2.567 V[0m
+[0;32mI (322075) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (322075) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (323135) PH: raw=3191.7 voltage=2.572 V[0m
+[0;32mI (323365) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (323365) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (324425) PH: raw=3193.4 voltage=2.573 V[0m
+[0;32mI (324625) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (324625) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (325695) PH: raw=3198.0 voltage=2.577 V[0m
+[0;32mI (325925) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (325925) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (326995) PH: raw=3197.0 voltage=2.576 V[0m
+[0;32mI (327195) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (327195) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (328265) PH: raw=3185.6 voltage=2.567 V[0m
+[0;32mI (328465) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (328465) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (329525) PH: raw=3188.4 voltage=2.569 V[0m
+[0;32mI (329725) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (329725) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (330785) PH: raw=3187.1 voltage=2.568 V[0m
+[0;32mI (330985) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (330985) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (332055) PH: raw=3200.9 voltage=2.580 V[0m
+[0;32mI (332255) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (332255) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (333315) PH: raw=3200.9 voltage=2.579 V[0m
+[0;32mI (333515) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (333515) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (334575) PH: raw=3197.6 voltage=2.577 V[0m
+[0;32mI (334775) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (334775) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (335845) PH: raw=3187.6 voltage=2.569 V[0m
+[0;32mI (336045) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (336045) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (337105) PH: raw=3189.1 voltage=2.570 V[0m
+[0;32mI (337305) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (337305) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (338365) PH: raw=3186.6 voltage=2.568 V[0m
+[0;32mI (338565) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (338565) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (339635) PH: raw=3201.2 voltage=2.580 V[0m
+[0;32mI (339835) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (339835) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (340895) PH: raw=3201.3 voltage=2.580 V[0m
+[0;32mI (341125) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (341125) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (342185) PH: raw=3187.2 voltage=2.568 V[0m
+[0;32mI (342385) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (342385) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (343445) PH: raw=3189.4 voltage=2.570 V[0m
+[0;32mI (343645) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (343645) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (344705) PH: raw=3186.0 voltage=2.567 V[0m
+[0;32mI (344905) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (344905) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (345965) PH: raw=3188.5 voltage=2.569 V[0m
+[0;32mI (346165) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (346165) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (347225) PH: raw=3185.8 voltage=2.567 V[0m
+[0;32mI (347425) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (347425) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (348485) PH: raw=3187.6 voltage=2.569 V[0m
+[0;32mI (348685) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (348685) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (349745) PH: raw=3190.2 voltage=2.571 V[0m
+[0;32mI (349945) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (349945) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (351005) PH: raw=3189.6 voltage=2.570 V[0m
+[0;32mI (351205) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (351205) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (352265) PH: raw=3186.9 voltage=2.568 V[0m
+[0;32mI (352465) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (352465) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (353525) PH: raw=3185.3 voltage=2.567 V[0m
+[0;32mI (353725) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (353725) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (354785) PH: raw=3182.6 voltage=2.565 V[0m
+[0;32mI (354985) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (354985) WATER_CTRL: dist=4.5 cm, level=1.3 cm, mode=FILLING[0m
+[0;32mI (356045) PH: raw=3186.9 voltage=2.568 V[0m
+[0;32mI (356275) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (356275) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (357335) PH: raw=3198.4 voltage=2.577 V[0m
+[0;32mI (357535) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (357535) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (358595) PH: raw=3196.8 voltage=2.576 V[0m
+[0;32mI (358795) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (358795) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (359855) PH: raw=3199.8 voltage=2.579 V[0m
+[0;32mI (360055) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (360055) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (361115) PH: raw=3198.9 voltage=2.578 V[0m
+[0;32mI (361315) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (361315) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (362375) PH: raw=3198.9 voltage=2.578 V[0m
+[0;32mI (362575) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (362575) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (363635) PH: raw=3195.7 voltage=2.575 V[0m
+[0;32mI (363835) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (363835) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (364895) PH: raw=3188.3 voltage=2.569 V[0m
+[0;32mI (365095) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (365095) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (366155) PH: raw=3191.0 voltage=2.571 V[0m
+[0;32mI (366355) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (366355) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (367415) PH: raw=3188.7 voltage=2.570 V[0m
+[0;32mI (367615) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (367615) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (368685) PH: raw=3189.1 voltage=2.570 V[0m
+[0;32mI (368885) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (368885) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (369945) PH: raw=3196.7 voltage=2.576 V[0m
+[0;32mI (370145) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (370145) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (371205) PH: raw=3197.6 voltage=2.577 V[0m
+[0;32mI (371405) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (371405) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (372465) PH: raw=3198.3 voltage=2.577 V[0m
+[0;32mI (372665) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (372665) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (373725) PH: raw=3191.7 voltage=2.572 V[0m
+[0;32mI (373925) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (373925) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (374985) PH: raw=3191.2 voltage=2.572 V[0m
+[0;32mI (375185) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (375185) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (376245) PH: raw=3192.4 voltage=2.573 V[0m
+[0;32mI (376445) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (376445) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (377505) PH: raw=3186.0 voltage=2.567 V[0m
+[0;32mI (377705) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (377705) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (378765) PH: raw=3186.7 voltage=2.568 V[0m
+[0;32mI (378965) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (378965) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (380025) PH: raw=3186.5 voltage=2.568 V[0m
+[0;32mI (380225) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (380225) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (381285) PH: raw=3188.0 voltage=2.569 V[0m
+[0;32mI (381485) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (381485) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (382545) PH: raw=3184.1 voltage=2.566 V[0m
+[0;32mI (382745) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (382745) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (383805) PH: raw=3184.5 voltage=2.566 V[0m
+[0;32mI (384005) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (384005) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (385075) PH: raw=3201.9 voltage=2.580 V[0m
+[0;32mI (385275) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (385275) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (386335) PH: raw=3195.4 voltage=2.575 V[0m
+[0;32mI (386535) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (386535) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (387595) PH: raw=3197.7 voltage=2.577 V[0m
+[0;32mI (387795) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (387795) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (388855) PH: raw=3190.7 voltage=2.571 V[0m
+[0;32mI (389055) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (389055) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (390115) PH: raw=3194.9 voltage=2.575 V[0m
+[0;32mI (390315) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (390315) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (391375) PH: raw=3192.4 voltage=2.573 V[0m
+[0;32mI (391575) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (391575) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (392635) PH: raw=3189.9 voltage=2.571 V[0m
+[0;32mI (392835) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (392835) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (393895) PH: raw=3187.7 voltage=2.569 V[0m
+[0;32mI (394095) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (394095) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (395155) PH: raw=3185.5 voltage=2.567 V[0m
+[0;32mI (395355) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (395355) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (396415) PH: raw=3182.5 voltage=2.565 V[0m
+[0;32mI (396615) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (396615) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (397685) PH: raw=3196.9 voltage=2.576 V[0m
+[0;32mI (397885) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (397885) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (398945) PH: raw=3191.9 voltage=2.572 V[0m
+[0;32mI (399145) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (399145) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (400205) PH: raw=3182.2 voltage=2.564 V[0m
+[0;32mI (400405) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (400405) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (401465) PH: raw=3185.0 voltage=2.567 V[0m
+[0;32mI (401665) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (401665) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (402725) PH: raw=3181.7 voltage=2.564 V[0m
+[0;32mI (402925) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (402925) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (403985) PH: raw=3184.6 voltage=2.566 V[0m
+[0;32mI (404185) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (404185) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (405255) PH: raw=3186.9 voltage=2.568 V[0m
+[0;32mI (405455) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (405455) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (406515) PH: raw=3183.0 voltage=2.565 V[0m
+[0;32mI (406715) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (406715) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (407775) PH: raw=3179.7 voltage=2.562 V[0m
+[0;32mI (407975) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (407975) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (409035) PH: raw=3185.1 voltage=2.567 V[0m
+[0;32mI (409235) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (409235) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (410295) PH: raw=3189.1 voltage=2.570 V[0m
+[0;32mI (410495) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (410495) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (411555) PH: raw=3195.6 voltage=2.575 V[0m
+[0;32mI (411755) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (411755) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (412815) PH: raw=3190.3 voltage=2.571 V[0m
+[0;32mI (413015) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (413015) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (414075) PH: raw=3180.8 voltage=2.563 V[0m
+[0;32mI (414275) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (414275) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (415335) PH: raw=3181.8 voltage=2.564 V[0m
+[0;32mI (415565) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (415565) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (416625) PH: raw=3195.7 voltage=2.575 V[0m
+[0;32mI (416825) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (416825) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (417885) PH: raw=3187.7 voltage=2.569 V[0m
+[0;32mI (418085) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (418085) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (419145) PH: raw=3185.8 voltage=2.567 V[0m
+[0;32mI (419345) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (419345) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (420405) PH: raw=3180.4 voltage=2.563 V[0m
+[0;32mI (420605) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (420605) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (421665) PH: raw=3186.2 voltage=2.568 V[0m
+[0;32mI (421865) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (421865) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (422925) PH: raw=3181.8 voltage=2.564 V[0m
+[0;32mI (423125) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (423125) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (424185) PH: raw=3174.6 voltage=2.558 V[0m
+[0;32mI (424385) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (424385) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (425445) PH: raw=3180.4 voltage=2.563 V[0m
+[0;32mI (425645) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (425645) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (426705) PH: raw=3183.8 voltage=2.566 V[0m
+[0;32mI (426905) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (426905) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (427965) PH: raw=3185.4 voltage=2.567 V[0m
+[0;32mI (428165) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (428165) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (429225) PH: raw=3190.1 voltage=2.571 V[0m
+[0;32mI (429425) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (429425) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (430485) PH: raw=3194.5 voltage=2.574 V[0m
+[0;32mI (430685) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (430685) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (431745) PH: raw=3193.2 voltage=2.573 V[0m
+[0;32mI (431945) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (431945) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (433005) PH: raw=3192.2 voltage=2.572 V[0m
+[0;32mI (433205) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (433205) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (434265) PH: raw=3190.5 voltage=2.571 V[0m
+[0;32mI (434465) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (434465) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (435525) PH: raw=3188.0 voltage=2.569 V[0m
+[0;32mI (435725) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (435725) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (436795) PH: raw=3182.0 voltage=2.564 V[0m
+[0;32mI (436995) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (436995) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (438055) PH: raw=3179.7 voltage=2.562 V[0m
+[0;32mI (438285) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (438285) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (439345) PH: raw=3196.4 voltage=2.576 V[0m
+[0;32mI (439545) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (439545) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (440605) PH: raw=3189.9 voltage=2.571 V[0m
+[0;32mI (440805) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (440805) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (441865) PH: raw=3184.6 voltage=2.566 V[0m
+[0;32mI (442065) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (442065) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (443125) PH: raw=3183.9 voltage=2.566 V[0m
+[0;32mI (443325) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (443325) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (444385) PH: raw=3184.4 voltage=2.566 V[0m
+[0;32mI (444585) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (444585) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (445645) PH: raw=3183.1 voltage=2.565 V[0m
+[0;32mI (445875) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (445875) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (446935) PH: raw=3180.5 voltage=2.563 V[0m
+[0;32mI (447135) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (447135) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (448195) PH: raw=3181.7 voltage=2.564 V[0m
+[0;32mI (448395) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (448395) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m
+[0;32mI (449455) PH: raw=3178.5 voltage=2.561 V[0m
+[0;32mI (449655) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (449655) WATER_CTRL: dist=4.6 cm, level=1.2 cm, mode=FILLING[0m

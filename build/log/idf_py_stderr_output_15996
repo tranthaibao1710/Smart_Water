@@ -1,0 +1,53 @@
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM5 instead...[0m
+[0;33m--- esp-idf-monitor 1.8.0 on \\.\COM5 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400855e8: [0;33mi2c_isr_handler_default[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/driver/i2c/i2c.c[0m[0m:[1;31m577[0m
+[0m--- 0x4008351c: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4000c2e0: [0;33mmemcpy[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c2f6: [0;33mmemcpy[0m[0m in [0;32mROM[0m
+[0m--- 0x400d3f3f: [0;33muart_hal_write_txfifo[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/hal/uart_hal_iram.c[0m[0m:[1;31m27[0m
+[0m--- 0x400855e8: [0;33mi2c_isr_handler_default[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/driver/i2c/i2c.c[0m[0m:[1;31m577[0m
+[0m--- 0x400855e5: [0;33mi2c_isr_handler_default[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/driver/i2c/i2c.c[0m[0m:[1;31m575[0m
+[0m--- 0x40083519: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x40085509: [0;33mi2c_master_cmd_begin_static[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/driver/i2c/i2c.c[0m[0m:[1;31m1498[0m
+[0m--- 0x400e5779: [0;33mi2c_master_cmd_begin[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/driver/i2c/i2c.c[0m[0m:[1;31m1602[0m
+[0m--- 0x400da0a1: [0;33mlcd_send[0m[0m at [0;32mC:/BaooHCMUT/esp32/code/iot/iot/compenent/lcd/lcd.c[0m[0m:[1;31m14[0m
+[0m--- 0x400da0c7: [0;33mlcd_send_data[0m[0m at [0;32mC:/BaooHCMUT/esp32/code/iot/iot/compenent/lcd/lcd.c[0m[0m:[1;31m26[0m
+[0m--- 0x400da144: [0;33mlcd_send_string[0m[0m at [0;32mC:/BaooHCMUT/esp32/code/iot/iot/compenent/lcd/lcd.c[0m[0m:[1;31m54[0m
+[0m--- 0x400d9da2: [0;33mapp_main[0m[0m at [0;32mC:/BaooHCMUT/esp32/code/iot/iot/main/iot.c[0m[0m:[1;31m190[0m
+[0m--- 0x40172a6b: [0;33mmain_task[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4008b4d9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40088a5a: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0m--- 0x40081f50: [0;33mipc_task[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/esp_ipc.c[0m[0m:[1;31m53[0m
+[0m--- 0x40088a57: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3dd3: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008c571: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4341[0m
+[0m--- 0x4008b4d9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400834ec: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4008550c: [0;33mi2c_master_cmd_begin_static[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/driver/i2c/i2c.c[0m[0m:[1;31m1499[0m
+[0m--- 0x4000c2e0: [0;33mmemcpy[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c2f6: [0;33mmemcpy[0m[0m in [0;32mROM[0m
+[0m--- 0x400d3f3f: [0;33muart_hal_write_txfifo[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/hal/uart_hal_iram.c[0m[0m:[1;31m27[0m
+[0m--- 0x400834ec: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x400834e9: [0;33m_xt_lowint1[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x40085509: [0;33mi2c_master_cmd_begin_static[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/driver/i2c/i2c.c[0m[0m:[1;31m1498[0m
+[0m--- 0x400e5779: [0;33mi2c_master_cmd_begin[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/driver/i2c/i2c.c[0m[0m:[1;31m1602[0m
+[0m--- 0x400da0a1: [0;33mlcd_send[0m[0m at [0;32mC:/BaooHCMUT/esp32/code/iot/iot/compenent/lcd/lcd.c[0m[0m:[1;31m14[0m
+[0m--- 0x400da118: [0;33mlcd_send_cmd[0m[0m at [0;32mC:/BaooHCMUT/esp32/code/iot/iot/compenent/lcd/lcd.c[0m[0m:[1;31m41[0m
+[0m--- 0x400da1f4: [0;33mlcd_init[0m[0m at [0;32mC:/BaooHCMUT/esp32/code/iot/iot/compenent/lcd/lcd.c[0m[0m:[1;31m103[0m
+[0m--- 0x400d9ba9: [0;33mapp_main[0m[0m at [0;32mC:/BaooHCMUT/esp32/code/iot/iot/main/iot.c[0m[0m:[1;31m92[0m
+[0m--- 0x40172a6b: [0;33mmain_task[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4008b4d9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40088a5a: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0m--- 0x40081f50: [0;33mipc_task[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/esp_ipc.c[0m[0m:[1;31m53[0m
+[0m--- 0x40088a57: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400d3dd3: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x4008c571: [0;33mprvIdleTask[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4341[0m
+[0m--- 0x4008b4d9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m

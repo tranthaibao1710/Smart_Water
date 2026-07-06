@@ -1,0 +1,380 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=32f6ch (208748) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00042f94 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00046f88 vaddr=40080000 size=09090h ( 37008) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a4c28h (674856) map[0m
+[0;32mI (412) esp_image: segment 4: paddr=000f4c50 vaddr=40089090 size=0fef0h ( 65264) load[0m
+[0;32mI (438) esp_image: segment 5: paddr=00104b48 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (450) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (460) cpu_start: Multicore app[0m
+[0;32mI (469) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (469) app_init: Project name:     iot[0m
+[0;32mI (473) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 27 2026 18:36:26[0m
+[0;32mI (481) app_init: ELF file SHA256:  55874716c...[0m
+[0;32mI (485) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (490) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (502) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (513) heap_init: At 3FFB8768 len 00027898 (158 KiB): DRAM[0m
+[0;32mI (518) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (524) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (529) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (536) spi_flash: detected chip: generic[0m
+[0;32mI (538) spi_flash: flash io: dio[0m
+[0;33mW (541) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (554) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (564) main_task: Started on CPU0[0m
+[0;32mI (574) main_task: Calling app_main()[0m
+[0;32mI (604) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (604) WIFI_PORTAL: Dang ket noi WiFi SSID: ipx[0m
+[0;32mI (614) wifi:wifi driver task: 3ffc1120, prio:23, stack:6656, core=0[0m
+[0;32mI (634) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (634) wifi:wifi certification version: v7.0[0m
+[0;32mI (634) wifi:config NVS flash: enabled[0m
+[0;32mI (634) wifi:config nano formatting: disabled[0m
+[0;32mI (634) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (644) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (644) wifi:Init management short buffer num: 32[0m
+[0;32mI (644) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (654) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (654) wifi:Init static rx buffer num: 10[0m
+[0;32mI (664) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (664) wifi_init: rx ba win: 6[0m
+[0;32mI (664) wifi_init: accept mbox: 6[0m
+[0;32mI (674) wifi_init: tcpip mbox: 32[0m
+[0;32mI (674) wifi_init: udp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp tx win: 5760[0m
+[0;32mI (684) wifi_init: tcp rx win: 5760[0m
+[0;32mI (684) wifi_init: tcp mss: 1440[0m
+[0;32mI (684) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (694) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (694) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (704) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (784) wifi:mode : sta (78:1c:3c:b7:7e:c0)[0m
+[0;32mI (784) wifi:enable tsf[0m
+[0;32mI (794) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (794) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (804) WATER_CTRL: Dang khoi tao LCD I2C addr=0x27 SDA=21 SCL=22[0m
+[0;32mI (894) WATER_CTRL: Da gui chuoi khoi dong len LCD: Water Ctrl Init[0m
+[0;32mI (924) PH: raw=3145.8 voltage=2.535 V[0m
+[0;32mI (924) WATER_CTRL: pH=6.80[0m
+[0;32mI (1964) PH: raw=3138.0 voltage=2.529 V[0m
+[0;32mI (1964) WATER_CTRL: pH=6.84[0m
+[0;32mI (3014) PH: raw=3144.5 voltage=2.534 V[0m
+[0;32mI (3014) WATER_CTRL: pH=6.81[0m
+[0;33mW (3204) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (4054) PH: raw=3149.3 voltage=2.538 V[0m
+[0;32mI (4054) WATER_CTRL: pH=6.79[0m
+[0;32mI (5104) PH: raw=3133.7 voltage=2.525 V[0m
+[0;32mI (5104) WATER_CTRL: pH=6.86[0m
+[0;33mW (5624) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (6144) PH: raw=3135.4 voltage=2.527 V[0m
+[0;32mI (6144) WATER_CTRL: pH=6.85[0m
+[0;32mI (7194) PH: raw=3149.8 voltage=2.538 V[0m
+[0;32mI (7194) WATER_CTRL: pH=6.79[0m
+[0;33mW (8044) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (8234) PH: raw=3146.8 voltage=2.536 V[0m
+[0;32mI (8234) WATER_CTRL: pH=6.80[0m
+[0;32mI (9274) PH: raw=3143.2 voltage=2.533 V[0m
+[0;32mI (9274) WATER_CTRL: pH=6.82[0m
+[0;32mI (10314) PH: raw=3141.0 voltage=2.531 V[0m
+[0;32mI (10314) WATER_CTRL: pH=6.83[0m
+[0;33mW (10454) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (11354) PH: raw=3137.6 voltage=2.528 V[0m
+[0;32mI (11354) WATER_CTRL: pH=6.84[0m
+[0;32mI (12404) PH: raw=3147.9 voltage=2.537 V[0m
+[0;32mI (12404) WATER_CTRL: pH=6.80[0m
+[0;33mW (12874) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (13444) PH: raw=3150.8 voltage=2.539 V[0m
+[0;32mI (13444) WATER_CTRL: pH=6.78[0m
+[0;32mI (14494) PH: raw=3131.8 voltage=2.524 V[0m
+[0;32mI (14494) WATER_CTRL: pH=6.87[0m
+[0;33mW (15284) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (15534) PH: raw=3131.2 voltage=2.523 V[0m
+[0;32mI (15534) WATER_CTRL: pH=6.87[0m
+[0;32mI (16584) PH: raw=3144.3 voltage=2.534 V[0m
+[0;32mI (16584) WATER_CTRL: pH=6.81[0m
+[0;32mI (17634) PH: raw=3132.3 voltage=2.524 V[0m
+[0;32mI (17634) WATER_CTRL: pH=6.87[0m
+[0;33mW (17704) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (18674) PH: raw=3133.4 voltage=2.525 V[0m
+[0;32mI (18674) WATER_CTRL: pH=6.86[0m
+[0;32mI (19724) PH: raw=3137.6 voltage=2.528 V[0m
+[0;32mI (19724) WATER_CTRL: pH=6.84[0m
+[0;33mW (20124) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (20774) PH: raw=3139.1 voltage=2.530 V[0m
+[0;32mI (20774) WATER_CTRL: pH=6.84[0m
+[0;32mI (21814) PH: raw=3146.7 voltage=2.536 V[0m
+[0;32mI (21814) WATER_CTRL: pH=6.80[0m
+[0;33mW (22534) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (22864) PH: raw=3131.2 voltage=2.523 V[0m
+[0;32mI (22864) WATER_CTRL: pH=6.87[0m
+[0;32mI (23914) PH: raw=3149.4 voltage=2.538 V[0m
+[0;32mI (23914) WATER_CTRL: pH=6.79[0m
+[0;33mW (24954) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (24954) PH: raw=3141.0 voltage=2.531 V[0m
+[0;32mI (24954) WATER_CTRL: pH=6.83[0m
+[0;32mI (26004) PH: raw=3133.8 voltage=2.525 V[0m
+[0;32mI (26004) WATER_CTRL: pH=6.86[0m
+[0;32mI (27054) PH: raw=3172.7 voltage=2.557 V[0m
+[0;32mI (27054) WATER_CTRL: pH=6.68[0m
+[0;33mW (27364) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (28094) PH: raw=3173.6 voltage=2.558 V[0m
+[0;32mI (28094) WATER_CTRL: pH=6.68[0m
+[0;32mI (29144) PH: raw=3113.9 voltage=2.509 V[0m
+[0;32mI (29144) WATER_CTRL: pH=6.95[0m
+[0;33mW (29784) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (30184) PH: raw=3132.0 voltage=2.524 V[0m
+[0;32mI (30184) WATER_CTRL: pH=6.87[0m
+[0;32mI (31224) PH: raw=3104.7 voltage=2.502 V[0m
+[0;32mI (31224) WATER_CTRL: pH=6.99[0m
+[0;33mW (32204) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (32264) PH: raw=3101.7 voltage=2.500 V[0m
+[0;32mI (32264) WATER_CTRL: pH=7.00[0m
+[0;32mI (33314) PH: raw=3148.9 voltage=2.538 V[0m
+[0;32mI (33314) WATER_CTRL: pH=6.79[0m
+[0;32mI (34354) PH: raw=3136.1 voltage=2.527 V[0m
+[0;32mI (34354) WATER_CTRL: pH=6.85[0m
+[0;33mW (34614) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (35394) PH: raw=3132.4 voltage=2.524 V[0m
+[0;32mI (35394) WATER_CTRL: pH=6.87[0m
+[0;32mI (36434) PH: raw=3130.7 voltage=2.523 V[0m
+[0;32mI (36434) WATER_CTRL: pH=6.87[0m
+[0;33mW (37034) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (37474) PH: raw=3131.4 voltage=2.523 V[0m
+[0;32mI (37474) WATER_CTRL: pH=6.87[0m
+[0;32mI (38524) PH: raw=3139.6 voltage=2.530 V[0m
+[0;32mI (38524) WATER_CTRL: pH=6.83[0m
+[0;33mW (39444) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (39564) PH: raw=3139.0 voltage=2.530 V[0m
+[0;32mI (39564) WATER_CTRL: pH=6.84[0m
+[0;32mI (40614) PH: raw=3128.0 voltage=2.521 V[0m
+[0;32mI (40614) WATER_CTRL: pH=6.88[0m
+[0;32mI (41654) PH: raw=3126.9 voltage=2.520 V[0m
+[0;32mI (41654) WATER_CTRL: pH=6.89[0m
+[0;33mW (41864) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (42694) PH: raw=3123.4 voltage=2.517 V[0m
+[0;32mI (42694) WATER_CTRL: pH=6.91[0m
+[0;32mI (43744) PH: raw=3139.1 voltage=2.530 V[0m
+[0;32mI (43744) WATER_CTRL: pH=6.84[0m
+[0;33mW (44284) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (44784) PH: raw=3135.9 voltage=2.527 V[0m
+[0;32mI (44784) WATER_CTRL: pH=6.85[0m
+[0;32mI (45834) PH: raw=3135.1 voltage=2.526 V[0m
+[0;32mI (45834) WATER_CTRL: pH=6.85[0m
+[0;33mW (46694) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (46874) PH: raw=3136.8 voltage=2.528 V[0m
+[0;32mI (46874) WATER_CTRL: pH=6.85[0m
+[0;32mI (47924) PH: raw=3123.1 voltage=2.517 V[0m
+[0;32mI (47924) WATER_CTRL: pH=6.91[0m
+[0;32mI (48964) PH: raw=3120.2 voltage=2.514 V[0m
+[0;32mI (48964) WATER_CTRL: pH=6.92[0m
+[0;33mW (49114) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (50004) PH: raw=3121.6 voltage=2.516 V[0m
+[0;32mI (50004) WATER_CTRL: pH=6.91[0m
+[0;32mI (51044) PH: raw=3122.2 voltage=2.516 V[0m
+[0;32mI (51044) WATER_CTRL: pH=6.91[0m
+[0;33mW (51524) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (52084) PH: raw=3125.3 voltage=2.519 V[0m
+[0;32mI (52084) WATER_CTRL: pH=6.90[0m
+[0;32mI (53124) PH: raw=3122.3 voltage=2.516 V[0m
+[0;32mI (53124) WATER_CTRL: pH=6.91[0m
+[0;33mW (53944) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (54164) PH: raw=3115.5 voltage=2.511 V[0m
+[0;32mI (54164) WATER_CTRL: pH=6.94[0m
+[0;32mI (55214) PH: raw=3162.4 voltage=2.548 V[0m
+[0;32mI (55214) WATER_CTRL: pH=6.73[0m
+[0;32mI (56254) PH: raw=3144.4 voltage=2.534 V[0m
+[0;32mI (56254) WATER_CTRL: pH=6.81[0m
+[0;33mW (56364) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (57294) PH: raw=3136.8 voltage=2.528 V[0m
+[0;32mI (57294) WATER_CTRL: pH=6.85[0m
+[0;32mI (58344) PH: raw=3131.3 voltage=2.523 V[0m
+[0;32mI (58344) WATER_CTRL: pH=6.87[0m
+[0;33mW (58774) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (59384) PH: raw=3149.0 voltage=2.538 V[0m
+[0;32mI (59384) WATER_CTRL: pH=6.79[0m
+[0;32mI (60434) PH: raw=3096.9 voltage=2.496 V[0m
+[0;32mI (60434) WATER_CTRL: pH=7.02[0m
+[0;33mW (61194) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (61484) PH: raw=3187.8 voltage=2.569 V[0m
+[0;32mI (61484) WATER_CTRL: pH=6.62[0m
+[0;32mI (62524) PH: raw=3189.9 voltage=2.571 V[0m
+[0;32mI (62524) WATER_CTRL: pH=6.61[0m
+[0;32mI (63574) PH: raw=3108.1 voltage=2.505 V[0m
+[0;32mI (63574) WATER_CTRL: pH=6.97[0m
+[0;33mW (63614) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (64624) PH: raw=3149.1 voltage=2.538 V[0m
+[0;32mI (64624) WATER_CTRL: pH=6.79[0m
+[0;32mI (65664) PH: raw=3116.6 voltage=2.512 V[0m
+[0;32mI (65664) WATER_CTRL: pH=6.94[0m
+[0;33mW (66024) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (66714) PH: raw=3152.0 voltage=2.540 V[0m
+[0;32mI (66714) WATER_CTRL: pH=6.78[0m
+[0;32mI (67764) PH: raw=3095.6 voltage=2.495 V[0m
+[0;32mI (67764) WATER_CTRL: pH=7.03[0m
+[0;33mW (68444) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (68804) PH: raw=3098.1 voltage=2.497 V[0m
+[0;32mI (68804) WATER_CTRL: pH=7.02[0m
+[0;32mI (69854) PH: raw=3183.4 voltage=2.565 V[0m
+[0;32mI (69854) WATER_CTRL: pH=6.64[0m
+[0;33mW (70854) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (70894) PH: raw=3163.2 voltage=2.549 V[0m
+[0;32mI (70894) WATER_CTRL: pH=6.73[0m
+[0;32mI (71934) PH: raw=3125.2 voltage=2.518 V[0m
+[0;32mI (71934) WATER_CTRL: pH=6.90[0m
+[0;32mI (72984) PH: raw=3145.3 voltage=2.535 V[0m
+[0;32mI (72984) WATER_CTRL: pH=6.81[0m
+[0;33mW (73274) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (74024) PH: raw=3176.6 voltage=2.560 V[0m
+[0;32mI (74024) WATER_CTRL: pH=6.67[0m
+[0;32mI (75064) PH: raw=3189.2 voltage=2.570 V[0m
+[0;32mI (75064) WATER_CTRL: pH=6.61[0m
+[0;33mW (75694) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (76104) PH: raw=3183.7 voltage=2.566 V[0m
+[0;32mI (76104) WATER_CTRL: pH=6.64[0m
+[0;32mI (77144) PH: raw=3164.3 voltage=2.550 V[0m
+[0;32mI (77144) WATER_CTRL: pH=6.72[0m
+[0;33mW (78104) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (78184) PH: raw=3126.8 voltage=2.520 V[0m
+[0;32mI (78184) WATER_CTRL: pH=6.89[0m
+[0;32mI (79224) PH: raw=3097.8 voltage=2.496 V[0m
+[0;32mI (79224) WATER_CTRL: pH=7.02[0m
+[0;32mI (80264) PH: raw=3094.5 voltage=2.494 V[0m
+[0;32mI (80264) WATER_CTRL: pH=7.03[0m
+[0;33mW (80524) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (81304) PH: raw=3099.7 voltage=2.498 V[0m
+[0;32mI (81304) WATER_CTRL: pH=7.01[0m
+[0;32mI (82344) PH: raw=3104.8 voltage=2.502 V[0m
+[0;32mI (82344) WATER_CTRL: pH=6.99[0m
+[0;33mW (82934) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (83384) PH: raw=3110.2 voltage=2.506 V[0m
+[0;32mI (83384) WATER_CTRL: pH=6.96[0m
+[0;32mI (84434) PH: raw=3132.8 voltage=2.525 V[0m
+[0;32mI (84434) WATER_CTRL: pH=6.86[0m
+[0;33mW (85354) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (85474) PH: raw=3100.4 voltage=2.498 V[0m
+[0;32mI (85474) WATER_CTRL: pH=7.01[0m
+[0;32mI (86524) PH: raw=3161.0 voltage=2.547 V[0m
+[0;32mI (86524) WATER_CTRL: pH=6.74[0m
+[0;32mI (87574) PH: raw=3096.4 voltage=2.495 V[0m
+[0;32mI (87574) WATER_CTRL: pH=7.03[0m
+[0;33mW (87774) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (88614) PH: raw=3097.7 voltage=2.496 V[0m
+[0;32mI (88614) WATER_CTRL: pH=7.02[0m
+[0;32mI (89664) PH: raw=3186.5 voltage=2.568 V[0m
+[0;32mI (89664) WATER_CTRL: pH=6.62[0m
+[0;33mW (90184) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (90704) PH: raw=3169.7 voltage=2.554 V[0m
+[0;32mI (90704) WATER_CTRL: pH=6.70[0m
+[0;32mI (91744) PH: raw=3153.6 voltage=2.541 V[0m
+[0;32mI (91744) WATER_CTRL: pH=6.77[0m
+[0;33mW (92604) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (92784) PH: raw=3121.8 voltage=2.516 V[0m
+[0;32mI (92784) WATER_CTRL: pH=6.91[0m
+[0;32mI (93834) PH: raw=3138.9 voltage=2.529 V[0m
+[0;32mI (93834) WATER_CTRL: pH=6.84[0m
+[0;32mI (94874) PH: raw=3159.3 voltage=2.546 V[0m
+[0;32mI (94874) WATER_CTRL: pH=6.74[0m
+[0;33mW (95014) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (95914) PH: raw=3183.6 voltage=2.566 V[0m
+[0;32mI (95914) WATER_CTRL: pH=6.64[0m
+[0;32mI (96954) PH: raw=3184.8 voltage=2.566 V[0m
+[0;32mI (96954) WATER_CTRL: pH=6.63[0m
+[0;33mW (97434) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (97994) PH: raw=3181.2 voltage=2.564 V[0m
+[0;32mI (97994) WATER_CTRL: pH=6.65[0m
+[0;32mI (99034) PH: raw=3175.1 voltage=2.559 V[0m
+[0;32mI (99034) WATER_CTRL: pH=6.67[0m
+[0;33mW (99854) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (100074) PH: raw=3147.7 voltage=2.537 V[0m
+[0;32mI (100074) WATER_CTRL: pH=6.80[0m
+[0;32mI (101124) PH: raw=3133.3 voltage=2.525 V[0m
+[0;32mI (101124) WATER_CTRL: pH=6.86[0m
+[0;32mI (102164) PH: raw=3134.2 voltage=2.526 V[0m
+[0;32mI (102164) WATER_CTRL: pH=6.86[0m
+[0;33mW (102264) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (103204) PH: raw=3148.7 voltage=2.537 V[0m
+[0;32mI (103204) WATER_CTRL: pH=6.79[0m
+[0;32mI (104254) PH: raw=3117.6 voltage=2.512 V[0m
+[0;32mI (104254) WATER_CTRL: pH=6.93[0m
+[0;33mW (104684) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (105294) PH: raw=3119.9 voltage=2.514 V[0m
+[0;32mI (105294) WATER_CTRL: pH=6.92[0m
+[0;32mI (106344) PH: raw=3163.4 voltage=2.549 V[0m
+[0;32mI (106344) WATER_CTRL: pH=6.73[0m
+[0;33mW (107094) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (107394) PH: raw=3119.7 voltage=2.514 V[0m
+[0;32mI (107394) WATER_CTRL: pH=6.92[0m
+[0;32mI (108434) PH: raw=3126.2 voltage=2.519 V[0m
+[0;32mI (108434) WATER_CTRL: pH=6.89[0m
+[0;32mI (109484) PH: raw=3103.3 voltage=2.501 V[0m
+[0;32mI (109484) WATER_CTRL: pH=7.00[0m
+[0;33mW (109514) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (110534) PH: raw=3163.8 voltage=2.550 V[0m
+[0;32mI (110534) WATER_CTRL: pH=6.72[0m
+[0;32mI (111574) PH: raw=3186.2 voltage=2.568 V[0m
+[0;32mI (111574) WATER_CTRL: pH=6.62[0m
+[0;33mW (111934) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (112614) PH: raw=3192.2 voltage=2.572 V[0m
+[0;32mI (112614) WATER_CTRL: pH=6.60[0m
+[0;32mI (113664) PH: raw=3104.9 voltage=2.502 V[0m
+[0;32mI (113664) WATER_CTRL: pH=6.99[0m
+[0;33mW (114344) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (114704) PH: raw=3116.9 voltage=2.512 V[0m
+[0;32mI (114704) WATER_CTRL: pH=6.93[0m
+[0;32mI (115754) PH: raw=3126.3 voltage=2.519 V[0m
+[0;32mI (115754) WATER_CTRL: pH=6.89[0m
+[0;33mW (116764) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (116794) PH: raw=3095.5 voltage=2.495 V[0m
+[0;32mI (116794) WATER_CTRL: pH=7.03[0m
+[0;32mI (117834) PH: raw=3094.1 voltage=2.493 V[0m
+[0;32mI (117834) WATER_CTRL: pH=7.04[0m
+[0;32mI (118884) PH: raw=3190.0 voltage=2.571 V[0m
+[0;32mI (118884) WATER_CTRL: pH=6.61[0m
+[0;33mW (119184) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (119924) PH: raw=3186.5 voltage=2.568 V[0m
+[0;32mI (119924) WATER_CTRL: pH=6.62[0m
+[0;32mI (120974) PH: raw=3112.9 voltage=2.509 V[0m
+[0;32mI (120974) WATER_CTRL: pH=6.95[0m
+[0;33mW (121594) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (122014) PH: raw=3121.4 voltage=2.515 V[0m
+[0;32mI (122014) WATER_CTRL: pH=6.91[0m
+[0;32mI (123054) PH: raw=3126.8 voltage=2.520 V[0m
+[0;32mI (123054) WATER_CTRL: pH=6.89[0m
+[0;33mW (124014) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (124094) PH: raw=3140.2 voltage=2.531 V[0m
+[0;32mI (124094) WATER_CTRL: pH=6.83[0m

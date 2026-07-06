@@ -1,0 +1,119 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=3306ch (209004) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00043094 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00047088 vaddr=40080000 size=08f90h ( 36752) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a50c0h (676032) map[0m
+[0;32mI (413) esp_image: segment 4: paddr=000f50e8 vaddr=40088f90 size=0fff0h ( 65520) load[0m
+[0;32mI (438) esp_image: segment 5: paddr=001050e0 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (450) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (461) cpu_start: Multicore app[0m
+[0;32mI (469) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (470) app_init: Project name:     iot[0m
+[0;32mI (473) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 27 2026 18:36:26[0m
+[0;32mI (481) app_init: ELF file SHA256:  c330f3c9a...[0m
+[0;32mI (486) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (491) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (503) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (509) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8778 len 00027888 (158 KiB): DRAM[0m
+[0;32mI (519) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (524) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (530) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (537) spi_flash: detected chip: generic[0m
+[0;32mI (539) spi_flash: flash io: dio[0m
+[0;33mW (542) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (554) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (565) main_task: Started on CPU0[0m
+[0;32mI (575) main_task: Calling app_main()[0m
+[0;32mI (605) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (605) WIFI_PORTAL: Dang ket noi WiFi SSID: ipx[0m
+[0;32mI (615) wifi:wifi driver task: 3ffc1130, prio:23, stack:6656, core=0[0m
+[0;32mI (635) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (635) wifi:wifi certification version: v7.0[0m
+[0;32mI (635) wifi:config NVS flash: enabled[0m
+[0;32mI (635) wifi:config nano formatting: disabled[0m
+[0;32mI (635) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (645) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (645) wifi:Init management short buffer num: 32[0m
+[0;32mI (645) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (655) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (655) wifi:Init static rx buffer num: 10[0m
+[0;32mI (665) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (665) wifi_init: rx ba win: 6[0m
+[0;32mI (665) wifi_init: accept mbox: 6[0m
+[0;32mI (675) wifi_init: tcpip mbox: 32[0m
+[0;32mI (675) wifi_init: udp mbox: 6[0m
+[0;32mI (675) wifi_init: tcp mbox: 6[0m
+[0;32mI (675) wifi_init: tcp tx win: 5760[0m
+[0;32mI (685) wifi_init: tcp rx win: 5760[0m
+[0;32mI (685) wifi_init: tcp mss: 1440[0m
+[0;32mI (685) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (695) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (695) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (705) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (785) wifi:mode : sta (78:1c:3c:b7:7e:c0)[0m
+[0;32mI (785) wifi:enable tsf[0m
+[0;32mI (795) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (795) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (805) WATER_CTRL: Dang khoi tao LCD I2C addr=0x27 SDA=21 SCL=22[0m
+[0;32mI (885) WATER_CTRL: Da gui chuoi khoi dong len LCD: Water Ctrl Init[0m
+[0;32mI (885) gpio: GPIO[5]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (885) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;33mW (1245) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (2635) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (3205) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (4025) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (5415) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (5615) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (6805) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (8035) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (8195) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (9585) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (10445) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (10975) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (12365) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (12865) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (13755) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (15145) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (15275) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (16535) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (17695) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (17925) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (19315) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (20105) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (20705) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (22095) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (22525) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (23485) WATER_CTRL: Khong doc duoc HC-SR04[0m

@@ -1,0 +1,758 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FA�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=32d1ch (208156) map[0m
+[0;32mI (160) esp_image: segment 1: paddr=00042d44 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00046d38 vaddr=40080000 size=092e0h ( 37600) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a4a10h (674320) map[0m
+[0;32mI (412) esp_image: segment 4: paddr=000f4a38 vaddr=400892e0 size=0fca0h ( 64672) load[0m
+[0;32mI (437) esp_image: segment 5: paddr=001046e0 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (449) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (460) cpu_start: Multicore app[0m
+[0;32mI (468) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (469) app_init: Project name:     iot[0m
+[0;32mI (472) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 22 2026 22:05:10[0m
+[0;32mI (481) app_init: ELF file SHA256:  2ced03664...[0m
+[0;32mI (485) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (490) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (502) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (513) heap_init: At 3FFB8768 len 00027898 (158 KiB): DRAM[0m
+[0;32mI (518) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (523) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (529) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (536) spi_flash: detected chip: generic[0m
+[0;32mI (538) spi_flash: flash io: dio[0m
+[0;33mW (541) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (553) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (564) main_task: Started on CPU0[0m
+[0;32mI (574) main_task: Calling app_main()[0m
+[0;32mI (614) wifi:wifi driver task: 3ffc07ec, prio:23, stack:6656, core=0[0m
+[0;32mI (624) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (634) wifi:wifi certification version: v7.0[0m
+[0;32mI (634) wifi:config NVS flash: enabled[0m
+[0;32mI (634) wifi:config nano formatting: disabled[0m
+[0;32mI (634) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (634) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (644) wifi:Init management short buffer num: 32[0m
+[0;32mI (644) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (654) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (654) wifi:Init static rx buffer num: 10[0m
+[0;32mI (654) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (664) wifi_init: rx ba win: 6[0m
+[0;32mI (664) wifi_init: accept mbox: 6[0m
+[0;32mI (664) wifi_init: tcpip mbox: 32[0m
+[0;32mI (674) wifi_init: udp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp tx win: 5760[0m
+[0;32mI (684) wifi_init: tcp rx win: 5760[0m
+[0;32mI (684) wifi_init: tcp mss: 1440[0m
+[0;32mI (684) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (694) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (704) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (774) wifi:mode : softAP (78:1c:3c:b7:7e:c1)[0m
+[0;32mI (784) wifi:Total power save buffer number: 16[0m
+[0;32mI (784) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (784) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (784) WIFI_PORTAL: Chua co WiFi. Ket noi AP 'ESP32-WATER-SETUP' mat khau '12345678', mo http://192.168.4.1[0m
+[0;32mI (794) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (814) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (814) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (894) gpio: GPIO[5]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (894) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (904) WATER_CTRL: pH=20.89[0m
+[0;32mI (904) WATER_CTRL: dist=64.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (1944) WATER_CTRL: pH=20.89[0m
+[0;32mI (1954) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (2984) WATER_CTRL: pH=20.89[0m
+[0;32mI (2994) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (4024) WATER_CTRL: pH=20.89[0m
+[0;32mI (4034) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (5064) WATER_CTRL: pH=20.89[0m
+[0;32mI (5074) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (6104) WATER_CTRL: pH=20.89[0m
+[0;32mI (6114) WATER_CTRL: dist=167.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (7144) WATER_CTRL: pH=20.89[0m
+[0;32mI (7154) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (8184) WATER_CTRL: pH=20.89[0m
+[0;32mI (8194) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (9224) WATER_CTRL: pH=20.09[0m
+[0;32mI (9234) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (10264) WATER_CTRL: pH=19.45[0m
+[0;32mI (10274) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (11304) WATER_CTRL: pH=19.25[0m
+[0;32mI (11314) WATER_CTRL: dist=163.4 cm, level=0.0 cm, mode=1[0m
+[0;32mI (12344) WATER_CTRL: pH=19.32[0m
+[0;32mI (12354) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (13384) WATER_CTRL: pH=19.57[0m
+[0;32mI (13394) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (14424) WATER_CTRL: pH=19.84[0m
+[0;32mI (14434) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (15464) WATER_CTRL: pH=20.06[0m
+[0;32mI (15474) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (16504) WATER_CTRL: pH=20.21[0m
+[0;32mI (16514) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (17544) WATER_CTRL: pH=20.36[0m
+[0;32mI (17554) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (18584) WATER_CTRL: pH=20.58[0m
+[0;32mI (18594) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (19624) WATER_CTRL: pH=20.50[0m
+[0;32mI (19634) WATER_CTRL: dist=152.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (20664) WATER_CTRL: pH=20.54[0m
+[0;32mI (20674) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (21704) WATER_CTRL: pH=20.57[0m
+[0;32mI (21714) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (22744) WATER_CTRL: pH=20.52[0m
+[0;32mI (22754) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (23784) WATER_CTRL: pH=20.53[0m
+[0;32mI (23794) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (24824) WATER_CTRL: pH=20.46[0m
+[0;32mI (24834) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (25864) WATER_CTRL: pH=20.32[0m
+[0;32mI (25874) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (26904) WATER_CTRL: pH=20.34[0m
+[0;32mI (26914) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (27944) WATER_CTRL: pH=19.89[0m
+[0;32mI (27954) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (28984) WATER_CTRL: pH=20.40[0m
+[0;32mI (28994) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (30024) WATER_CTRL: pH=19.46[0m
+[0;32mI (30034) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (31064) WATER_CTRL: pH=19.42[0m
+[0;32mI (31074) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (32024) wifi:new:<1,1>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (32024) wifi:station: e0:0a:f6:b5:2a:3b join, AID=1, bgn, 40U[0m
+[0;32mI (32104) WATER_CTRL: pH=19.69[0m
+[0;32mI (32114) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (32164) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;32mI (32174) wifi:<ba-add>idx:2 (ifx:1, e0:0a:f6:b5:2a:3b), tid:0, ssn:3, winSize:64[0m
+[0;32mI (33154) WATER_CTRL: pH=20.89[0m
+[0;32mI (33164) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (34194) WATER_CTRL: pH=20.89[0m
+[0;32mI (34204) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (35234) WATER_CTRL: pH=20.89[0m
+[0;32mI (35244) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (36284) WATER_CTRL: pH=20.89[0m
+[0;32mI (36284) WATER_CTRL: dist=63.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (37324) WATER_CTRL: pH=20.89[0m
+[0;32mI (37334) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (38364) WATER_CTRL: pH=20.89[0m
+[0;32mI (38374) WATER_CTRL: dist=125.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (39404) WATER_CTRL: pH=20.89[0m
+[0;32mI (39414) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (40444) WATER_CTRL: pH=20.89[0m
+[0;32mI (40454) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (41484) WATER_CTRL: pH=20.89[0m
+[0;32mI (41494) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (42524) WATER_CTRL: pH=20.89[0m
+[0;32mI (42534) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (43564) WATER_CTRL: pH=20.89[0m
+[0;32mI (43574) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (44604) WATER_CTRL: pH=20.89[0m
+[0;32mI (44614) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (45644) WATER_CTRL: pH=20.89[0m
+[0;32mI (45654) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;33mW (46264) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (46274) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (46684) WATER_CTRL: pH=20.88[0m
+[0;32mI (46694) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (47724) WATER_CTRL: pH=20.89[0m
+[0;32mI (47734) WATER_CTRL: dist=151.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (48764) WATER_CTRL: pH=20.89[0m
+[0;32mI (48774) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (49804) WATER_CTRL: pH=20.89[0m
+[0;32mI (49814) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (50844) WATER_CTRL: pH=20.89[0m
+[0;32mI (50854) WATER_CTRL: dist=163.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (51884) WATER_CTRL: pH=20.89[0m
+[0;32mI (51884) WATER_CTRL: dist=83.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (52924) WATER_CTRL: pH=20.89[0m
+[0;32mI (52934) WATER_CTRL: dist=125.4 cm, level=0.0 cm, mode=1[0m
+[0;32mI (53964) WATER_CTRL: pH=20.89[0m
+[0;32mI (53974) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (55004) WATER_CTRL: pH=20.89[0m
+[0;32mI (55014) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (56044) WATER_CTRL: pH=20.89[0m
+[0;32mI (56054) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (57084) WATER_CTRL: pH=20.89[0m
+[0;32mI (57094) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (58124) WATER_CTRL: pH=20.89[0m
+[0;32mI (58134) WATER_CTRL: dist=163.4 cm, level=0.0 cm, mode=1[0m
+[0;32mI (59164) WATER_CTRL: pH=20.89[0m
+[0;32mI (59174) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (60204) WATER_CTRL: pH=20.89[0m
+[0;32mI (60214) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (61244) WATER_CTRL: pH=20.89[0m
+[0;32mI (61254) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (62284) WATER_CTRL: pH=20.89[0m
+[0;32mI (62294) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (63324) WATER_CTRL: pH=20.89[0m
+[0;32mI (63334) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (64364) WATER_CTRL: pH=20.89[0m
+[0;32mI (64374) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;33mW (64734) httpd_parse: parse_block: request URI/header too long[0m
+[0;33mW (64734) httpd_txrx: httpd_resp_send_err: 431 Request Header Fields Too Large - Header fields are too long[0m
+[0;32mI (65404) WATER_CTRL: pH=20.89[0m
+[0;32mI (65414) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (66444) WATER_CTRL: pH=20.89[0m
+[0;32mI (66454) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (67484) WATER_CTRL: pH=20.89[0m
+[0;32mI (67494) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (68524) WATER_CTRL: pH=20.89[0m
+[0;32mI (68534) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (69564) WATER_CTRL: pH=20.89[0m
+[0;32mI (69574) WATER_CTRL: dist=144.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (70614) WATER_CTRL: pH=20.89[0m
+[0;32mI (70614) WATER_CTRL: dist=69.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (71654) WATER_CTRL: pH=20.89[0m
+[0;32mI (71664) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (72694) WATER_CTRL: pH=20.89[0m
+[0;32mI (72704) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (73734) WATER_CTRL: pH=20.89[0m
+[0;32mI (73744) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (74774) WATER_CTRL: pH=20.89[0m
+[0;32mI (74784) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (75814) WATER_CTRL: pH=20.89[0m
+[0;32mI (75824) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (76854) WATER_CTRL: pH=20.89[0m
+[0;32mI (76864) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (77894) WATER_CTRL: pH=20.89[0m
+[0;32mI (77894) WATER_CTRL: dist=65.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (78924) WATER_CTRL: pH=20.89[0m
+[0;32mI (78934) WATER_CTRL: dist=120.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (79964) WATER_CTRL: pH=20.89[0m
+[0;32mI (79974) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (81004) WATER_CTRL: pH=20.89[0m
+[0;32mI (81014) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (82044) WATER_CTRL: pH=20.89[0m
+[0;32mI (82054) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (83084) WATER_CTRL: pH=20.89[0m
+[0;32mI (83084) WATER_CTRL: dist=84.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (84124) WATER_CTRL: pH=20.89[0m
+[0;32mI (84124) WATER_CTRL: dist=90.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (85164) WATER_CTRL: pH=20.89[0m
+[0;32mI (85174) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (86204) WATER_CTRL: pH=20.89[0m
+[0;32mI (86214) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (87244) WATER_CTRL: pH=20.89[0m
+[0;32mI (87254) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (88284) WATER_CTRL: pH=20.89[0m
+[0;32mI (88294) WATER_CTRL: dist=148.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (89324) WATER_CTRL: pH=20.89[0m
+[0;32mI (89334) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (90364) WATER_CTRL: pH=20.89[0m
+[0;32mI (90374) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (91404) WATER_CTRL: pH=20.89[0m
+[0;32mI (91414) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (92444) WATER_CTRL: pH=20.89[0m
+[0;32mI (92454) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (93484) WATER_CTRL: pH=20.89[0m
+[0;32mI (93494) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (94524) WATER_CTRL: pH=20.89[0m
+[0;32mI (94534) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (95564) WATER_CTRL: pH=20.89[0m
+[0;32mI (95574) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (96604) WATER_CTRL: pH=20.89[0m
+[0;32mI (96614) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (97644) WATER_CTRL: pH=20.89[0m
+[0;32mI (97654) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (98684) WATER_CTRL: pH=20.89[0m
+[0;32mI (98694) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (99724) WATER_CTRL: pH=20.89[0m
+[0;32mI (99734) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (100764) WATER_CTRL: pH=20.89[0m
+[0;32mI (100774) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (101804) WATER_CTRL: pH=20.89[0m
+[0;32mI (101814) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (102844) WATER_CTRL: pH=20.89[0m
+[0;32mI (102854) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (103884) WATER_CTRL: pH=20.89[0m
+[0;32mI (103894) WATER_CTRL: dist=172.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (104924) WATER_CTRL: pH=20.89[0m
+[0;32mI (104934) WATER_CTRL: dist=136.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (105964) WATER_CTRL: pH=20.89[0m
+[0;32mI (105974) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (107004) WATER_CTRL: pH=20.89[0m
+[0;32mI (107014) WATER_CTRL: dist=119.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (108044) WATER_CTRL: pH=20.89[0m
+[0;32mI (108054) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (109084) WATER_CTRL: pH=20.89[0m
+[0;32mI (109094) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (110124) WATER_CTRL: pH=20.89[0m
+[0;32mI (110134) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (111164) WATER_CTRL: pH=20.89[0m
+[0;32mI (111174) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (112204) WATER_CTRL: pH=20.89[0m
+[0;32mI (112214) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (113244) WATER_CTRL: pH=20.89[0m
+[0;32mI (113254) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (114284) WATER_CTRL: pH=20.89[0m
+[0;32mI (114284) WATER_CTRL: dist=78.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (115324) WATER_CTRL: pH=20.89[0m
+[0;32mI (115334) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (116364) WATER_CTRL: pH=20.89[0m
+[0;32mI (116374) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;33mW (117024) httpd_parse: parse_block: request URI/header too long[0m
+[0;33mW (117024) httpd_txrx: httpd_resp_send_err: 431 Request Header Fields Too Large - Header fields are too long[0m
+[0;32mI (117404) WATER_CTRL: pH=20.89[0m
+[0;32mI (117414) WATER_CTRL: dist=155.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (118444) WATER_CTRL: pH=20.89[0m
+[0;32mI (118454) WATER_CTRL: dist=108.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (119484) WATER_CTRL: pH=20.89[0m
+[0;32mI (119494) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (120524) WATER_CTRL: pH=20.89[0m
+[0;32mI (120534) WATER_CTRL: dist=163.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (121564) WATER_CTRL: pH=20.89[0m
+[0;32mI (121574) WATER_CTRL: dist=177.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (122604) WATER_CTRL: pH=20.89[0m
+[0;32mI (122614) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (123644) WATER_CTRL: pH=20.89[0m
+[0;32mI (123654) WATER_CTRL: dist=118.1 cm, level=0.0 cm, mode=1[0m
+[0;33mW (124394) httpd_parse: parse_block: request URI/header too long[0m
+[0;33mW (124394) httpd_txrx: httpd_resp_send_err: 431 Request Header Fields Too Large - Header fields are too long[0m
+[0;32mI (124684) WATER_CTRL: pH=20.89[0m
+[0;32mI (124694) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (125724) WATER_CTRL: pH=20.89[0m
+[0;32mI (125734) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (126764) WATER_CTRL: pH=20.89[0m
+[0;32mI (126774) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (127804) WATER_CTRL: pH=20.89[0m
+[0;32mI (127814) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (128844) WATER_CTRL: pH=20.89[0m
+[0;32mI (128854) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (129884) WATER_CTRL: pH=20.89[0m
+[0;32mI (129894) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (130924) WATER_CTRL: pH=20.89[0m
+[0;32mI (130934) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (131964) WATER_CTRL: pH=20.89[0m
+[0;32mI (131964) WATER_CTRL: dist=92.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (133004) WATER_CTRL: pH=20.89[0m
+[0;32mI (133014) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (134044) WATER_CTRL: pH=20.89[0m
+[0;32mI (134054) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (135084) WATER_CTRL: pH=20.89[0m
+[0;32mI (135094) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (136124) WATER_CTRL: pH=20.89[0m
+[0;32mI (136134) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (137164) WATER_CTRL: pH=20.89[0m
+[0;32mI (137174) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (138204) WATER_CTRL: pH=20.89[0m
+[0;32mI (138214) WATER_CTRL: dist=139.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (139244) WATER_CTRL: pH=20.89[0m
+[0;32mI (139244) WATER_CTRL: dist=74.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (140284) WATER_CTRL: pH=20.89[0m
+[0;32mI (140294) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (141324) WATER_CTRL: pH=20.89[0m
+[0;32mI (141334) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (142364) WATER_CTRL: pH=20.89[0m
+[0;32mI (142374) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (143404) WATER_CTRL: pH=20.89[0m
+[0;32mI (143414) WATER_CTRL: dist=162.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (144444) WATER_CTRL: pH=20.89[0m
+[0;32mI (144454) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (145484) WATER_CTRL: pH=20.89[0m
+[0;32mI (145494) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (146524) WATER_CTRL: pH=20.89[0m
+[0;32mI (146534) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (147564) WATER_CTRL: pH=20.89[0m
+[0;32mI (147574) WATER_CTRL: dist=157.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (148604) WATER_CTRL: pH=20.89[0m
+[0;32mI (148614) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (149644) WATER_CTRL: pH=20.89[0m
+[0;32mI (149654) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (150684) WATER_CTRL: pH=20.89[0m
+[0;32mI (150684) WATER_CTRL: dist=77.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (151724) WATER_CTRL: pH=20.89[0m
+[0;32mI (151724) WATER_CTRL: dist=72.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (152764) WATER_CTRL: pH=20.89[0m
+[0;32mI (152774) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (153804) WATER_CTRL: pH=20.89[0m
+[0;32mI (153814) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (154844) WATER_CTRL: pH=20.89[0m
+[0;32mI (154854) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (155884) WATER_CTRL: pH=20.89[0m
+[0;32mI (155894) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (156924) WATER_CTRL: pH=20.89[0m
+[0;32mI (156934) WATER_CTRL: dist=126.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (157964) WATER_CTRL: pH=20.89[0m
+[0;32mI (157974) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (159004) WATER_CTRL: pH=20.89[0m
+[0;32mI (159014) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (160044) WATER_CTRL: pH=20.89[0m
+[0;32mI (160054) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (161084) WATER_CTRL: pH=20.89[0m
+[0;32mI (161094) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (162124) WATER_CTRL: pH=20.89[0m
+[0;32mI (162134) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (163164) WATER_CTRL: pH=20.89[0m
+[0;32mI (163174) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (164204) WATER_CTRL: pH=20.89[0m
+[0;32mI (164214) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (165244) WATER_CTRL: pH=20.89[0m
+[0;32mI (165254) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (166284) WATER_CTRL: pH=20.89[0m
+[0;32mI (166294) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (167324) WATER_CTRL: pH=20.89[0m
+[0;32mI (167334) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (168364) WATER_CTRL: pH=20.89[0m
+[0;32mI (168374) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (169404) WATER_CTRL: pH=20.89[0m
+[0;32mI (169414) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (170454) WATER_CTRL: pH=20.89[0m
+[0;32mI (170464) WATER_CTRL: dist=111.4 cm, level=0.0 cm, mode=1[0m
+[0;32mI (171494) WATER_CTRL: pH=20.89[0m
+[0;32mI (171504) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (172534) WATER_CTRL: pH=20.89[0m
+[0;32mI (172544) WATER_CTRL: dist=163.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (173574) WATER_CTRL: pH=20.89[0m
+[0;32mI (173584) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (174614) WATER_CTRL: pH=20.89[0m
+[0;32mI (174624) WATER_CTRL: dist=162.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (175654) WATER_CTRL: pH=20.89[0m
+[0;32mI (175664) WATER_CTRL: dist=126.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (176694) WATER_CTRL: pH=20.89[0m
+[0;32mI (176704) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (177734) WATER_CTRL: pH=20.89[0m
+[0;32mI (177734) WATER_CTRL: dist=79.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (178774) WATER_CTRL: pH=20.89[0m
+[0;32mI (178784) WATER_CTRL: dist=110.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (179814) WATER_CTRL: pH=20.89[0m
+[0;32mI (179824) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (180854) WATER_CTRL: pH=20.89[0m
+[0;32mI (180864) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (181894) WATER_CTRL: pH=20.89[0m
+[0;32mI (181904) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (182934) WATER_CTRL: pH=20.89[0m
+[0;32mI (182944) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (183974) WATER_CTRL: pH=20.89[0m
+[0;32mI (183984) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (185014) WATER_CTRL: pH=20.89[0m
+[0;32mI (185024) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (186054) WATER_CTRL: pH=20.89[0m
+[0;32mI (186064) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (187094) WATER_CTRL: pH=20.89[0m
+[0;32mI (187104) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (188134) WATER_CTRL: pH=20.89[0m
+[0;32mI (188144) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (189174) WATER_CTRL: pH=20.89[0m
+[0;32mI (189184) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (190214) WATER_CTRL: pH=20.89[0m
+[0;32mI (190224) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (191254) WATER_CTRL: pH=20.89[0m
+[0;32mI (191264) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (192294) WATER_CTRL: pH=20.89[0m
+[0;32mI (192304) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (193334) WATER_CTRL: pH=20.89[0m
+[0;32mI (193344) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (194374) WATER_CTRL: pH=20.89[0m
+[0;32mI (194384) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (195414) WATER_CTRL: pH=20.89[0m
+[0;32mI (195424) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (196454) WATER_CTRL: pH=20.89[0m
+[0;32mI (196464) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (197494) WATER_CTRL: pH=20.89[0m
+[0;32mI (197504) WATER_CTRL: dist=119.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (198534) WATER_CTRL: pH=20.89[0m
+[0;32mI (198544) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (199574) WATER_CTRL: pH=20.89[0m
+[0;32mI (199584) WATER_CTRL: dist=125.4 cm, level=0.0 cm, mode=1[0m
+[0;32mI (200614) WATER_CTRL: pH=20.89[0m
+[0;32mI (200624) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (201654) WATER_CTRL: pH=20.89[0m
+[0;32mI (201664) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (202694) WATER_CTRL: pH=20.89[0m
+[0;32mI (202704) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (203734) WATER_CTRL: pH=20.89[0m
+[0;32mI (203744) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (204774) WATER_CTRL: pH=20.89[0m
+[0;32mI (204784) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (205814) WATER_CTRL: pH=20.89[0m
+[0;32mI (205824) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (206854) WATER_CTRL: pH=20.89[0m
+[0;32mI (206854) WATER_CTRL: dist=77.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (207894) WATER_CTRL: pH=20.89[0m
+[0;32mI (207904) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (208934) WATER_CTRL: pH=20.89[0m
+[0;32mI (208944) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (209974) WATER_CTRL: pH=20.89[0m
+[0;32mI (209984) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (211014) WATER_CTRL: pH=20.89[0m
+[0;32mI (211014) WATER_CTRL: dist=92.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (212054) WATER_CTRL: pH=20.89[0m
+[0;32mI (212064) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (213094) WATER_CTRL: pH=20.89[0m
+[0;32mI (213104) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (214134) WATER_CTRL: pH=20.89[0m
+[0;32mI (214144) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (215174) WATER_CTRL: pH=20.89[0m
+[0;32mI (215184) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (216214) WATER_CTRL: pH=20.89[0m
+[0;32mI (216224) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (217254) WATER_CTRL: pH=20.89[0m
+[0;32mI (217264) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (218294) WATER_CTRL: pH=20.89[0m
+[0;32mI (218304) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (219334) WATER_CTRL: pH=20.89[0m
+[0;32mI (219344) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (220374) WATER_CTRL: pH=20.89[0m
+[0;32mI (220384) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (221414) WATER_CTRL: pH=20.89[0m
+[0;32mI (221424) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (222454) WATER_CTRL: pH=20.89[0m
+[0;32mI (222464) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (223494) WATER_CTRL: pH=20.89[0m
+[0;32mI (223494) WATER_CTRL: dist=78.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (224534) WATER_CTRL: pH=20.89[0m
+[0;32mI (224544) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (225574) WATER_CTRL: pH=20.89[0m
+[0;32mI (225584) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (226614) WATER_CTRL: pH=20.89[0m
+[0;32mI (226624) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (227654) WATER_CTRL: pH=20.89[0m
+[0;32mI (227664) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (228694) WATER_CTRL: pH=20.89[0m
+[0;32mI (228704) WATER_CTRL: dist=160.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (229734) WATER_CTRL: pH=20.89[0m
+[0;32mI (229744) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (230774) WATER_CTRL: pH=20.89[0m
+[0;32mI (230784) WATER_CTRL: dist=129.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (231814) WATER_CTRL: pH=20.89[0m
+[0;32mI (231824) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (232854) WATER_CTRL: pH=20.89[0m
+[0;32mI (232864) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (233894) WATER_CTRL: pH=20.89[0m
+[0;32mI (233904) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (234934) WATER_CTRL: pH=20.89[0m
+[0;32mI (234944) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (235974) WATER_CTRL: pH=20.89[0m
+[0;32mI (235984) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (237014) WATER_CTRL: pH=20.89[0m
+[0;32mI (237024) WATER_CTRL: dist=104.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (238054) WATER_CTRL: pH=20.89[0m
+[0;32mI (238054) WATER_CTRL: dist=65.4 cm, level=0.0 cm, mode=1[0m
+[0;32mI (239094) WATER_CTRL: pH=20.89[0m
+[0;32mI (239104) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (240134) WATER_CTRL: pH=20.89[0m
+[0;32mI (240144) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (241174) WATER_CTRL: pH=20.89[0m
+[0;32mI (241184) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (242214) WATER_CTRL: pH=20.89[0m
+[0;32mI (242224) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (243254) WATER_CTRL: pH=20.89[0m
+[0;32mI (243264) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (244294) WATER_CTRL: pH=20.89[0m
+[0;32mI (244294) WATER_CTRL: dist=71.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (245334) WATER_CTRL: pH=20.89[0m
+[0;32mI (245344) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (246374) WATER_CTRL: pH=20.89[0m
+[0;32mI (246384) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (247414) WATER_CTRL: pH=20.89[0m
+[0;32mI (247424) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (248454) WATER_CTRL: pH=20.89[0m
+[0;32mI (248464) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (249494) WATER_CTRL: pH=20.89[0m
+[0;32mI (249504) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (250534) WATER_CTRL: pH=20.89[0m
+[0;32mI (250544) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (251574) WATER_CTRL: pH=20.89[0m
+[0;32mI (251584) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (252614) WATER_CTRL: pH=20.89[0m
+[0;32mI (252624) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (253664) WATER_CTRL: pH=20.89[0m
+[0;32mI (253674) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (254704) WATER_CTRL: pH=20.89[0m
+[0;32mI (254714) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (255744) WATER_CTRL: pH=20.89[0m
+[0;32mI (255754) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (256784) WATER_CTRL: pH=20.89[0m
+[0;32mI (256794) WATER_CTRL: dist=166.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (257824) WATER_CTRL: pH=20.89[0m
+[0;32mI (257834) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (258864) WATER_CTRL: pH=20.89[0m
+[0;32mI (258864) WATER_CTRL: dist=89.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (259904) WATER_CTRL: pH=20.89[0m
+[0;32mI (259914) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (260944) WATER_CTRL: pH=20.89[0m
+[0;32mI (260954) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (261984) WATER_CTRL: pH=20.89[0m
+[0;32mI (261994) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (263024) WATER_CTRL: pH=20.89[0m
+[0;32mI (263034) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (264064) WATER_CTRL: pH=20.89[0m
+[0;32mI (264074) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (265104) WATER_CTRL: pH=20.89[0m
+[0;32mI (265114) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (266144) WATER_CTRL: pH=20.89[0m
+[0;32mI (266154) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (267184) WATER_CTRL: pH=20.89[0m
+[0;32mI (267194) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (268224) WATER_CTRL: pH=20.89[0m
+[0;32mI (268234) WATER_CTRL: dist=173.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (269264) WATER_CTRL: pH=20.89[0m
+[0;32mI (269274) WATER_CTRL: dist=136.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (270304) WATER_CTRL: pH=20.89[0m
+[0;32mI (270304) WATER_CTRL: dist=69.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (271344) WATER_CTRL: pH=20.89[0m
+[0;32mI (271354) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (272384) WATER_CTRL: pH=20.89[0m
+[0;32mI (272394) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (273424) WATER_CTRL: pH=20.89[0m
+[0;32mI (273434) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (274464) WATER_CTRL: pH=20.89[0m
+[0;32mI (274474) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (275504) WATER_CTRL: pH=20.89[0m
+[0;32mI (275514) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (276554) WATER_CTRL: pH=20.89[0m
+[0;32mI (276564) WATER_CTRL: dist=165.4 cm, level=0.0 cm, mode=1[0m
+[0;32mI (277594) WATER_CTRL: pH=20.89[0m
+[0;32mI (277604) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (278634) WATER_CTRL: pH=20.89[0m
+[0;32mI (278644) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (279674) WATER_CTRL: pH=20.89[0m
+[0;32mI (279684) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (280714) WATER_CTRL: pH=20.89[0m
+[0;32mI (280724) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (281754) WATER_CTRL: pH=20.89[0m
+[0;32mI (281764) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (282794) WATER_CTRL: pH=20.89[0m
+[0;32mI (282804) WATER_CTRL: dist=110.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (283834) WATER_CTRL: pH=20.89[0m
+[0;32mI (283844) WATER_CTRL: dist=143.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (284874) WATER_CTRL: pH=20.89[0m
+[0;32mI (284884) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (285914) WATER_CTRL: pH=20.89[0m
+[0;32mI (285924) WATER_CTRL: dist=107.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (286954) WATER_CTRL: pH=20.89[0m
+[0;32mI (286964) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (287994) WATER_CTRL: pH=20.89[0m
+[0;32mI (288004) WATER_CTRL: dist=162.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (289034) WATER_CTRL: pH=20.89[0m
+[0;32mI (289044) WATER_CTRL: dist=162.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (290074) WATER_CTRL: pH=20.89[0m
+[0;32mI (290084) WATER_CTRL: dist=162.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (291114) WATER_CTRL: pH=20.89[0m
+[0;32mI (291124) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (292154) WATER_CTRL: pH=20.89[0m
+[0;32mI (292164) WATER_CTRL: dist=162.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (293194) WATER_CTRL: pH=20.89[0m
+[0;32mI (293204) WATER_CTRL: dist=112.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (294234) WATER_CTRL: pH=20.89[0m
+[0;32mI (294244) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (295284) WATER_CTRL: pH=20.89[0m
+[0;32mI (295294) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (296324) WATER_CTRL: pH=20.89[0m
+[0;32mI (296334) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (297364) WATER_CTRL: pH=20.89[0m
+[0;32mI (297374) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (298404) WATER_CTRL: pH=20.89[0m
+[0;32mI (298414) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (299444) WATER_CTRL: pH=20.89[0m
+[0;32mI (299454) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (300484) WATER_CTRL: pH=20.89[0m
+[0;32mI (300494) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (301524) WATER_CTRL: pH=20.89[0m
+[0;32mI (301534) WATER_CTRL: dist=131.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (302564) WATER_CTRL: pH=20.89[0m
+[0;32mI (302574) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (303604) WATER_CTRL: pH=20.89[0m
+[0;32mI (303614) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (304644) WATER_CTRL: pH=20.89[0m
+[0;32mI (304654) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (305684) WATER_CTRL: pH=20.89[0m
+[0;32mI (305694) WATER_CTRL: dist=162.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (306724) WATER_CTRL: pH=20.89[0m
+[0;32mI (306734) WATER_CTRL: dist=163.4 cm, level=0.0 cm, mode=1[0m
+[0;32mI (307764) WATER_CTRL: pH=20.89[0m
+[0;32mI (307774) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (308804) WATER_CTRL: pH=20.89[0m
+[0;32mI (308814) WATER_CTRL: dist=110.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (309844) WATER_CTRL: pH=20.89[0m
+[0;32mI (309854) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (310884) WATER_CTRL: pH=20.89[0m
+[0;32mI (310894) WATER_CTRL: dist=162.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (311924) WATER_CTRL: pH=20.89[0m
+[0;32mI (311934) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (312964) WATER_CTRL: pH=20.89[0m
+[0;32mI (312974) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (314004) WATER_CTRL: pH=20.89[0m
+[0;32mI (314014) WATER_CTRL: dist=161.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (315044) WATER_CTRL: pH=20.89[0m
+[0;32mI (315054) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (316084) WATER_CTRL: pH=20.89[0m
+[0;32mI (316094) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (317124) WATER_CTRL: pH=20.89[0m
+[0;32mI (317134) WATER_CTRL: dist=111.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (318164) WATER_CTRL: pH=20.89[0m
+[0;32mI (318164) WATER_CTRL: dist=80.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (319204) WATER_CTRL: pH=20.89[0m
+[0;32mI (319214) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (320244) WATER_CTRL: pH=20.89[0m
+[0;32mI (320254) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (321284) WATER_CTRL: pH=20.89[0m
+[0;32mI (321294) WATER_CTRL: dist=147.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (322324) WATER_CTRL: pH=20.89[0m
+[0;32mI (322334) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (323364) WATER_CTRL: pH=20.89[0m
+[0;32mI (323374) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (324404) WATER_CTRL: pH=20.89[0m
+[0;32mI (324414) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (325444) WATER_CTRL: pH=20.89[0m
+[0;32mI (325454) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (326484) WATER_CTRL: pH=20.89[0m
+[0;32mI (326494) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (327524) WATER_CTRL: pH=20.89[0m
+[0;32mI (327534) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (328564) WATER_CTRL: pH=20.89[0m
+[0;32mI (328574) WATER_CTRL: dist=157.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (329604) WATER_CTRL: pH=20.89[0m
+[0;32mI (329614) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (330644) WATER_CTRL: pH=20.89[0m
+[0;32mI (330654) WATER_CTRL: dist=162.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (331684) WATER_CTRL: pH=20.89[0m
+[0;32mI (331694) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (332724) WATER_CTRL: pH=20.89[0m
+[0;32mI (332734) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (333764) WATER_CTRL: pH=20.89[0m
+[0;32mI (333774) WATER_CTRL: dist=132.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (334804) WATER_CTRL: pH=20.89[0m
+[0;32mI (334814) WATER_CTRL: dist=163.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (335844) WATER_CTRL: pH=20.89[0m
+[0;32mI (335854) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (336884) WATER_CTRL: pH=20.89[0m
+[0;32mI (336894) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (337924) WATER_CTRL: pH=20.89[0m
+[0;32mI (337934) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (338964) WATER_CTRL: pH=20.89[0m
+[0;32mI (338974) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (340004) WATER_CTRL: pH=20.89[0m
+[0;32mI (340014) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m

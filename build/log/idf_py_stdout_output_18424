@@ -1,0 +1,2399 @@
+ets Jul 29 2019 12:21:�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=330ech (209132) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00043114 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00047108 vaddr=40080000 size=08f10h ( 36624) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a5080h (675968) map[0m
+[0;32mI (412) esp_image: segment 4: paddr=000f50a8 vaddr=40088f10 size=10070h ( 65648) load[0m
+[0;32mI (438) esp_image: segment 5: paddr=00105120 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (450) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (461) cpu_start: Multicore app[0m
+[0;32mI (469) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (470) app_init: Application information:[0m
+[0;32mI (470) app_init: Project name:     iot[0m
+[0;32mI (473) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 27 2026 18:36:26[0m
+[0;32mI (482) app_init: ELF file SHA256:  41fc52807...[0m
+[0;32mI (486) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (491) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (495) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (499) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (503) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (509) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8778 len 00027888 (158 KiB): DRAM[0m
+[0;32mI (519) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (524) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (530) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (537) spi_flash: detected chip: generic[0m
+[0;32mI (539) spi_flash: flash io: dio[0m
+[0;33mW (542) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (554) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (565) main_task: Started on CPU0[0m
+[0;32mI (575) main_task: Calling app_main()[0m
+[0;32mI (605) WIFI_PORTAL: Dang ket noi WiFi SSID: ipx[0m
+[0;32mI (615) wifi:wifi driver task: 3ffc07c8, prio:23, stack:6656, core=0[0m
+[0;32mI (625) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (625) wifi:wifi certification version: v7.0[0m
+[0;32mI (625) wifi:config NVS flash: enabled[0m
+[0;32mI (635) wifi:config nano formatting: disabled[0m
+[0;32mI (635) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (635) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (645) wifi:Init management short buffer num: 32[0m
+[0;32mI (645) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (655) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (655) wifi:Init static rx buffer num: 10[0m
+[0;32mI (655) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (665) wifi_init: rx ba win: 6[0m
+[0;32mI (665) wifi_init: accept mbox: 6[0m
+[0;32mI (665) wifi_init: tcpip mbox: 32[0m
+[0;32mI (675) wifi_init: udp mbox: 6[0m
+[0;32mI (675) wifi_init: tcp mbox: 6[0m
+[0;32mI (675) wifi_init: tcp tx win: 5760[0m
+[0;32mI (685) wifi_init: tcp rx win: 5760[0m
+[0;32mI (685) wifi_init: tcp mss: 1440[0m
+[0;32mI (685) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (695) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (695) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (725) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (795) wifi:mode : sta (78:1c:3c:b7:7e:c0)[0m
+[0;32mI (795) wifi:enable tsf[0m
+[0;32mI (815) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (815) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (815) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (825) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1585) WATER_CTRL: Dang khoi tao LCD I2C addr=0x27 SDA=21 SCL=22[0m
+[0;32mI (1655) WATER_CTRL: Da gui chuoi khoi dong len LCD: Water Ctrl Init[0m
+[0;32mI (1655) gpio: GPIO[5]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1655) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1665) WATER_CTRL: pH=20.89[0m
+[0;32mI (1665) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (1675) WATER_CTRL: dist=1.7 cm, level=28.3 cm, mode=DRAINING[0m
+[0;32mI (1695) WATER_CTRL: LCD line 1: Lvl: 28.3 cm    [0m
+[0;32mI (1705) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (1705) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=WaterLevel value=28.3[0m
+[0;33mW (1715) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=pH value=20.89[0m
+[0;32mI (2125) wifi:state: auth -> assoc (0x0)[0m
+[0;33mW (2125) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpDrain value=1[0m
+[0;33mW (2125) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpFill value=0[0m
+[0;33mW (2135) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=Mode value=DRAINING[0m
+[0;32mI (2195) wifi:Association refused temporarily time 196, comeback time 296 (TUs)[0m
+[0;32mI (2495) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (3765) wifi:state: auth -> assoc (0x0)[0m
+[1;31mE (3785) wifi:Association refused too many times, max allowed 1[0m
+[0;32mI (3785) wifi:state: assoc -> init (0xd010)[0m
+[0;32mI (3795) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (3795) WIFI_PORTAL: WiFi mat ket noi, reason=208 (unknown), dang thu ket noi lai[0m
+[0;32mI (5145) WATER_CTRL: pH=20.89[0m
+[0;32mI (5145) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (5145) WATER_CTRL: dist=2.3 cm, level=27.7 cm, mode=DRAINING[0m
+[0;32mI (5165) WATER_CTRL: LCD line 1: Lvl: 27.7 cm    [0m
+[0;32mI (5175) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (5175) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=WaterLevel value=27.7[0m
+[0;33mW (5175) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=pH value=20.89[0m
+[0;33mW (5185) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpDrain value=1[0m
+[0;33mW (5195) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpFill value=0[0m
+[0;33mW (5205) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=Mode value=DRAINING[0m
+[0;33mW (6215) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (6225) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (6225) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (7525) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (7545) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (7595) wifi:connected with ipx, aid = 1, channel 6, BW20, bssid = 2e:ee:b7:84:7c:06[0m
+[0;32mI (7605) wifi:security: WPA3-SAE, phy: bgn, rssi: -17[0m
+[0;32mI (7615) wifi:pm start, type: 1[0m
+
+[0;32mI (7615) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (7635) wifi:<ba-add>idx:0 (ifx:0, 2e:ee:b7:84:7c:06), tid:0, ssn:270, winSize:64[0m
+[0;32mI (7665) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (8215) WATER_CTRL: pH=20.89[0m
+[0;32mI (8215) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (8215) WATER_CTRL: dist=2.6 cm, level=27.4 cm, mode=DRAINING[0m
+[0;32mI (8235) WATER_CTRL: LCD line 1: Lvl: 27.4 cm    [0m
+[0;32mI (8245) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (8245) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=WaterLevel value=27.4[0m
+[0;33mW (8255) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=pH value=20.89[0m
+[0;33mW (8255) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpDrain value=1[0m
+[0;33mW (8265) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpFill value=0[0m
+[0;33mW (8275) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=Mode value=DRAINING[0m
+[0;32mI (8665) esp_netif_handlers: sta ip: 172.20.10.8, mask: 255.255.255.240, gw: 172.20.10.1[0m
+[0;32mI (8665) WIFI_PORTAL: Da ket noi WiFi, IP: 172.20.10.8[0m
+[0;32mI (9805) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (11285) WATER_CTRL: pH=20.89[0m
+[0;32mI (11285) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (11285) WATER_CTRL: dist=2.9 cm, level=27.1 cm, mode=DRAINING[0m
+[0;32mI (11305) WATER_CTRL: LCD line 1: Lvl: 27.1 cm    [0m
+[0;32mI (11315) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (11315) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=WaterLevel value=27.1[0m
+[0;33mW (11315) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=pH value=20.89[0m
+[0;33mW (11325) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpDrain value=1[0m
+[0;33mW (11335) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpFill value=0[0m
+[0;33mW (11345) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=Mode value=DRAINING[0m
+[0;32mI (11615) WIFI_PORTAL: Blynk MQTT connected[0m
+[0;32mI (14355) WATER_CTRL: pH=20.89[0m
+[0;32mI (14355) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (14355) WATER_CTRL: dist=2.9 cm, level=27.1 cm, mode=DRAINING[0m
+[0;32mI (14375) WATER_CTRL: LCD line 1: Lvl: 27.1 cm    [0m
+[0;32mI (14385) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (14395) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.1 msg_id=13423[0m
+[0;32mI (14395) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=64076[0m
+[0;32mI (14405) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=42802[0m
+[0;32mI (14405) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=34465[0m
+[0;32mI (14415) WIFI_PORTAL: Blynk publish topic=ds/Mode value=DRAINING msg_id=38666[0m
+[0;32mI (17415) WATER_CTRL: pH=20.89[0m
+[0;32mI (17415) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (17415) WATER_CTRL: dist=2.9 cm, level=27.1 cm, mode=DRAINING[0m
+[0;32mI (17435) WATER_CTRL: LCD line 1: Lvl: 27.1 cm    [0m
+[0;32mI (17445) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (17455) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.1 msg_id=13435[0m
+[0;32mI (17455) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=18932[0m
+[0;32mI (17465) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=50844[0m
+[0;32mI (17465) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=2087[0m
+[0;32mI (17475) WIFI_PORTAL: Blynk publish topic=ds/Mode value=DRAINING msg_id=50170[0m
+[0;32mI (20475) WATER_CTRL: pH=20.64[0m
+[0;33mW (20505) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (23505) WATER_CTRL: pH=20.89[0m
+[0;33mW (23535) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (26535) WATER_CTRL: pH=20.58[0m
+[0;33mW (26565) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (29565) WATER_CTRL: pH=20.89[0m
+[0;33mW (29595) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (32595) WATER_CTRL: pH=20.89[0m
+[0;33mW (32625) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (35625) WATER_CTRL: pH=20.89[0m
+[0;33mW (35655) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (38655) WATER_CTRL: pH=20.89[0m
+[0;33mW (38685) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (41685) WATER_CTRL: pH=20.89[0m
+[0;33mW (41715) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (44715) WATER_CTRL: pH=20.68[0m
+[0;33mW (44745) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (47745) WATER_CTRL: pH=20.89[0m
+[0;33mW (47775) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (50775) WATER_CTRL: pH=20.89[0m
+[0;33mW (50805) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (53805) WATER_CTRL: pH=20.89[0m
+[0;33mW (53835) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (56835) WATER_CTRL: pH=20.89[0m
+[0;33mW (56865) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (59865) WATER_CTRL: pH=20.89[0m
+[0;33mW (59895) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (62895) WATER_CTRL: pH=20.89[0m
+[0;33mW (62925) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (65925) WATER_CTRL: pH=20.89[0m
+[0;33mW (65955) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (66695) wifi:bcn_timeout,ap_probe_send_start[0m
+[0;32mI (68955) WATER_CTRL: pH=20.89[0m
+[0;33mW (68985) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (69195) wifi:ap_probe_send over, reset wifi status to disassoc[0m
+[0;32mI (69205) wifi:state: run -> init (0xc800)[0m
+[0;32mI (69215) wifi:pm stop, total sleep time: 47292350 us / 61598423 us[0m
+
+[0;32mI (69215) wifi:<ba-del>idx:0, tid:0[0m
+[0;32mI (69215) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (69225) WIFI_PORTAL: WiFi mat ket noi, reason=200 (beacon timeout), dang thu ket noi lai[0m
+[1;31mE (69225) esp-tls-mbedtls: read error :-0x004C[0m
+[1;31mE (69235) transport_base: esp_tls_conn_read error, errno=Software caused connection abort[0m
+[1;31mE (69235) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=113[0m
+[1;31mE (69245) WIFI_PORTAL: Blynk MQTT error[0m
+[1;31mE (69255) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;33mW (69255) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (71635) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (71985) WATER_CTRL: pH=20.89[0m
+[0;33mW (72015) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (74055) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (75015) WATER_CTRL: pH=20.89[0m
+[0;33mW (75045) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (76465) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (78045) WATER_CTRL: pH=20.89[0m
+[0;33mW (78075) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (78885) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (79265) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (79265) esp-tls: Failed to open new connection[0m
+[1;31mE (79265) transport_base: Failed to open a new connection[0m
+[1;31mE (79265) mqtt_client: Error transport connect[0m
+[1;31mE (79275) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (79275) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (81075) WATER_CTRL: pH=20.89[0m
+[0;33mW (81105) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (81295) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (83715) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (84105) WATER_CTRL: pH=20.89[0m
+[0;33mW (84135) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (86125) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (87135) WATER_CTRL: pH=20.89[0m
+[0;33mW (87165) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (88545) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (90165) WATER_CTRL: pH=20.89[0m
+[0;33mW (90195) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (90955) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (93195) WATER_CTRL: pH=20.89[0m
+[0;33mW (93225) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (93375) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (94275) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (94275) esp-tls: Failed to open new connection[0m
+[1;31mE (94275) transport_base: Failed to open a new connection[0m
+[1;31mE (94275) mqtt_client: Error transport connect[0m
+[1;31mE (94285) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (94285) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (95785) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (96225) WATER_CTRL: pH=20.89[0m
+[0;33mW (96255) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (98205) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (99255) WATER_CTRL: pH=20.89[0m
+[0;33mW (99285) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (100615) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (102285) WATER_CTRL: pH=20.89[0m
+[0;33mW (102315) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (103025) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (105315) WATER_CTRL: pH=20.89[0m
+[0;33mW (105345) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (105445) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (107855) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (108345) WATER_CTRL: pH=20.89[0m
+[0;33mW (108375) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (109285) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (109285) esp-tls: Failed to open new connection[0m
+[1;31mE (109285) transport_base: Failed to open a new connection[0m
+[1;31mE (109285) mqtt_client: Error transport connect[0m
+[1;31mE (109295) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (109295) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (110275) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (111375) WATER_CTRL: pH=20.89[0m
+[0;33mW (111405) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (112685) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (114405) WATER_CTRL: pH=20.89[0m
+[0;33mW (114435) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (115105) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (117435) WATER_CTRL: pH=20.89[0m
+[0;33mW (117465) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (117515) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (119925) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (120465) WATER_CTRL: pH=20.89[0m
+[0;33mW (120495) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (122345) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (123495) WATER_CTRL: pH=20.89[0m
+[0;33mW (123525) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (124295) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (124295) esp-tls: Failed to open new connection[0m
+[1;31mE (124295) transport_base: Failed to open a new connection[0m
+[1;31mE (124295) mqtt_client: Error transport connect[0m
+[1;31mE (124305) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (124305) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (124755) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (126525) WATER_CTRL: pH=20.89[0m
+[0;33mW (126555) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (127175) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (129555) WATER_CTRL: pH=20.89[0m
+[0;33mW (129585) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (129585) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (132005) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (132585) WATER_CTRL: pH=20.89[0m
+[0;33mW (132615) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (134415) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (135615) WATER_CTRL: pH=20.89[0m
+[0;33mW (135645) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (136835) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (138645) WATER_CTRL: pH=20.89[0m
+[0;33mW (138675) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (139245) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (139305) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (139305) esp-tls: Failed to open new connection[0m
+[1;31mE (139305) transport_base: Failed to open a new connection[0m
+[1;31mE (139305) mqtt_client: Error transport connect[0m
+[1;31mE (139315) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (139315) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (141665) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (141675) WATER_CTRL: pH=20.89[0m
+[0;33mW (141705) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (144075) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (144705) WATER_CTRL: pH=20.89[0m
+[0;33mW (144735) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (146495) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (147735) WATER_CTRL: pH=20.89[0m
+[0;33mW (147765) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (148905) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (149325) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (149325) esp-tls: Failed to open new connection[0m
+[1;31mE (149325) transport_base: Failed to open a new connection[0m
+[1;31mE (149325) mqtt_client: Error transport connect[0m
+[1;31mE (149335) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (149335) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (150765) WATER_CTRL: pH=20.89[0m
+[0;33mW (150795) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (151315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (153735) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (153795) WATER_CTRL: pH=20.89[0m
+[0;33mW (153825) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (156145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (156825) WATER_CTRL: pH=20.89[0m
+[0;33mW (156855) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (158565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (159345) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (159345) esp-tls: Failed to open new connection[0m
+[1;31mE (159345) transport_base: Failed to open a new connection[0m
+[1;31mE (159345) mqtt_client: Error transport connect[0m
+[1;31mE (159355) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (159355) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (159855) WATER_CTRL: pH=20.89[0m
+[0;33mW (159885) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (160975) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (162885) WATER_CTRL: pH=20.89[0m
+[0;33mW (162915) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (163395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (165805) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (165915) WATER_CTRL: pH=20.89[0m
+[0;33mW (165945) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (168225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (168945) WATER_CTRL: pH=20.89[0m
+[0;33mW (168975) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (170635) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (171975) WATER_CTRL: pH=20.89[0m
+[0;33mW (172005) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (173055) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (174355) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (174355) esp-tls: Failed to open new connection[0m
+[1;31mE (174355) transport_base: Failed to open a new connection[0m
+[1;31mE (174355) mqtt_client: Error transport connect[0m
+[1;31mE (174365) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (174365) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (175005) WATER_CTRL: pH=20.89[0m
+[0;33mW (175035) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (175465) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (177875) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (178035) WATER_CTRL: pH=20.89[0m
+[0;33mW (178065) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (180295) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (181065) WATER_CTRL: pH=20.89[0m
+[0;33mW (181095) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (182705) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (184095) WATER_CTRL: pH=20.89[0m
+[0;33mW (184125) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (185125) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (187125) WATER_CTRL: pH=20.89[0m
+[0;33mW (187155) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (187535) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (189365) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (189365) esp-tls: Failed to open new connection[0m
+[1;31mE (189365) transport_base: Failed to open a new connection[0m
+[1;31mE (189365) mqtt_client: Error transport connect[0m
+[1;31mE (189375) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (189375) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (189955) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (190155) WATER_CTRL: pH=20.89[0m
+[0;33mW (190185) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (192365) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (193185) WATER_CTRL: pH=20.89[0m
+[0;33mW (193215) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (194785) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (196215) WATER_CTRL: pH=20.89[0m
+[0;33mW (196245) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (197195) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (199245) WATER_CTRL: pH=20.89[0m
+[0;33mW (199275) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (199385) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (199385) esp-tls: Failed to open new connection[0m
+[1;31mE (199385) transport_base: Failed to open a new connection[0m
+[1;31mE (199385) mqtt_client: Error transport connect[0m
+[1;31mE (199395) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (199395) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (199615) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (202025) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (202275) WATER_CTRL: pH=20.89[0m
+[0;33mW (202305) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (204435) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (205305) WATER_CTRL: pH=20.89[0m
+[0;33mW (205335) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (206855) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (208335) WATER_CTRL: pH=20.89[0m
+[0;33mW (208365) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (209265) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (211365) WATER_CTRL: pH=20.89[0m
+[0;33mW (211395) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (211685) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (214095) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (214395) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (214395) esp-tls: Failed to open new connection[0m
+[1;31mE (214395) transport_base: Failed to open a new connection[0m
+[1;31mE (214395) mqtt_client: Error transport connect[0m
+[1;31mE (214405) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (214405) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (214415) WATER_CTRL: pH=20.89[0m
+[0;33mW (214445) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (216515) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (217445) WATER_CTRL: pH=20.89[0m
+[0;33mW (217475) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (218925) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (220475) WATER_CTRL: pH=20.89[0m
+[0;33mW (220505) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (221345) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (223505) WATER_CTRL: pH=20.89[0m
+[0;33mW (223535) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (223755) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (224415) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (224415) esp-tls: Failed to open new connection[0m
+[1;31mE (224415) transport_base: Failed to open a new connection[0m
+[1;31mE (224415) mqtt_client: Error transport connect[0m
+[1;31mE (224425) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (224425) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (226165) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (226535) WATER_CTRL: pH=20.89[0m
+[0;33mW (226565) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (228585) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (229565) WATER_CTRL: pH=20.89[0m
+[0;33mW (229595) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (230995) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (232595) WATER_CTRL: pH=20.89[0m
+[0;33mW (232625) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (233415) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (234435) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (234435) esp-tls: Failed to open new connection[0m
+[1;31mE (234435) transport_base: Failed to open a new connection[0m
+[1;31mE (234435) mqtt_client: Error transport connect[0m
+[1;31mE (234445) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (234445) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (235625) WATER_CTRL: pH=20.89[0m
+[0;33mW (235655) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (235825) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (238245) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (238655) WATER_CTRL: pH=20.89[0m
+[0;33mW (238685) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (240655) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (241685) WATER_CTRL: pH=20.89[0m
+[0;33mW (241715) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (243075) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (244455) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (244455) esp-tls: Failed to open new connection[0m
+[1;31mE (244455) transport_base: Failed to open a new connection[0m
+[1;31mE (244455) mqtt_client: Error transport connect[0m
+[1;31mE (244465) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (244465) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (244715) WATER_CTRL: pH=20.89[0m
+[0;33mW (244745) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (245485) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (247745) WATER_CTRL: pH=20.89[0m
+[0;33mW (247775) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (247905) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (250315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (250775) WATER_CTRL: pH=20.89[0m
+[0;33mW (250805) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (252725) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (253805) WATER_CTRL: pH=20.89[0m
+[0;33mW (253835) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (254475) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (254475) esp-tls: Failed to open new connection[0m
+[1;31mE (254475) transport_base: Failed to open a new connection[0m
+[1;31mE (254475) mqtt_client: Error transport connect[0m
+[1;31mE (254485) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (254485) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (255145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (256835) WATER_CTRL: pH=20.89[0m
+[0;33mW (256865) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (257555) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (259865) WATER_CTRL: pH=20.89[0m
+[0;33mW (259895) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (259975) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (262385) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (262895) WATER_CTRL: pH=20.89[0m
+[0;33mW (262925) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (264805) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (265925) WATER_CTRL: pH=20.89[0m
+[0;33mW (265955) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (267215) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (268955) WATER_CTRL: pH=20.89[0m
+[0;33mW (268985) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (269635) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (271495) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (271495) esp-tls: Failed to open new connection[0m
+[1;31mE (271495) transport_base: Failed to open a new connection[0m
+[1;31mE (271495) mqtt_client: Error transport connect[0m
+[1;31mE (271505) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (271505) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (271985) WATER_CTRL: pH=20.89[0m
+[0;33mW (272015) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (272045) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (274455) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (275015) WATER_CTRL: pH=20.89[0m
+[0;33mW (275045) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (276875) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (278045) WATER_CTRL: pH=20.89[0m
+[0;33mW (278075) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (279285) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (281075) WATER_CTRL: pH=20.89[0m
+[0;33mW (281105) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (281705) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (284105) WATER_CTRL: pH=20.89[0m
+[0;33mW (284115) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (284135) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (286535) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (287135) WATER_CTRL: pH=20.89[0m
+[0;33mW (287165) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (288515) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (288515) esp-tls: Failed to open new connection[0m
+[1;31mE (288515) transport_base: Failed to open a new connection[0m
+[1;31mE (288515) mqtt_client: Error transport connect[0m
+[1;31mE (288525) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (288525) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (288945) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (290165) WATER_CTRL: pH=20.89[0m
+[0;33mW (290195) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (291365) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (293195) WATER_CTRL: pH=20.89[0m
+[0;33mW (293225) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (293775) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (296185) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (296225) WATER_CTRL: pH=20.89[0m
+[0;33mW (296255) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (298605) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (299255) WATER_CTRL: pH=20.89[0m
+[0;33mW (299285) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (301015) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (302285) WATER_CTRL: pH=20.89[0m
+[0;33mW (302315) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (303435) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (305315) WATER_CTRL: pH=20.89[0m
+[0;33mW (305345) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (305845) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (308265) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (308345) WATER_CTRL: pH=20.89[0m
+[0;33mW (308375) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (310525) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (310525) esp-tls: Failed to open new connection[0m
+[1;31mE (310525) transport_base: Failed to open a new connection[0m
+[1;31mE (310525) mqtt_client: Error transport connect[0m
+[1;31mE (310535) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (310535) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (310675) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (311375) WATER_CTRL: pH=20.89[0m
+[0;33mW (311405) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (313085) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (314405) WATER_CTRL: pH=20.89[0m
+[0;33mW (314435) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (315505) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (317435) WATER_CTRL: pH=20.89[0m
+[0;33mW (317465) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (317915) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (320335) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (320465) WATER_CTRL: pH=20.89[0m
+[0;33mW (320495) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (322745) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (323495) WATER_CTRL: pH=20.89[0m
+[0;33mW (323525) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (325165) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (326525) WATER_CTRL: pH=20.89[0m
+[0;33mW (326555) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (327575) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (329555) WATER_CTRL: pH=20.89[0m
+[0;33mW (329585) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (329995) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (332405) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (332535) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (332535) esp-tls: Failed to open new connection[0m
+[1;31mE (332535) transport_base: Failed to open a new connection[0m
+[1;31mE (332535) mqtt_client: Error transport connect[0m
+[1;31mE (332545) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (332545) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (332585) WATER_CTRL: pH=20.89[0m
+[0;33mW (332615) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (334815) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (335615) WATER_CTRL: pH=20.89[0m
+[0;33mW (335645) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (337235) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (338645) WATER_CTRL: pH=20.89[0m
+[0;33mW (338675) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (339645) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (341675) WATER_CTRL: pH=20.89[0m
+[0;33mW (341705) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (342065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (344475) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (344705) WATER_CTRL: pH=20.89[0m
+[0;33mW (344735) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (346895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (347735) WATER_CTRL: pH=20.89[0m
+[0;33mW (347765) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (349305) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (349555) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (349555) esp-tls: Failed to open new connection[0m
+[1;31mE (349555) transport_base: Failed to open a new connection[0m
+[1;31mE (349555) mqtt_client: Error transport connect[0m
+[1;31mE (349565) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (349565) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (350765) WATER_CTRL: pH=20.89[0m
+[0;33mW (350795) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (351725) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (353795) WATER_CTRL: pH=20.89[0m
+[0;33mW (353825) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (354135) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (356545) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (356825) WATER_CTRL: pH=20.89[0m
+[0;33mW (356855) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (358965) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (359855) WATER_CTRL: pH=20.89[0m
+[0;33mW (359885) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (361375) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (362885) WATER_CTRL: pH=20.89[0m
+[0;33mW (362915) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (363795) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (365915) WATER_CTRL: pH=20.89[0m
+[0;33mW (365945) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (366205) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (366575) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (366575) esp-tls: Failed to open new connection[0m
+[1;31mE (366575) transport_base: Failed to open a new connection[0m
+[1;31mE (366575) mqtt_client: Error transport connect[0m
+[1;31mE (366585) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (366585) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (368625) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (368945) WATER_CTRL: pH=20.89[0m
+[0;33mW (368975) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (371035) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (371975) WATER_CTRL: pH=20.89[0m
+[0;33mW (372005) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (373445) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (375005) WATER_CTRL: pH=20.89[0m
+[0;33mW (375035) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (375865) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (378035) WATER_CTRL: pH=20.89[0m
+[0;33mW (378065) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (378275) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (380695) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (381065) WATER_CTRL: pH=20.89[0m
+[0;33mW (381095) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (383105) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (383595) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (383595) esp-tls: Failed to open new connection[0m
+[1;31mE (383595) transport_base: Failed to open a new connection[0m
+[1;31mE (383595) mqtt_client: Error transport connect[0m
+[1;31mE (383605) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (383605) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (384095) WATER_CTRL: pH=20.89[0m
+[0;33mW (384125) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (385525) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (387125) WATER_CTRL: pH=20.89[0m
+[0;33mW (387155) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (387935) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (390155) WATER_CTRL: pH=20.89[0m
+[0;33mW (390185) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (390355) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (392765) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (393185) WATER_CTRL: pH=20.89[0m
+[0;33mW (393215) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (395175) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (396215) WATER_CTRL: pH=20.89[0m
+[0;33mW (396245) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (397595) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (399245) WATER_CTRL: pH=20.89[0m
+[0;33mW (399275) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (400005) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (402275) WATER_CTRL: pH=20.89[0m
+[0;33mW (402305) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (402425) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (404835) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (405305) WATER_CTRL: pH=20.89[0m
+[0;33mW (405335) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (405605) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (405605) esp-tls: Failed to open new connection[0m
+[1;31mE (405605) transport_base: Failed to open a new connection[0m
+[1;31mE (405605) mqtt_client: Error transport connect[0m
+[1;31mE (405615) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (405615) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (407255) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (408335) WATER_CTRL: pH=20.89[0m
+[0;33mW (408365) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (409665) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (411365) WATER_CTRL: pH=20.89[0m
+[0;33mW (411395) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (412085) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (414395) WATER_CTRL: pH=20.89[0m
+[0;33mW (414425) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (414495) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (416905) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (417425) WATER_CTRL: pH=20.89[0m
+[0;33mW (417455) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (419325) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (420455) WATER_CTRL: pH=20.89[0m
+[0;33mW (420485) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (421735) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (422625) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (422625) esp-tls: Failed to open new connection[0m
+[1;31mE (422625) transport_base: Failed to open a new connection[0m
+[1;31mE (422625) mqtt_client: Error transport connect[0m
+[1;31mE (422635) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (422635) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (423485) WATER_CTRL: pH=20.85[0m
+[0;33mW (423515) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (424155) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (426515) WATER_CTRL: pH=20.73[0m
+[0;33mW (426545) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (426565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (428985) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (429545) WATER_CTRL: pH=20.84[0m
+[0;33mW (429575) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (431395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (432575) WATER_CTRL: pH=20.89[0m
+[0;33mW (432605) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (433805) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (435605) WATER_CTRL: pH=20.89[0m
+[0;33mW (435635) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (436225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (438635) WATER_CTRL: pH=20.89[0m
+[0;33mW (438635) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (438665) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (441055) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (441665) WATER_CTRL: pH=20.89[0m
+[0;33mW (441695) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (443465) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (444635) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (444635) esp-tls: Failed to open new connection[0m
+[1;31mE (444635) transport_base: Failed to open a new connection[0m
+[1;31mE (444635) mqtt_client: Error transport connect[0m
+[1;31mE (444645) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (444645) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (444695) WATER_CTRL: pH=20.89[0m
+[0;33mW (444725) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (445885) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (447725) WATER_CTRL: pH=20.89[0m
+[0;33mW (447755) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (448295) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (450705) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (450755) WATER_CTRL: pH=20.89[0m
+[0;33mW (450785) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (453125) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (453785) WATER_CTRL: pH=20.89[0m
+[0;33mW (453815) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (455535) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (456815) WATER_CTRL: pH=20.89[0m
+[0;33mW (456845) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (457955) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (459845) WATER_CTRL: pH=20.89[0m
+[0;33mW (459875) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (460365) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (462785) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (462875) WATER_CTRL: pH=20.89[0m
+[0;33mW (462905) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (465195) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (465905) WATER_CTRL: pH=20.43[0m
+[0;33mW (465935) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (466645) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (466645) esp-tls: Failed to open new connection[0m
+[1;31mE (466645) transport_base: Failed to open a new connection[0m
+[1;31mE (466645) mqtt_client: Error transport connect[0m
+[1;31mE (466655) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (466655) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (467615) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (468935) WATER_CTRL: pH=20.89[0m
+[0;33mW (468965) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (470025) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (471965) WATER_CTRL: pH=20.89[0m
+[0;33mW (471995) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (472435) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (474855) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (474995) WATER_CTRL: pH=20.89[0m
+[0;33mW (475025) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (477265) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (478025) WATER_CTRL: pH=20.89[0m
+[0;33mW (478055) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (479685) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (481055) WATER_CTRL: pH=20.89[0m
+[0;33mW (481085) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (482095) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (484085) WATER_CTRL: pH=20.89[0m
+[0;33mW (484115) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (484515) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (486925) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (487115) WATER_CTRL: pH=20.89[0m
+[0;33mW (487145) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (488655) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (488655) esp-tls: Failed to open new connection[0m
+[1;31mE (488655) transport_base: Failed to open a new connection[0m
+[1;31mE (488655) mqtt_client: Error transport connect[0m
+[1;31mE (488665) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (488665) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (489335) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (490145) WATER_CTRL: pH=20.89[0m
+[0;33mW (490175) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (491755) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (493175) WATER_CTRL: pH=20.89[0m
+[0;33mW (493205) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (494165) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (496205) WATER_CTRL: pH=20.89[0m
+[0;33mW (496235) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (496585) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (498995) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (499235) WATER_CTRL: pH=20.89[0m
+[0;33mW (499265) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (501405) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (502265) WATER_CTRL: pH=20.89[0m
+[0;33mW (502295) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (503825) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (505295) WATER_CTRL: pH=20.89[0m
+[0;33mW (505325) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (506235) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (508325) WATER_CTRL: pH=20.89[0m
+[0;33mW (508355) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (508655) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (510665) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (510665) esp-tls: Failed to open new connection[0m
+[1;31mE (510665) transport_base: Failed to open a new connection[0m
+[1;31mE (510665) mqtt_client: Error transport connect[0m
+[1;31mE (510675) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (510675) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (511065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (511355) WATER_CTRL: pH=20.89[0m
+[0;33mW (511385) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (513485) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (514385) WATER_CTRL: pH=20.89[0m
+[0;33mW (514415) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (515895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (517415) WATER_CTRL: pH=20.89[0m
+[0;33mW (517445) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (518305) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (520445) WATER_CTRL: pH=20.89[0m
+[0;33mW (520475) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (520725) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (523135) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (523475) WATER_CTRL: pH=20.89[0m
+[0;33mW (523505) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (525555) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (526505) WATER_CTRL: pH=20.89[0m
+[0;33mW (526535) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (527965) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (529535) WATER_CTRL: pH=20.89[0m
+[0;33mW (529565) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (530385) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (532565) WATER_CTRL: pH=20.89[0m
+[0;33mW (532595) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (532675) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (532675) esp-tls: Failed to open new connection[0m
+[1;31mE (532675) transport_base: Failed to open a new connection[0m
+[1;31mE (532675) mqtt_client: Error transport connect[0m
+[1;31mE (532685) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (532685) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (532795) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (535215) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (535595) WATER_CTRL: pH=20.89[0m
+[0;33mW (535625) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (537625) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (538625) WATER_CTRL: pH=20.89[0m
+[0;33mW (538655) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (540035) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (541655) WATER_CTRL: pH=20.89[0m
+[0;33mW (541685) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (542455) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (544685) WATER_CTRL: pH=20.89[0m
+[0;33mW (544715) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (544865) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (547285) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (547715) WATER_CTRL: pH=20.89[0m
+[0;33mW (547745) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (549695) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (550745) WATER_CTRL: pH=20.89[0m
+[0;33mW (550775) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (552105) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (553775) WATER_CTRL: pH=20.89[0m
+[0;33mW (553805) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (554525) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (554685) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (554685) esp-tls: Failed to open new connection[0m
+[1;31mE (554685) transport_base: Failed to open a new connection[0m
+[1;31mE (554685) mqtt_client: Error transport connect[0m
+[1;31mE (554695) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (554695) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (556805) WATER_CTRL: pH=20.89[0m
+[0;33mW (556835) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (556935) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (559355) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (559835) WATER_CTRL: pH=20.51[0m
+[0;33mW (559865) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (561765) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (562865) WATER_CTRL: pH=20.89[0m
+[0;33mW (562895) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (564185) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (565895) WATER_CTRL: pH=20.89[0m
+[0;33mW (565925) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (566595) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (568925) WATER_CTRL: pH=20.89[0m
+[0;33mW (568955) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (569005) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (571425) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (571955) WATER_CTRL: pH=20.89[0m
+[0;33mW (571985) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (573835) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (574985) WATER_CTRL: pH=20.89[0m
+[0;33mW (575015) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (576255) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (576695) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (576695) esp-tls: Failed to open new connection[0m
+[1;31mE (576695) transport_base: Failed to open a new connection[0m
+[1;31mE (576695) mqtt_client: Error transport connect[0m
+[1;31mE (576705) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (576705) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (578015) WATER_CTRL: pH=20.89[0m
+[0;33mW (578045) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (578665) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (581045) WATER_CTRL: pH=20.89[0m
+[0;33mW (581075) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (581085) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (583495) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (584075) WATER_CTRL: pH=20.89[0m
+[0;33mW (584105) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (585915) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (587105) WATER_CTRL: pH=20.89[0m
+[0;33mW (587135) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (588325) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (590135) WATER_CTRL: pH=20.89[0m
+[0;33mW (590165) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (590745) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (593155) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (593165) WATER_CTRL: pH=20.89[0m
+[0;33mW (593195) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (595565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (596195) WATER_CTRL: pH=20.89[0m
+[0;33mW (596225) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (597985) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (598705) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (598705) esp-tls: Failed to open new connection[0m
+[1;31mE (598705) transport_base: Failed to open a new connection[0m
+[1;31mE (598705) mqtt_client: Error transport connect[0m
+[1;31mE (598715) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (598715) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (599225) WATER_CTRL: pH=20.89[0m
+[0;33mW (599255) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (600395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (602255) WATER_CTRL: pH=20.89[0m
+[0;33mW (602285) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (602815) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (605225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (605285) WATER_CTRL: pH=20.89[0m
+[0;33mW (605315) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (607645) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (608315) WATER_CTRL: pH=20.89[0m
+[0;33mW (608345) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (610055) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (611345) WATER_CTRL: pH=20.89[0m
+[0;33mW (611375) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (612475) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (614375) WATER_CTRL: pH=20.89[0m
+[0;33mW (614405) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (614885) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (617295) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (617405) WATER_CTRL: pH=20.89[0m
+[0;33mW (617435) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (619715) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (620435) WATER_CTRL: pH=20.89[0m
+[0;33mW (620465) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (620715) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (620715) esp-tls: Failed to open new connection[0m
+[1;31mE (620715) transport_base: Failed to open a new connection[0m
+[1;31mE (620715) mqtt_client: Error transport connect[0m
+[1;31mE (620725) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (620725) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (622125) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (623465) WATER_CTRL: pH=20.89[0m
+[0;33mW (623495) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (624545) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (626495) WATER_CTRL: pH=20.89[0m
+[0;33mW (626525) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (626955) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (629375) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (629525) WATER_CTRL: pH=20.89[0m
+[0;33mW (629555) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (631785) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (632555) WATER_CTRL: pH=20.89[0m
+[0;33mW (632585) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (634195) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (635585) WATER_CTRL: pH=20.89[0m
+[0;33mW (635615) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (636615) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (638615) WATER_CTRL: pH=20.89[0m
+[0;33mW (638645) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (639025) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (641445) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (641645) WATER_CTRL: pH=20.89[0m
+[0;33mW (641675) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (642725) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (642725) esp-tls: Failed to open new connection[0m
+[1;31mE (642725) transport_base: Failed to open a new connection[0m
+[1;31mE (642725) mqtt_client: Error transport connect[0m
+[1;31mE (642735) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (642735) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (643855) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (644675) WATER_CTRL: pH=20.89[0m
+[0;33mW (644705) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (646275) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (647705) WATER_CTRL: pH=20.89[0m
+[0;33mW (647735) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (648685) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (650735) WATER_CTRL: pH=20.89[0m
+[0;33mW (650765) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (651105) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (653515) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (653765) WATER_CTRL: pH=20.89[0m
+[0;33mW (653795) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (655925) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (656795) WATER_CTRL: pH=20.89[0m
+[0;33mW (656825) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (658345) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (659825) WATER_CTRL: pH=20.89[0m
+[0;33mW (659855) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (660755) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (662855) WATER_CTRL: pH=20.89[0m
+[0;33mW (662885) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (663175) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (664735) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (664735) esp-tls: Failed to open new connection[0m
+[1;31mE (664735) transport_base: Failed to open a new connection[0m
+[1;31mE (664735) mqtt_client: Error transport connect[0m
+[1;31mE (664745) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (664745) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (665585) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (665885) WATER_CTRL: pH=20.89[0m
+[0;33mW (665915) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (668005) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (668915) WATER_CTRL: pH=20.89[0m
+[0;33mW (668945) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (670415) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (671945) WATER_CTRL: pH=20.89[0m
+[0;33mW (671975) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (672825) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (674975) WATER_CTRL: pH=20.89[0m
+[0;33mW (675005) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (675245) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (677655) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (678005) WATER_CTRL: pH=20.89[0m
+[0;33mW (678035) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (680075) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (681035) WATER_CTRL: pH=20.89[0m
+[0;33mW (681065) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (682485) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (684065) WATER_CTRL: pH=20.89[0m
+[0;33mW (684095) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (684905) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (686745) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (686745) esp-tls: Failed to open new connection[0m
+[1;31mE (686745) transport_base: Failed to open a new connection[0m
+[1;31mE (686745) mqtt_client: Error transport connect[0m
+[1;31mE (686755) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (686755) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (687095) WATER_CTRL: pH=20.89[0m
+[0;33mW (687125) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (687315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (689735) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (690125) WATER_CTRL: pH=20.89[0m
+[0;33mW (690155) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (692145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (693155) WATER_CTRL: pH=20.89[0m
+[0;33mW (693185) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (694555) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (696185) WATER_CTRL: pH=20.89[0m
+[0;33mW (696215) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (696975) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (699215) WATER_CTRL: pH=20.89[0m
+[0;33mW (699245) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (699385) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (701805) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (702245) WATER_CTRL: pH=20.89[0m
+[0;33mW (702275) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (704215) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (705275) WATER_CTRL: pH=20.89[0m
+[0;33mW (705305) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (706635) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (708305) WATER_CTRL: pH=20.89[0m
+[0;33mW (708335) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (708755) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (708755) esp-tls: Failed to open new connection[0m
+[1;31mE (708755) transport_base: Failed to open a new connection[0m
+[1;31mE (708755) mqtt_client: Error transport connect[0m
+[1;31mE (708765) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (708765) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (709045) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (711335) WATER_CTRL: pH=20.89[0m
+[0;33mW (711365) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (711465) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (713875) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (714365) WATER_CTRL: pH=20.89[0m
+[0;33mW (714395) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (716285) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (717395) WATER_CTRL: pH=20.89[0m
+[0;33mW (717425) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (718705) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (720425) WATER_CTRL: pH=20.89[0m
+[0;33mW (720455) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (721115) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (723455) WATER_CTRL: pH=20.89[0m
+[0;33mW (723485) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (723535) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (725945) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (726485) WATER_CTRL: pH=20.89[0m
+[0;33mW (726515) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (728365) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (729515) WATER_CTRL: pH=20.89[0m
+[0;33mW (729545) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (730765) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (730765) esp-tls: Failed to open new connection[0m
+[1;31mE (730765) transport_base: Failed to open a new connection[0m
+[1;31mE (730765) mqtt_client: Error transport connect[0m
+[1;31mE (730775) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (730775) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (730775) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (732545) WATER_CTRL: pH=20.89[0m
+[0;33mW (732575) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (733205) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (735575) WATER_CTRL: pH=20.89[0m
+[0;33mW (735605) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (735615) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (738025) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (738605) WATER_CTRL: pH=20.89[0m
+[0;33mW (738635) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (740445) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (741635) WATER_CTRL: pH=20.89[0m
+[0;33mW (741665) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (742855) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (744665) WATER_CTRL: pH=20.89[0m
+[0;33mW (744695) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (745275) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (747685) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (747695) WATER_CTRL: pH=20.89[0m
+[0;33mW (747725) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (750105) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (750725) WATER_CTRL: pH=20.89[0m
+[0;33mW (750755) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (752515) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (752775) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (752775) esp-tls: Failed to open new connection[0m
+[1;31mE (752775) transport_base: Failed to open a new connection[0m
+[1;31mE (752775) mqtt_client: Error transport connect[0m
+[1;31mE (752785) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (752785) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (753755) WATER_CTRL: pH=20.89[0m
+[0;33mW (753785) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (754935) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (756785) WATER_CTRL: pH=20.89[0m
+[0;33mW (756815) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (757345) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (759755) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (759815) WATER_CTRL: pH=20.89[0m
+[0;33mW (759845) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (762175) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (762845) WATER_CTRL: pH=20.87[0m
+[0;33mW (762875) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (764585) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (765875) WATER_CTRL: pH=20.89[0m
+[0;33mW (765905) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (767005) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (768905) WATER_CTRL: pH=20.89[0m
+[0;33mW (768935) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (769415) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (771835) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (771935) WATER_CTRL: pH=20.89[0m
+[0;33mW (771965) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (774245) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (774785) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (774785) esp-tls: Failed to open new connection[0m
+[1;31mE (774785) transport_base: Failed to open a new connection[0m
+[1;31mE (774785) mqtt_client: Error transport connect[0m
+[1;31mE (774795) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (774795) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (774965) WATER_CTRL: pH=20.89[0m
+[0;33mW (774995) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (776665) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (777995) WATER_CTRL: pH=20.89[0m
+[0;33mW (778025) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (779075) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (781025) WATER_CTRL: pH=20.89[0m
+[0;33mW (781055) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (781485) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (783905) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (784055) WATER_CTRL: pH=20.89[0m
+[0;33mW (784085) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (786315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (787085) WATER_CTRL: pH=20.89[0m
+[0;33mW (787115) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (788735) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (790115) WATER_CTRL: pH=20.89[0m
+[0;33mW (790145) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (791145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (793145) WATER_CTRL: pH=20.89[0m
+[0;33mW (793175) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (793565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (795975) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (796175) WATER_CTRL: pH=20.89[0m
+[0;33mW (796205) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (796795) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (796795) esp-tls: Failed to open new connection[0m
+[1;31mE (796795) transport_base: Failed to open a new connection[0m
+[1;31mE (796795) mqtt_client: Error transport connect[0m
+[1;31mE (796805) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (796805) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (798395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (799205) WATER_CTRL: pH=20.89[0m
+[0;33mW (799235) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (800805) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (802235) WATER_CTRL: pH=20.89[0m
+[0;33mW (802265) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (803215) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (805265) WATER_CTRL: pH=20.89[0m
+[0;33mW (805295) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (805635) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (808045) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (808295) WATER_CTRL: pH=20.89[0m
+[0;33mW (808325) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (810465) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (811325) WATER_CTRL: pH=20.89[0m
+[0;33mW (811355) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (812875) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (814355) WATER_CTRL: pH=20.89[0m
+[0;33mW (814385) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (815295) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (817385) WATER_CTRL: pH=20.89[0m
+[0;33mW (817415) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (817705) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (818805) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (818805) esp-tls: Failed to open new connection[0m
+[1;31mE (818805) transport_base: Failed to open a new connection[0m
+[1;31mE (818805) mqtt_client: Error transport connect[0m
+[1;31mE (818815) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (818815) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (820125) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (820415) WATER_CTRL: pH=20.89[0m
+[0;33mW (820445) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (822535) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (823445) WATER_CTRL: pH=20.89[0m
+[0;33mW (823475) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (824945) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (826475) WATER_CTRL: pH=20.89[0m
+[0;33mW (826505) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (827365) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (829505) WATER_CTRL: pH=20.89[0m
+[0;33mW (829535) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (829775) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (832195) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (832535) WATER_CTRL: pH=20.89[0m
+[0;33mW (832565) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (834605) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (835565) WATER_CTRL: pH=20.89[0m
+[0;33mW (835595) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (837025) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (838595) WATER_CTRL: pH=20.89[0m
+[0;33mW (838625) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (839435) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (840815) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (840815) esp-tls: Failed to open new connection[0m
+[1;31mE (840815) transport_base: Failed to open a new connection[0m
+[1;31mE (840815) mqtt_client: Error transport connect[0m
+[1;31mE (840825) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (840825) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (841625) WATER_CTRL: pH=20.89[0m
+[0;33mW (841655) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (841855) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (844265) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (844655) WATER_CTRL: pH=20.89[0m
+[0;33mW (844685) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (846675) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (847685) WATER_CTRL: pH=20.89[0m
+[0;33mW (847715) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (849095) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (850715) WATER_CTRL: pH=20.89[0m
+[0;33mW (850745) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (851505) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (853745) WATER_CTRL: pH=20.89[0m
+[0;33mW (853775) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (853925) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (856335) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (856775) WATER_CTRL: pH=20.89[0m
+[0;33mW (856805) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (858755) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (859805) WATER_CTRL: pH=20.89[0m
+[0;33mW (859835) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (861165) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (862825) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (862825) esp-tls: Failed to open new connection[0m
+[1;31mE (862825) transport_base: Failed to open a new connection[0m
+[1;31mE (862825) mqtt_client: Error transport connect[0m
+[0;32mI (862835) WATER_CTRL: pH=20.89[0m
+[1;31mE (862835) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (862835) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (862875) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (863585) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (865875) WATER_CTRL: pH=20.89[0m
+[0;33mW (865905) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (865995) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (868405) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (868905) WATER_CTRL: pH=20.89[0m
+[0;33mW (868935) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (870825) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (871935) WATER_CTRL: pH=20.89[0m
+[0;33mW (871965) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (873235) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (874965) WATER_CTRL: pH=20.89[0m
+[0;33mW (874995) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (875655) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (877995) WATER_CTRL: pH=20.89[0m
+[0;33mW (878025) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (878065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (879845) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (879845) esp-tls: Failed to open new connection[0m
+[1;31mE (879845) transport_base: Failed to open a new connection[0m
+[1;31mE (879845) mqtt_client: Error transport connect[0m
+[1;31mE (879855) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (879855) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (880485) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (881025) WATER_CTRL: pH=20.89[0m
+[0;33mW (881055) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (882895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (884055) WATER_CTRL: pH=20.89[0m
+[0;33mW (884085) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (885305) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (887085) WATER_CTRL: pH=20.89[0m
+[0;33mW (887115) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (887725) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (890115) WATER_CTRL: pH=20.89[0m
+[0;33mW (890135) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (890145) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (892555) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (893145) WATER_CTRL: pH=20.89[0m
+[0;33mW (893175) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (894965) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (896175) WATER_CTRL: pH=20.89[0m
+[0;33mW (896205) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (897385) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (899205) WATER_CTRL: pH=20.89[0m
+[0;33mW (899235) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (899795) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (901855) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (901855) esp-tls: Failed to open new connection[0m
+[1;31mE (901855) transport_base: Failed to open a new connection[0m
+[1;31mE (901855) mqtt_client: Error transport connect[0m
+[1;31mE (901865) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (901865) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (902215) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (902235) WATER_CTRL: pH=20.89[0m
+[0;33mW (902265) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (904625) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (905265) WATER_CTRL: pH=20.89[0m
+[0;33mW (905295) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (907035) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (908295) WATER_CTRL: pH=20.89[0m
+[0;33mW (908325) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (909455) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (911325) WATER_CTRL: pH=20.89[0m
+[0;33mW (911355) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (911865) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (914285) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (914355) WATER_CTRL: pH=20.89[0m
+[0;33mW (914385) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (916695) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (917385) WATER_CTRL: pH=20.89[0m
+[0;33mW (917415) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (919115) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (920415) WATER_CTRL: pH=20.89[0m
+[0;33mW (920445) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (921525) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (923445) WATER_CTRL: pH=20.89[0m
+[0;33mW (923475) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (923865) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (923865) esp-tls: Failed to open new connection[0m
+[1;31mE (923865) transport_base: Failed to open a new connection[0m
+[1;31mE (923865) mqtt_client: Error transport connect[0m
+[1;31mE (923875) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (923875) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (923945) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (926355) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (926475) WATER_CTRL: pH=20.89[0m
+[0;33mW (926505) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (928765) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (929505) WATER_CTRL: pH=20.89[0m
+[0;33mW (929535) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (931185) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (932535) WATER_CTRL: pH=20.89[0m
+[0;33mW (932565) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (933595) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (935565) WATER_CTRL: pH=20.89[0m
+[0;33mW (935595) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (936015) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (938425) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (938595) WATER_CTRL: pH=20.89[0m
+[0;33mW (938625) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (940845) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (941625) WATER_CTRL: pH=20.89[0m
+[0;33mW (941655) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (943255) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (944655) WATER_CTRL: pH=20.89[0m
+[0;33mW (944685) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (945665) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (945875) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (945875) esp-tls: Failed to open new connection[0m
+[1;31mE (945875) transport_base: Failed to open a new connection[0m
+[1;31mE (945875) mqtt_client: Error transport connect[0m
+[1;31mE (945885) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (945885) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (947685) WATER_CTRL: pH=20.89[0m
+[0;33mW (947715) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (948085) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (950495) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (950715) WATER_CTRL: pH=20.89[0m
+[0;33mW (950745) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (952915) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (953745) WATER_CTRL: pH=20.89[0m
+[0;33mW (953775) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (955325) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (956775) WATER_CTRL: pH=20.89[0m
+[0;33mW (956805) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (957745) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (959805) WATER_CTRL: pH=20.89[0m
+[0;33mW (959835) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (960155) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (962575) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (962835) WATER_CTRL: pH=20.89[0m
+[0;33mW (962865) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (964985) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (965865) WATER_CTRL: pH=20.89[0m
+[0;33mW (965895) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (967405) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (967885) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (967885) esp-tls: Failed to open new connection[0m
+[1;31mE (967885) transport_base: Failed to open a new connection[0m
+[1;31mE (967885) mqtt_client: Error transport connect[0m
+[1;31mE (967895) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (967895) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (968895) WATER_CTRL: pH=20.89[0m
+[0;33mW (968925) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (969815) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (971925) WATER_CTRL: pH=20.89[0m
+[0;33mW (971955) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (972225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (974645) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (974955) WATER_CTRL: pH=20.89[0m
+[0;33mW (974985) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (977055) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (977985) WATER_CTRL: pH=20.89[0m
+[0;33mW (978015) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (979475) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (981015) WATER_CTRL: pH=20.89[0m
+[0;33mW (981045) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (981885) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (984045) WATER_CTRL: pH=20.89[0m
+[0;33mW (984075) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (984305) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (986715) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (987075) WATER_CTRL: pH=20.89[0m
+[0;33mW (987105) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (989135) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (989895) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (989895) esp-tls: Failed to open new connection[0m
+[1;31mE (989895) transport_base: Failed to open a new connection[0m
+[1;31mE (989895) mqtt_client: Error transport connect[0m
+[1;31mE (989905) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (989905) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (990105) WATER_CTRL: pH=20.89[0m
+[0;33mW (990135) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (991545) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (993135) WATER_CTRL: pH=20.89[0m
+[0;33mW (993165) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (993955) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (996165) WATER_CTRL: pH=20.89[0m
+[0;33mW (996195) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (996375) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (998785) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (999195) WATER_CTRL: pH=20.89[0m
+[0;33mW (999225) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1001205) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1002225) WATER_CTRL: pH=20.89[0m
+[0;33mW (1002255) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1003615) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1005255) WATER_CTRL: pH=20.89[0m
+[0;33mW (1005285) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1006035) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1008285) WATER_CTRL: pH=20.89[0m
+[0;33mW (1008315) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1008445) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1010855) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1011315) WATER_CTRL: pH=20.89[0m
+[0;33mW (1011345) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1011905) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1011905) esp-tls: Failed to open new connection[0m
+[1;31mE (1011905) transport_base: Failed to open a new connection[0m
+[1;31mE (1011905) mqtt_client: Error transport connect[0m
+[1;31mE (1011915) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1011915) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1013275) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1014345) WATER_CTRL: pH=20.89[0m
+[0;33mW (1014375) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1015685) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1017375) WATER_CTRL: pH=20.89[0m
+[0;33mW (1017405) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1018105) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1020405) WATER_CTRL: pH=20.89[0m
+[0;33mW (1020435) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1020515) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1022935) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1023435) WATER_CTRL: pH=20.89[0m
+[0;33mW (1023465) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1025345) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1026465) WATER_CTRL: pH=20.89[0m
+[0;33mW (1026495) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1027765) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1028925) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1028925) esp-tls: Failed to open new connection[0m
+[1;31mE (1028925) transport_base: Failed to open a new connection[0m
+[1;31mE (1028925) mqtt_client: Error transport connect[0m
+[1;31mE (1028935) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1028935) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (1029495) WATER_CTRL: pH=20.89[0m
+[0;33mW (1029525) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1030175) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1032525) WATER_CTRL: pH=20.89[0m
+[0;33mW (1032555) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1032585) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1035005) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1035555) WATER_CTRL: pH=20.89[0m
+[0;33mW (1035585) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1037415) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1038585) WATER_CTRL: pH=20.89[0m
+[0;33mW (1038615) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1039835) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1041615) WATER_CTRL: pH=20.89[0m
+[0;33mW (1041645) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1042245) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1044645) WATER_CTRL: pH=20.89[0m
+[0;33mW (1044665) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1044675) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1045945) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1045945) esp-tls: Failed to open new connection[0m
+[1;31mE (1045945) transport_base: Failed to open a new connection[0m
+[1;31mE (1045945) mqtt_client: Error transport connect[0m
+[1;31mE (1045955) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1045955) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1047075) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1047675) WATER_CTRL: pH=20.89[0m
+[0;33mW (1047705) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1049495) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1050705) WATER_CTRL: pH=20.89[0m
+[0;33mW (1050735) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1051905) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1053735) WATER_CTRL: pH=20.89[0m
+[0;33mW (1053765) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1054315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1056735) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1056765) WATER_CTRL: pH=20.89[0m
+[0;33mW (1056795) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1059145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1059795) WATER_CTRL: pH=20.89[0m
+[0;33mW (1059825) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1061565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1062825) WATER_CTRL: pH=20.89[0m
+[0;33mW (1062855) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1062965) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1062965) esp-tls: Failed to open new connection[0m
+[1;31mE (1062965) transport_base: Failed to open a new connection[0m
+[1;31mE (1062965) mqtt_client: Error transport connect[0m
+[1;31mE (1062975) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1062975) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1063975) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1065855) WATER_CTRL: pH=20.89[0m
+[0;33mW (1065885) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1066395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1068805) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1068885) WATER_CTRL: pH=20.89[0m
+[0;33mW (1068915) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1071225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1071915) WATER_CTRL: pH=20.89[0m
+[0;33mW (1071945) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1073635) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1074945) WATER_CTRL: pH=20.89[0m
+[0;33mW (1074975) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1076055) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1077975) WATER_CTRL: pH=20.89[0m
+[0;33mW (1078005) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1078465) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1079985) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1079985) esp-tls: Failed to open new connection[0m
+[1;31mE (1079985) transport_base: Failed to open a new connection[0m
+[1;31mE (1079985) mqtt_client: Error transport connect[0m
+[1;31mE (1079995) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1079995) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1080875) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1081005) WATER_CTRL: pH=20.89[0m
+[0;33mW (1081035) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1083295) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1084035) WATER_CTRL: pH=20.89[0m
+[0;33mW (1084065) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1085705) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1087065) WATER_CTRL: pH=20.89[0m
+[0;33mW (1087095) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1088125) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1090095) WATER_CTRL: pH=20.89[0m
+[0;33mW (1090125) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1090535) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1092955) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1093125) WATER_CTRL: pH=20.89[0m
+[0;33mW (1093155) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1095365) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1096155) WATER_CTRL: pH=20.89[0m
+[0;33mW (1096185) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1097005) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1097005) esp-tls: Failed to open new connection[0m
+[1;31mE (1097005) transport_base: Failed to open a new connection[0m
+[1;31mE (1097005) mqtt_client: Error transport connect[0m
+[1;31mE (1097015) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1097015) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1097785) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1099185) WATER_CTRL: pH=20.89[0m
+[0;33mW (1099215) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1100195) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1102215) WATER_CTRL: pH=20.89[0m
+[0;33mW (1102245) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1102605) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1105025) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1105245) WATER_CTRL: pH=20.89[0m
+[0;33mW (1105275) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1107435) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1108275) WATER_CTRL: pH=20.89[0m
+[0;33mW (1108305) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1109855) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1111305) WATER_CTRL: pH=20.89[0m
+[0;33mW (1111335) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1112265) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1114025) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1114025) esp-tls: Failed to open new connection[0m
+[1;31mE (1114025) transport_base: Failed to open a new connection[0m
+[1;31mE (1114025) mqtt_client: Error transport connect[0m
+[1;31mE (1114035) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1114035) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (1114335) WATER_CTRL: pH=20.89[0m
+[0;33mW (1114365) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1114685) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1117095) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1117365) WATER_CTRL: pH=20.89[0m
+[0;33mW (1117395) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1119515) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1120395) WATER_CTRL: pH=20.89[0m
+[0;33mW (1120425) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1121925) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1123425) WATER_CTRL: pH=20.89[0m
+[0;33mW (1123455) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1124335) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1126455) WATER_CTRL: pH=20.89[0m
+[0;33mW (1126485) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1126755) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1129165) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1129485) WATER_CTRL: pH=20.89[0m
+[0;33mW (1129515) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1131045) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1131045) esp-tls: Failed to open new connection[0m
+[1;31mE (1131045) transport_base: Failed to open a new connection[0m
+[1;31mE (1131045) mqtt_client: Error transport connect[0m
+[1;31mE (1131055) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1131055) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1131585) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1132515) WATER_CTRL: pH=20.89[0m
+[0;33mW (1132545) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1133995) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1135545) WATER_CTRL: pH=20.89[0m
+[0;33mW (1135575) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1136415) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1138575) WATER_CTRL: pH=20.89[0m
+[0;33mW (1138605) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1138825) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1141245) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1141605) WATER_CTRL: pH=20.89[0m
+[0;33mW (1141635) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1143655) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1144635) WATER_CTRL: pH=20.89[0m
+[0;33mW (1144665) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1146075) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1147665) WATER_CTRL: pH=20.89[0m
+[0;33mW (1147695) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1148065) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1148065) esp-tls: Failed to open new connection[0m
+[1;31mE (1148065) transport_base: Failed to open a new connection[0m
+[1;31mE (1148065) mqtt_client: Error transport connect[0m
+[1;31mE (1148075) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1148075) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1148485) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1150695) WATER_CTRL: pH=20.89[0m
+[0;33mW (1150725) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1150895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1153315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1153725) WATER_CTRL: pH=20.89[0m
+[0;33mW (1153755) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1155725) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1156755) WATER_CTRL: pH=20.89[0m
+[0;33mW (1156785) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1158145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1159785) WATER_CTRL: pH=20.89[0m
+[0;33mW (1159815) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1160555) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1162815) WATER_CTRL: pH=20.89[0m
+[0;33mW (1162845) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1162975) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1165085) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1165085) esp-tls: Failed to open new connection[0m
+[1;31mE (1165085) transport_base: Failed to open a new connection[0m
+[1;31mE (1165085) mqtt_client: Error transport connect[0m
+[1;31mE (1165095) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1165095) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1165385) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1165845) WATER_CTRL: pH=20.89[0m
+[0;33mW (1165875) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1167805) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1168875) WATER_CTRL: pH=20.89[0m
+[0;33mW (1168905) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1170215) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1171905) WATER_CTRL: pH=20.89[0m
+[0;33mW (1171935) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1172635) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1174935) WATER_CTRL: pH=20.89[0m
+[0;33mW (1174965) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1175045) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1177455) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1177965) WATER_CTRL: pH=20.89[0m
+[0;33mW (1177995) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1179875) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1180995) WATER_CTRL: pH=20.89[0m
+[0;33mW (1181025) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1182105) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1182105) esp-tls: Failed to open new connection[0m
+[1;31mE (1182105) transport_base: Failed to open a new connection[0m
+[1;31mE (1182105) mqtt_client: Error transport connect[0m
+[1;31mE (1182115) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1182115) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1182285) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1184025) WATER_CTRL: pH=20.89[0m
+[0;33mW (1184055) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1184705) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1187055) WATER_CTRL: pH=20.89[0m
+[0;33mW (1187085) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1187115) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1189535) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1190085) WATER_CTRL: pH=20.89[0m
+[0;33mW (1190115) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1191945) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1193115) WATER_CTRL: pH=20.89[0m
+[0;33mW (1193145) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1194365) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1196145) WATER_CTRL: pH=20.89[0m
+[0;33mW (1196175) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1196775) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1199125) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1199125) esp-tls: Failed to open new connection[0m
+[1;31mE (1199125) transport_base: Failed to open a new connection[0m
+[1;31mE (1199125) mqtt_client: Error transport connect[0m
+[1;31mE (1199135) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1199135) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (1199175) WATER_CTRL: pH=20.89[0m
+[0;33mW (1199185) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1199205) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1201605) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1202205) WATER_CTRL: pH=20.89[0m
+[0;33mW (1202235) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1204015) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1205235) WATER_CTRL: pH=20.89[0m
+[0;33mW (1205265) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1206435) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1208265) WATER_CTRL: pH=20.89[0m
+[0;33mW (1208295) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1208845) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1211265) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1211295) WATER_CTRL: pH=20.89[0m
+[0;33mW (1211325) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1213675) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1214325) WATER_CTRL: pH=20.89[0m
+[0;33mW (1214355) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1216095) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1216145) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1216145) esp-tls: Failed to open new connection[0m
+[1;31mE (1216145) transport_base: Failed to open a new connection[0m
+[1;31mE (1216145) mqtt_client: Error transport connect[0m
+[1;31mE (1216155) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1216155) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (1217355) WATER_CTRL: pH=20.89[0m
+[0;33mW (1217385) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1218505) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1220385) WATER_CTRL: pH=20.89[0m
+[0;33mW (1220415) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1220925) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1223335) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1223415) WATER_CTRL: pH=20.89[0m
+[0;33mW (1223445) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1225745) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1226445) WATER_CTRL: pH=20.89[0m
+[0;33mW (1226475) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1228165) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1229475) WATER_CTRL: pH=20.89[0m
+[0;33mW (1229505) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1230575) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1232505) WATER_CTRL: pH=20.89[0m
+[0;33mW (1232535) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1232995) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1233165) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1233165) esp-tls: Failed to open new connection[0m
+[1;31mE (1233165) transport_base: Failed to open a new connection[0m
+[1;31mE (1233165) mqtt_client: Error transport connect[0m
+[1;31mE (1233175) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1233175) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1235405) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1235535) WATER_CTRL: pH=20.89[0m
+[0;33mW (1235565) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1237825) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1238565) WATER_CTRL: pH=20.89[0m
+[0;33mW (1238595) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1240235) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1241595) WATER_CTRL: pH=20.89[0m
+[0;33mW (1241625) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1242645) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1244625) WATER_CTRL: pH=20.89[0m
+[0;33mW (1244655) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1245065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1247475) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1247655) WATER_CTRL: pH=20.89[0m
+[0;33mW (1247685) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1249895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1250185) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1250185) esp-tls: Failed to open new connection[0m
+[1;31mE (1250185) transport_base: Failed to open a new connection[0m
+[1;31mE (1250185) mqtt_client: Error transport connect[0m
+[1;31mE (1250195) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1250195) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (1250685) WATER_CTRL: pH=20.89[0m
+[0;33mW (1250715) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1252305) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1253715) WATER_CTRL: pH=20.89[0m
+[0;33mW (1253745) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1254725) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1256745) WATER_CTRL: pH=20.89[0m
+[0;33mW (1256775) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1257135) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1259555) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1259775) WATER_CTRL: pH=20.89[0m
+[0;33mW (1259805) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1261965) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1262805) WATER_CTRL: pH=20.89[0m
+[0;33mW (1262835) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1264385) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1265835) WATER_CTRL: pH=20.89[0m
+[0;33mW (1265865) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1266795) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1267205) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1267205) esp-tls: Failed to open new connection[0m
+[1;31mE (1267205) transport_base: Failed to open a new connection[0m
+[1;31mE (1267205) mqtt_client: Error transport connect[0m
+[1;31mE (1267215) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1267215) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (1268865) WATER_CTRL: pH=20.89[0m
+[0;33mW (1268895) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1269215) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1271625) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1271895) WATER_CTRL: pH=20.89[0m
+[0;33mW (1271925) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1274035) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1274925) WATER_CTRL: pH=20.89[0m
+[0;33mW (1274955) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1276455) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1277955) WATER_CTRL: pH=20.89[0m
+[0;33mW (1277985) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1278865) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1280985) WATER_CTRL: pH=20.89[0m
+[0;33mW (1281015) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1281285) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1283695) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1284015) WATER_CTRL: pH=20.89[0m
+[0;33mW (1284045) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1284225) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1284225) esp-tls: Failed to open new connection[0m
+[1;31mE (1284225) transport_base: Failed to open a new connection[0m
+[1;31mE (1284225) mqtt_client: Error transport connect[0m
+[1;31mE (1284235) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1284235) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1286115) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1287045) WATER_CTRL: pH=20.89[0m
+[0;33mW (1287075) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1288525) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1290075) WATER_CTRL: pH=20.89[0m
+[0;33mW (1290105) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1290935) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1293105) WATER_CTRL: pH=20.89[0m
+[0;33mW (1293135) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1293355) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1295765) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1296135) WATER_CTRL: pH=20.89[0m
+[0;33mW (1296165) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1298185) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1299165) WATER_CTRL: pH=20.89[0m
+[0;33mW (1299195) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1300595) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1301245) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1301245) esp-tls: Failed to open new connection[0m
+[1;31mE (1301245) transport_base: Failed to open a new connection[0m
+[1;31mE (1301245) mqtt_client: Error transport connect[0m
+[1;31mE (1301255) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1301255) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (1302195) WATER_CTRL: pH=20.89[0m
+[0;33mW (1302225) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1303015) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1305225) WATER_CTRL: pH=20.89[0m
+[0;33mW (1305255) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1305425) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1307845) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1308255) WATER_CTRL: pH=20.89[0m
+[0;33mW (1308285) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1310255) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1311285) WATER_CTRL: pH=20.89[0m
+[0;33mW (1311315) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1312675) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1314315) WATER_CTRL: pH=20.89[0m
+[0;33mW (1314345) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1315085) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1317345) WATER_CTRL: pH=20.89[0m
+[0;33mW (1317375) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1317495) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1318265) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1318265) esp-tls: Failed to open new connection[0m
+[1;31mE (1318265) transport_base: Failed to open a new connection[0m
+[1;31mE (1318265) mqtt_client: Error transport connect[0m
+[1;31mE (1318275) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1318275) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1319915) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1320375) WATER_CTRL: pH=20.89[0m
+[0;33mW (1320405) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1322325) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1323405) WATER_CTRL: pH=20.89[0m
+[0;33mW (1323435) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1324745) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1326435) WATER_CTRL: pH=20.89[0m
+[0;33mW (1326465) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1327155) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1329465) WATER_CTRL: pH=20.89[0m
+[0;33mW (1329495) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1329575) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1331985) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1332495) WATER_CTRL: pH=20.89[0m
+[0;33mW (1332525) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1334405) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1335285) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1335285) esp-tls: Failed to open new connection[0m
+[1;31mE (1335285) transport_base: Failed to open a new connection[0m
+[1;31mE (1335285) mqtt_client: Error transport connect[0m
+[1;31mE (1335295) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1335295) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (1335525) WATER_CTRL: pH=20.89[0m
+[0;33mW (1335555) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1336815) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1338555) WATER_CTRL: pH=20.87[0m
+[0;33mW (1338585) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1339225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1341585) WATER_CTRL: pH=20.89[0m
+[0;33mW (1341615) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1341645) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1344055) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1344615) WATER_CTRL: pH=20.89[0m
+[0;33mW (1344645) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1346475) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1347645) WATER_CTRL: pH=20.89[0m
+[0;33mW (1347675) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1348885) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1350675) WATER_CTRL: pH=20.89[0m
+[0;33mW (1350705) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1351305) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1352305) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1352305) esp-tls: Failed to open new connection[0m
+[1;31mE (1352305) transport_base: Failed to open a new connection[0m
+[1;31mE (1352305) mqtt_client: Error transport connect[0m
+[1;31mE (1352315) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1352315) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (1353705) WATER_CTRL: pH=20.89[0m
+[0;33mW (1353715) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1353735) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1356135) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1356735) WATER_CTRL: pH=20.89[0m
+[0;33mW (1356765) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1358545) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1359765) WATER_CTRL: pH=20.89[0m
+[0;33mW (1359795) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1360955) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1362795) WATER_CTRL: pH=20.89[0m
+[0;33mW (1362825) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1363375) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1365785) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1365825) WATER_CTRL: pH=20.89[0m
+[0;33mW (1365855) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1368205) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1368855) WATER_CTRL: pH=20.89[0m
+[0;33mW (1368885) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1369325) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1369325) esp-tls: Failed to open new connection[0m
+[1;31mE (1369325) transport_base: Failed to open a new connection[0m
+[1;31mE (1369325) mqtt_client: Error transport connect[0m
+[1;31mE (1369335) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1369335) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1370615) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1371885) WATER_CTRL: pH=20.89[0m
+[0;33mW (1371915) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1373035) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1374915) WATER_CTRL: pH=20.89[0m
+[0;33mW (1374945) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1375445) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1377855) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1377945) WATER_CTRL: pH=20.89[0m
+[0;33mW (1377975) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1380275) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1380975) WATER_CTRL: pH=20.89[0m
+[0;33mW (1381005) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1382685) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1384005) WATER_CTRL: pH=20.89[0m
+[0;33mW (1384035) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1385105) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1386345) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1386345) esp-tls: Failed to open new connection[0m
+[1;31mE (1386345) transport_base: Failed to open a new connection[0m
+[1;31mE (1386345) mqtt_client: Error transport connect[0m
+[1;31mE (1386355) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1386355) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (1387035) WATER_CTRL: pH=20.89[0m
+[0;33mW (1387065) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1387515) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1389935) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1390065) WATER_CTRL: pH=20.89[0m
+[0;33mW (1390095) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1392345) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1393095) WATER_CTRL: pH=20.89[0m
+[0;33mW (1393125) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1394765) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1396125) WATER_CTRL: pH=20.89[0m
+[0;33mW (1396155) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1397175) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1399155) WATER_CTRL: pH=20.89[0m
+[0;33mW (1399185) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1399595) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1402005) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1402185) WATER_CTRL: pH=20.89[0m
+[0;33mW (1402215) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1403365) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1403365) esp-tls: Failed to open new connection[0m
+[1;31mE (1403365) transport_base: Failed to open a new connection[0m
+[1;31mE (1403365) mqtt_client: Error transport connect[0m
+[1;31mE (1403375) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1403375) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1404415) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1405215) WATER_CTRL: pH=20.89[0m
+[0;33mW (1405245) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1406835) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1408245) WATER_CTRL: pH=20.89[0m
+[0;33mW (1408275) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1409245) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1411275) WATER_CTRL: pH=20.89[0m
+[0;33mW (1411305) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1411665) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1414075) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1414305) WATER_CTRL: pH=20.89[0m
+[0;33mW (1414335) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1416495) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1417335) WATER_CTRL: pH=20.89[0m
+[0;33mW (1417365) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1418905) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1420365) WATER_CTRL: pH=20.89[0m
+[1;31mE (1420385) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1420385) esp-tls: Failed to open new connection[0m
+[1;31mE (1420385) transport_base: Failed to open a new connection[0m
+[1;31mE (1420385) mqtt_client: Error transport connect[0m
+[1;31mE (1420395) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1420395) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1420395) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1421325) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1423405) WATER_CTRL: pH=20.89[0m
+[0;33mW (1423435) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1423735) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1426145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1426435) WATER_CTRL: pH=20.89[0m
+[0;33mW (1426465) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1428565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1429465) WATER_CTRL: pH=20.89[0m
+[0;33mW (1429495) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1430975) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1432495) WATER_CTRL: pH=20.89[0m
+[0;33mW (1432525) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1433395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1435525) WATER_CTRL: pH=20.89[0m
+[0;33mW (1435555) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1435805) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1437405) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1437405) esp-tls: Failed to open new connection[0m
+[1;31mE (1437405) transport_base: Failed to open a new connection[0m
+[1;31mE (1437405) mqtt_client: Error transport connect[0m
+[1;31mE (1437415) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1437415) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1438225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1438555) WATER_CTRL: pH=20.89[0m
+[0;33mW (1438585) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1440635) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1441585) WATER_CTRL: pH=20.89[0m
+[0;33mW (1441615) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1443055) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1444615) WATER_CTRL: pH=20.89[0m
+[0;33mW (1444645) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1445465) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1447645) WATER_CTRL: pH=20.89[0m
+[0;33mW (1447675) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1447885) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1450295) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1450675) WATER_CTRL: pH=20.89[0m
+[0;33mW (1450705) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1452715) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1453705) WATER_CTRL: pH=20.89[0m
+[0;33mW (1453735) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1454425) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1454425) esp-tls: Failed to open new connection[0m
+[1;31mE (1454425) transport_base: Failed to open a new connection[0m
+[1;31mE (1454425) mqtt_client: Error transport connect[0m
+[1;31mE (1454435) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1454435) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1455125) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1456735) WATER_CTRL: pH=20.89[0m
+[0;33mW (1456765) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1457535) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1459765) WATER_CTRL: pH=20.89[0m
+[0;33mW (1459795) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1459955) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1462365) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1462795) WATER_CTRL: pH=20.89[0m
+[0;33mW (1462825) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1464785) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1465825) WATER_CTRL: pH=20.89[0m
+[0;33mW (1465855) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1467195) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1468855) WATER_CTRL: pH=20.89[0m
+[0;33mW (1468885) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1469615) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1471445) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1471445) esp-tls: Failed to open new connection[0m
+[1;31mE (1471445) transport_base: Failed to open a new connection[0m
+[1;31mE (1471445) mqtt_client: Error transport connect[0m
+[1;31mE (1471455) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1471455) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (1471885) WATER_CTRL: pH=20.89[0m
+[0;33mW (1471915) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1472025) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1474435) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1474915) WATER_CTRL: pH=20.89[0m
+[0;33mW (1474945) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1476855) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1477945) WATER_CTRL: pH=20.89[0m
+[0;33mW (1477975) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1479265) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1480975) WATER_CTRL: pH=20.79[0m
+[0;33mW (1481005) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1481685) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1484005) WATER_CTRL: pH=20.89[0m
+[0;33mW (1484035) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1484095) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1486515) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1487035) WATER_CTRL: pH=20.89[0m
+[0;33mW (1487065) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1488465) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1488465) esp-tls: Failed to open new connection[0m
+[1;31mE (1488465) transport_base: Failed to open a new connection[0m
+[1;31mE (1488465) mqtt_client: Error transport connect[0m
+[1;31mE (1488475) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1488475) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1488925) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1490065) WATER_CTRL: pH=20.89[0m
+[0;33mW (1490095) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1491345) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1493095) WATER_CTRL: pH=20.89[0m
+[0;33mW (1493125) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1493755) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1496125) WATER_CTRL: pH=20.89[0m
+[0;33mW (1496155) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1496175) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1498585) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1499155) WATER_CTRL: pH=20.89[0m
+[0;33mW (1499185) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1500995) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1502185) WATER_CTRL: pH=20.89[0m
+[0;33mW (1502215) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1503415) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1505215) WATER_CTRL: pH=20.89[0m
+[0;33mW (1505245) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1505485) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1505485) esp-tls: Failed to open new connection[0m
+[1;31mE (1505485) transport_base: Failed to open a new connection[0m
+[1;31mE (1505485) mqtt_client: Error transport connect[0m
+[1;31mE (1505495) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1505495) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1505825) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1508245) WATER_CTRL: pH=20.86[0m
+[0;33mW (1508245) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1508275) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1510655) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1511275) WATER_CTRL: pH=20.64[0m
+[0;33mW (1511305) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1513075) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1514305) WATER_CTRL: pH=20.50[0m
+[0;33mW (1514335) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1515485) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1517335) WATER_CTRL: pH=20.89[0m
+[0;33mW (1517365) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1517905) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1520315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1520365) WATER_CTRL: pH=20.89[0m
+[0;33mW (1520395) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1522505) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1522505) esp-tls: Failed to open new connection[0m
+[1;31mE (1522505) transport_base: Failed to open a new connection[0m
+[1;31mE (1522505) mqtt_client: Error transport connect[0m
+[1;31mE (1522515) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1522515) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1522735) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1523395) WATER_CTRL: pH=20.89[0m
+[0;33mW (1523425) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1525145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1526425) WATER_CTRL: pH=20.89[0m
+[0;32mI (1526425) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (1526425) WATER_CTRL: dist=2.6 cm, level=27.4 cm, mode=DRAINING[0m
+[0;32mI (1526445) WATER_CTRL: LCD line 1: Lvl: 27.4 cm    [0m
+[0;32mI (1526455) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (1526455) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=WaterLevel value=27.4[0m
+[0;33mW (1526465) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=pH value=20.89[0m
+[0;33mW (1526465) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpDrain value=1[0m
+[0;33mW (1526475) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpFill value=0[0m
+[0;33mW (1526485) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=Mode value=DRAINING[0m
+[0;33mW (1527555) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1529495) WATER_CTRL: pH=20.89[0m
+[0;32mI (1529495) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (1529495) WATER_CTRL: dist=2.9 cm, level=27.1 cm, mode=DRAINING[0m
+[0;32mI (1529515) WATER_CTRL: LCD line 1: Lvl: 27.1 cm    [0m
+[0;32mI (1529525) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (1529525) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=WaterLevel value=27.1[0m
+[0;33mW (1529535) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=pH value=20.89[0m
+[0;33mW (1529535) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpDrain value=1[0m
+[0;33mW (1529545) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpFill value=0[0m
+[0;33mW (1529555) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=Mode value=DRAINING[0m
+[0;33mW (1529975) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1532385) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1532565) WATER_CTRL: pH=20.89[0m
+[0;32mI (1532565) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (1532565) WATER_CTRL: dist=3.0 cm, level=27.0 cm, mode=DRAINING[0m
+[0;32mI (1532585) WATER_CTRL: LCD line 1: Lvl: 27.0 cm    [0m
+[0;32mI (1532595) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (1532595) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=WaterLevel value=27.0[0m
+[0;33mW (1532605) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=pH value=20.89[0m
+[0;33mW (1532615) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpDrain value=1[0m
+[0;33mW (1532615) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=PumpFill value=0[0m
+[0;33mW (1532625) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca210 datastream=Mode value=DRAINING[0m
+[0;33mW (1534805) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1535635) WATER_CTRL: pH=20.89[0m
+[0;33mW (1535665) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1537215) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1538665) WATER_CTRL: pH=20.89[0m
+[0;33mW (1538695) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[1;31mE (1539525) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1539525) esp-tls: Failed to open new connection[0m
+[1;31mE (1539525) transport_base: Failed to open a new connection[0m
+[1;31mE (1539525) mqtt_client: Error transport connect[0m
+[1;31mE (1539535) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1539535) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1539635) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1541695) WATER_CTRL: pH=20.89[0m
+[0;33mW (1541725) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1542045) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1544465) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1544725) WATER_CTRL: pH=20.89[0m
+[0;33mW (1544755) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1546875) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1547755) WATER_CTRL: pH=20.89[0m
+[0;33mW (1547785) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1549285) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1550785) WATER_CTRL: pH=20.89[0m
+[0;33mW (1550815) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1551705) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1553815) WATER_CTRL: pH=20.89[0m
+[0;33mW (1553845) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1554115) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1556535) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1556545) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1556545) esp-tls: Failed to open new connection[0m
+[1;31mE (1556545) transport_base: Failed to open a new connection[0m
+[1;31mE (1556545) mqtt_client: Error transport connect[0m
+[1;31mE (1556555) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1556555) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (1556845) WATER_CTRL: pH=20.89[0m
+[0;33mW (1556875) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1558945) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1559875) WATER_CTRL: pH=20.89[0m
+[0;33mW (1559905) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1561365) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1562905) WATER_CTRL: pH=20.89[0m
+[0;33mW (1562935) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1563775) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1565935) WATER_CTRL: pH=20.89[0m
+[0;33mW (1565965) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1566195) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1568605) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1568965) WATER_CTRL: pH=20.89[0m
+[0;33mW (1568995) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1571015) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1571995) WATER_CTRL: pH=20.89[0m
+[0;33mW (1572025) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1573435) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1573565) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1573565) esp-tls: Failed to open new connection[0m
+[1;31mE (1573565) transport_base: Failed to open a new connection[0m
+[1;31mE (1573565) mqtt_client: Error transport connect[0m
+[1;31mE (1573575) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1573575) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (1575025) WATER_CTRL: pH=20.89[0m
+[0;33mW (1575055) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1575845) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1578055) WATER_CTRL: pH=20.89[0m
+[0;33mW (1578085) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1578265) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;33mW (1580675) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1581085) WATER_CTRL: pH=20.89[0m
+[0;33mW (1581115) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1583095) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1584115) WATER_CTRL: pH=20.89[0m
+[0;33mW (1584145) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1585505) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1587145) WATER_CTRL: pH=20.89[0m
+[0;33mW (1587175) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1587925) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1590175) WATER_CTRL: pH=20.89[0m
+[0;33mW (1590205) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1590335) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[1;31mE (1590585) esp-tls: couldn't get hostname for :blynk.cloud: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (1590585) esp-tls: Failed to open new connection[0m
+[1;31mE (1590585) transport_base: Failed to open a new connection[0m
+[1;31mE (1590585) mqtt_client: Error transport connect[0m
+[1;31mE (1590595) WIFI_PORTAL: Blynk MQTT error[0m
+[0;33mW (1590595) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;33mW (1592745) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1593205) WATER_CTRL: pH=20.89[0m
+[0;33mW (1593235) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1595165) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (1596235) WATER_CTRL: pH=20.89[0m
+[0;33mW (1596265) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;33mW (1597575) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m

@@ -1,0 +1,2 @@
+source C:/BaooHCMUT/esp32/code/iot/iot/build/bootloader/gdbinit/symbols
+source C:/BaooHCMUT/esp32/code/iot/iot/build/bootloader/gdbinit/connect

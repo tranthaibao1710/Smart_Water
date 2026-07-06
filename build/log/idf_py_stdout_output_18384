@@ -1,0 +1,1276 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_R�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=3309ch (209052) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=000430c4 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=000470b8 vaddr=40080000 size=08f60h ( 36704) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a5170h (676208) map[0m
+[0;32mI (413) esp_image: segment 4: paddr=000f5198 vaddr=40088f60 size=10020h ( 65568) load[0m
+[0;32mI (438) esp_image: segment 5: paddr=001051c0 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (450) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (451) boot: Disabling RNG early entropy source...[0m
+[0;32mI (461) cpu_start: Multicore app[0m
+[0;32mI (469) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (470) app_init: Application information:[0m
+[0;32mI (470) app_init: Project name:     iot[0m
+[0;32mI (473) app_init: App version:      1[0m
+[0;32mI (477) app_init: Compile time:     Apr 27 2026 18:36:26[0m
+[0;32mI (482) app_init: ELF file SHA256:  2a613573c...[0m
+[0;32mI (486) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (491) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (495) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (499) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (503) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (509) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8778 len 00027888 (158 KiB): DRAM[0m
+[0;32mI (519) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (524) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (530) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (537) spi_flash: detected chip: generic[0m
+[0;32mI (539) spi_flash: flash io: dio[0m
+[0;33mW (542) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (554) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (565) main_task: Started on CPU0[0m
+[0;32mI (575) main_task: Calling app_main()[0m
+[0;32mI (605) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (605) WIFI_PORTAL: Dang ket noi WiFi SSID: ipx[0m
+[0;32mI (615) wifi:wifi driver task: 3ffc11b4, prio:23, stack:6656, core=0[0m
+[0;32mI (625) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (635) wifi:wifi certification version: v7.0[0m
+[0;32mI (635) wifi:config NVS flash: enabled[0m
+[0;32mI (635) wifi:config nano formatting: disabled[0m
+[0;32mI (635) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (635) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (645) wifi:Init management short buffer num: 32[0m
+[0;32mI (645) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (655) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (655) wifi:Init static rx buffer num: 10[0m
+[0;32mI (665) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (665) wifi_init: rx ba win: 6[0m
+[0;32mI (665) wifi_init: accept mbox: 6[0m
+[0;32mI (665) wifi_init: tcpip mbox: 32[0m
+[0;32mI (675) wifi_init: udp mbox: 6[0m
+[0;32mI (675) wifi_init: tcp mbox: 6[0m
+[0;32mI (675) wifi_init: tcp tx win: 5760[0m
+[0;32mI (685) wifi_init: tcp rx win: 5760[0m
+[0;32mI (685) wifi_init: tcp mss: 1440[0m
+[0;32mI (685) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (695) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (695) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (705) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (785) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (825) wifi:mode : sta (78:1c:3c:b7:7e:c0)[0m
+[0;32mI (825) wifi:enable tsf[0m
+[0;32mI (835) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (835) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (845) WATER_CTRL: Dang khoi tao LCD I2C addr=0x27 SDA=21 SCL=22[0m
+[0;32mI (935) WATER_CTRL: Da gui chuoi khoi dong len LCD: Water Ctrl Init[0m
+[0;32mI (935) gpio: GPIO[32]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (935) gpio: GPIO[33]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (945) PH: raw=3312.8 voltage=2.670 V[0m
+[0;32mI (1155) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (1155) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.89, mode=FILLING[0m
+[0;32mI (2205) PH: raw=3313.3 voltage=2.670 V[0m
+[0;32mI (2405) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (2405) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.89, mode=FILLING[0m
+[0;33mW (3245) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (3445) PH: raw=3281.9 voltage=2.645 V[0m
+[0;32mI (3645) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (3645) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.03, mode=FILLING[0m
+[0;32mI (4695) PH: raw=3312.7 voltage=2.670 V[0m
+[0;32mI (4895) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (4895) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.89, mode=FILLING[0m
+[0;33mW (5665) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (5945) PH: raw=3262.6 voltage=2.629 V[0m
+[0;32mI (6145) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (6145) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.12, mode=FILLING[0m
+[0;32mI (7195) PH: raw=3242.0 voltage=2.613 V[0m
+[0;32mI (7395) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (7395) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.21, mode=FILLING[0m
+[0;33mW (8075) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (8435) PH: raw=3262.4 voltage=2.629 V[0m
+[0;32mI (8635) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (8635) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.12, mode=FILLING[0m
+[0;32mI (9685) PH: raw=3232.9 voltage=2.605 V[0m
+[0;32mI (9885) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (9885) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.25, mode=FILLING[0m
+[0;33mW (10495) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (10925) PH: raw=3258.7 voltage=2.626 V[0m
+[0;32mI (11125) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (11125) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.13, mode=FILLING[0m
+[0;32mI (12165) PH: raw=3294.4 voltage=2.655 V[0m
+[0;32mI (12365) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (12365) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.97, mode=FILLING[0m
+[0;33mW (12915) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (13405) PH: raw=3298.5 voltage=2.658 V[0m
+[0;32mI (13605) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (13605) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.95, mode=FILLING[0m
+[0;32mI (14655) PH: raw=3286.9 voltage=2.649 V[0m
+[0;32mI (14855) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (14855) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.01, mode=FILLING[0m
+[0;33mW (15325) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (15895) PH: raw=3314.1 voltage=2.671 V[0m
+[0;32mI (16095) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (16095) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.88, mode=FILLING[0m
+[0;32mI (17145) PH: raw=3274.7 voltage=2.639 V[0m
+[0;32mI (17345) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (17345) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;33mW (17745) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (18395) PH: raw=3245.4 voltage=2.615 V[0m
+[0;32mI (18595) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (18595) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.19, mode=FILLING[0m
+[0;32mI (19645) PH: raw=3294.1 voltage=2.655 V[0m
+[0;32mI (19845) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (19845) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.97, mode=FILLING[0m
+[0;33mW (20165) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (20885) PH: raw=3239.3 voltage=2.610 V[0m
+[0;32mI (21085) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (21085) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.22, mode=FILLING[0m
+[0;32mI (22125) PH: raw=3251.1 voltage=2.620 V[0m
+[0;32mI (22325) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (22325) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.17, mode=FILLING[0m
+[0;33mW (22575) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (23365) PH: raw=3272.9 voltage=2.637 V[0m
+[0;32mI (23565) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (23565) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.07, mode=FILLING[0m
+[0;32mI (24615) PH: raw=3241.6 voltage=2.612 V[0m
+[0;32mI (24815) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (24815) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.21, mode=FILLING[0m
+[0;33mW (24995) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (25855) PH: raw=3259.5 voltage=2.627 V[0m
+[0;32mI (26055) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (26055) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.13, mode=FILLING[0m
+[0;32mI (27105) PH: raw=3242.3 voltage=2.613 V[0m
+[0;32mI (27305) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (27305) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.21, mode=FILLING[0m
+[0;33mW (27415) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (28345) PH: raw=3254.2 voltage=2.622 V[0m
+[0;32mI (28605) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (28605) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.15, mode=FILLING[0m
+[0;32mI (29655) PH: raw=3264.9 voltage=2.631 V[0m
+[0;33mW (29825) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (29855) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (29855) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;32mI (30905) PH: raw=3317.7 voltage=2.674 V[0m
+[0;32mI (31105) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (31105) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.87, mode=FILLING[0m
+[0;32mI (32155) PH: raw=3266.7 voltage=2.633 V[0m
+[0;33mW (32245) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (32355) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (32355) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.10, mode=FILLING[0m
+[0;32mI (33405) PH: raw=3241.6 voltage=2.612 V[0m
+[0;32mI (33605) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (33605) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.21, mode=FILLING[0m
+[0;32mI (34655) PH: raw=3311.4 voltage=2.668 V[0m
+[0;33mW (34665) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (34855) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (34855) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.90, mode=FILLING[0m
+[0;32mI (35905) PH: raw=3282.8 voltage=2.645 V[0m
+[0;32mI (36105) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (36105) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.03, mode=FILLING[0m
+[0;33mW (37075) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (37145) PH: raw=3320.4 voltage=2.676 V[0m
+[0;32mI (37345) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (37345) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.86, mode=FILLING[0m
+[0;32mI (38395) PH: raw=3267.6 voltage=2.633 V[0m
+[0;32mI (38595) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (38595) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;33mW (39495) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (39645) PH: raw=3240.0 voltage=2.611 V[0m
+[0;32mI (39845) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (39845) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.22, mode=FILLING[0m
+[0;32mI (40895) PH: raw=3316.1 voltage=2.672 V[0m
+[0;32mI (41095) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (41095) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.88, mode=FILLING[0m
+[0;33mW (41915) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (42135) PH: raw=3263.5 voltage=2.630 V[0m
+[0;32mI (42335) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (42335) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;32mI (43375) PH: raw=3253.6 voltage=2.622 V[0m
+[0;32mI (43575) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (43575) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.16, mode=FILLING[0m
+[0;33mW (44325) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (44625) PH: raw=3290.8 voltage=2.652 V[0m
+[0;32mI (44825) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (44825) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.99, mode=FILLING[0m
+[0;32mI (45865) PH: raw=3244.8 voltage=2.615 V[0m
+[0;32mI (46065) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (46065) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.20, mode=FILLING[0m
+[0;33mW (46745) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (47105) PH: raw=3263.0 voltage=2.630 V[0m
+[0;32mI (47305) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (47305) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;32mI (48355) PH: raw=3246.8 voltage=2.616 V[0m
+[0;32mI (48555) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (48555) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.19, mode=FILLING[0m
+[0;33mW (49165) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (49595) PH: raw=3262.2 voltage=2.629 V[0m
+[0;32mI (49795) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (49795) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.12, mode=FILLING[0m
+[0;32mI (50845) PH: raw=3260.6 voltage=2.628 V[0m
+[0;32mI (51045) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (51045) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.12, mode=FILLING[0m
+[0;33mW (51575) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (52085) PH: raw=3262.8 voltage=2.629 V[0m
+[0;32mI (52285) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (52285) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;32mI (53335) PH: raw=3260.9 voltage=2.628 V[0m
+[0;32mI (53535) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (53535) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.12, mode=FILLING[0m
+[0;33mW (53995) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (54575) PH: raw=3265.2 voltage=2.631 V[0m
+[0;32mI (54775) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (54775) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.10, mode=FILLING[0m
+[0;32mI (55815) PH: raw=3293.6 voltage=2.654 V[0m
+[0;32mI (56015) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (56015) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.98, mode=FILLING[0m
+[0;33mW (56415) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (57065) PH: raw=3276.4 voltage=2.640 V[0m
+[0;32mI (57265) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (57265) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.05, mode=FILLING[0m
+[0;32mI (58315) PH: raw=3253.5 voltage=2.622 V[0m
+[0;32mI (58515) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (58515) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.16, mode=FILLING[0m
+[0;33mW (58825) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (59555) PH: raw=3264.0 voltage=2.630 V[0m
+[0;32mI (59755) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (59755) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;32mI (60805) PH: raw=3240.4 voltage=2.611 V[0m
+[0;32mI (61005) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (61005) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.22, mode=FILLING[0m
+[0;33mW (61245) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (62045) PH: raw=3261.2 voltage=2.628 V[0m
+[0;32mI (62245) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (62245) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.12, mode=FILLING[0m
+[0;32mI (63295) PH: raw=3251.0 voltage=2.620 V[0m
+[0;32mI (63495) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (63495) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.17, mode=FILLING[0m
+[0;33mW (63665) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (64535) PH: raw=3260.3 voltage=2.627 V[0m
+[0;32mI (64735) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (64735) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.13, mode=FILLING[0m
+[0;32mI (65785) PH: raw=3236.2 voltage=2.608 V[0m
+[0;32mI (65985) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (65985) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.23, mode=FILLING[0m
+[0;33mW (66075) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (67025) PH: raw=3252.2 voltage=2.621 V[0m
+[0;32mI (67225) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (67225) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.16, mode=FILLING[0m
+[0;32mI (68275) PH: raw=3243.9 voltage=2.614 V[0m
+[0;32mI (68475) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (68475) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.20, mode=FILLING[0m
+[0;33mW (68495) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (69525) PH: raw=3326.7 voltage=2.681 V[0m
+[0;32mI (69725) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (69725) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.83, mode=FILLING[0m
+[0;32mI (70775) PH: raw=3275.7 voltage=2.640 V[0m
+[0;33mW (70905) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (70975) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (70975) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;32mI (72025) PH: raw=3238.4 voltage=2.610 V[0m
+[0;32mI (72225) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (72225) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.22, mode=FILLING[0m
+[0;32mI (73275) PH: raw=3284.8 voltage=2.647 V[0m
+[0;33mW (73325) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (73475) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (73475) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;32mI (74525) PH: raw=3327.9 voltage=2.682 V[0m
+[0;32mI (74725) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (74725) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.82, mode=FILLING[0m
+[0;33mW (75745) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (75775) PH: raw=3270.7 voltage=2.636 V[0m
+[0;32mI (75975) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (75975) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;32mI (77025) PH: raw=3242.9 voltage=2.613 V[0m
+[0;32mI (77225) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (77225) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.20, mode=FILLING[0m
+[0;33mW (78155) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (78265) PH: raw=3277.6 voltage=2.641 V[0m
+[0;32mI (78465) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (78465) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.05, mode=FILLING[0m
+[0;32mI (79505) PH: raw=3323.5 voltage=2.678 V[0m
+[0;32mI (79705) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (79705) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.84, mode=FILLING[0m
+[0;33mW (80575) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (80745) PH: raw=3287.3 voltage=2.649 V[0m
+[0;32mI (80945) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (80945) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;32mI (81995) PH: raw=3327.8 voltage=2.682 V[0m
+[0;32mI (82195) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (82195) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.82, mode=FILLING[0m
+[0;33mW (82995) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (83235) PH: raw=3281.5 voltage=2.644 V[0m
+[0;32mI (83435) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (83435) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.03, mode=FILLING[0m
+[0;32mI (84485) PH: raw=3317.1 voltage=2.673 V[0m
+[0;32mI (84685) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (84685) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.87, mode=FILLING[0m
+[0;33mW (85405) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (85735) PH: raw=3294.4 voltage=2.655 V[0m
+[0;32mI (85935) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (85935) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.97, mode=FILLING[0m
+[0;32mI (86985) PH: raw=3270.2 voltage=2.635 V[0m
+[0;32mI (87215) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (87215) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;33mW (87825) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (88255) PH: raw=3259.2 voltage=2.626 V[0m
+[0;32mI (88455) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (88455) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.13, mode=FILLING[0m
+[0;32mI (89505) PH: raw=3310.7 voltage=2.668 V[0m
+[0;32mI (89705) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (89705) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.90, mode=FILLING[0m
+[0;33mW (90245) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (90745) PH: raw=3264.2 voltage=2.631 V[0m
+[0;32mI (90945) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (90945) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;32mI (91995) PH: raw=3303.2 voltage=2.662 V[0m
+[0;32mI (92195) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (92195) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.93, mode=FILLING[0m
+[0;33mW (92655) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (93235) PH: raw=3255.6 voltage=2.624 V[0m
+[0;32mI (93435) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (93435) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.15, mode=FILLING[0m
+[0;32mI (94475) PH: raw=3263.5 voltage=2.630 V[0m
+[0;32mI (94675) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (94675) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;33mW (95075) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (95725) PH: raw=3266.1 voltage=2.632 V[0m
+[0;32mI (95925) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (95925) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.10, mode=FILLING[0m
+[0;32mI (96975) PH: raw=3304.3 voltage=2.663 V[0m
+[0;32mI (97175) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (97175) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.93, mode=FILLING[0m
+[0;33mW (97495) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (98215) PH: raw=3270.8 voltage=2.636 V[0m
+[0;32mI (98415) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (98415) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;32mI (99465) PH: raw=3306.9 voltage=2.665 V[0m
+[0;32mI (99665) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (99665) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.92, mode=FILLING[0m
+[0;33mW (99905) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (100705) PH: raw=3279.5 voltage=2.643 V[0m
+[0;32mI (100935) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (100935) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.04, mode=FILLING[0m
+[0;32mI (101975) PH: raw=3302.8 voltage=2.662 V[0m
+[0;32mI (102175) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (102175) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.94, mode=FILLING[0m
+[0;33mW (102325) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (103215) PH: raw=3289.1 voltage=2.651 V[0m
+[0;32mI (103415) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (103415) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;32mI (104465) PH: raw=3298.2 voltage=2.658 V[0m
+[0;32mI (104665) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (104665) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.96, mode=FILLING[0m
+[0;33mW (104745) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (105705) PH: raw=3292.9 voltage=2.654 V[0m
+[0;32mI (105905) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (105905) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.98, mode=FILLING[0m
+[0;32mI (106945) PH: raw=3253.1 voltage=2.622 V[0m
+[0;32mI (107145) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (107145) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.16, mode=FILLING[0m
+[0;33mW (107155) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (108195) PH: raw=3299.6 voltage=2.659 V[0m
+[0;32mI (108395) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (108395) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.95, mode=FILLING[0m
+[0;32mI (109445) PH: raw=3279.4 voltage=2.643 V[0m
+[0;33mW (109575) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (109645) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (109645) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.04, mode=FILLING[0m
+[0;32mI (110695) PH: raw=3252.1 voltage=2.621 V[0m
+[0;32mI (110895) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (110895) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.16, mode=FILLING[0m
+[0;32mI (111945) PH: raw=3268.8 voltage=2.634 V[0m
+[0;33mW (111985) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (112145) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (112145) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (113195) PH: raw=3302.9 voltage=2.662 V[0m
+[0;32mI (113395) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (113395) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.94, mode=FILLING[0m
+[0;33mW (114405) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (114435) PH: raw=3277.5 voltage=2.641 V[0m
+[0;32mI (114635) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (114635) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.05, mode=FILLING[0m
+[0;32mI (115685) PH: raw=3301.4 voltage=2.660 V[0m
+[0;32mI (115885) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (115885) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.94, mode=FILLING[0m
+[0;33mW (116825) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (116925) PH: raw=3275.2 voltage=2.639 V[0m
+[0;32mI (117125) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (117125) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;32mI (118165) PH: raw=3261.5 voltage=2.628 V[0m
+[0;32mI (118365) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (118365) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.12, mode=FILLING[0m
+[0;33mW (119235) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (119405) PH: raw=3264.5 voltage=2.631 V[0m
+[0;32mI (119605) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (119605) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;32mI (120655) PH: raw=3265.5 voltage=2.632 V[0m
+[0;32mI (120855) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (120855) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.10, mode=FILLING[0m
+[0;33mW (121655) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (121895) PH: raw=3271.6 voltage=2.636 V[0m
+[0;32mI (122095) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (122095) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;32mI (123145) PH: raw=3263.3 voltage=2.630 V[0m
+[0;32mI (123345) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (123345) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;33mW (124075) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (124395) PH: raw=3276.0 voltage=2.640 V[0m
+[0;32mI (124595) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (124595) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;32mI (125645) PH: raw=3288.8 voltage=2.650 V[0m
+[0;32mI (125845) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (125845) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;33mW (126485) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (126885) PH: raw=3279.2 voltage=2.643 V[0m
+[0;32mI (127085) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (127085) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.04, mode=FILLING[0m
+[0;32mI (128135) PH: raw=3287.4 voltage=2.649 V[0m
+[0;32mI (128335) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (128335) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;33mW (128905) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (129375) PH: raw=3277.8 voltage=2.641 V[0m
+[0;32mI (129575) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (129575) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.05, mode=FILLING[0m
+[0;32mI (130625) PH: raw=3290.1 voltage=2.651 V[0m
+[0;32mI (130825) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (130825) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.99, mode=FILLING[0m
+[0;33mW (131325) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (131865) PH: raw=3279.6 voltage=2.643 V[0m
+[0;32mI (132065) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (132065) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.04, mode=FILLING[0m
+[0;32mI (133105) PH: raw=3261.8 voltage=2.629 V[0m
+[0;32mI (133305) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (133305) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.12, mode=FILLING[0m
+[0;33mW (133735) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (134345) PH: raw=3268.1 voltage=2.634 V[0m
+[0;32mI (134545) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (134545) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (135595) PH: raw=3254.0 voltage=2.622 V[0m
+[0;32mI (135795) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (135795) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.15, mode=FILLING[0m
+[0;33mW (136155) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (136845) PH: raw=3294.5 voltage=2.655 V[0m
+[0;32mI (137075) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (137075) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.97, mode=FILLING[0m
+[0;32mI (138115) PH: raw=3284.5 voltage=2.647 V[0m
+[0;32mI (138315) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (138315) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;33mW (138575) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (139355) PH: raw=3297.9 voltage=2.658 V[0m
+[0;32mI (139555) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (139555) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.96, mode=FILLING[0m
+[0;32mI (140605) PH: raw=3281.0 voltage=2.644 V[0m
+[0;32mI (140805) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (140805) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.03, mode=FILLING[0m
+[0;33mW (140985) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (141845) PH: raw=3304.6 voltage=2.663 V[0m
+[0;32mI (142045) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (142045) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.93, mode=FILLING[0m
+[0;32mI (143095) PH: raw=3272.2 voltage=2.637 V[0m
+[0;32mI (143295) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (143295) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.07, mode=FILLING[0m
+[0;33mW (143405) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (144335) PH: raw=3301.4 voltage=2.661 V[0m
+[0;32mI (144535) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (144535) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.94, mode=FILLING[0m
+[0;32mI (145575) PH: raw=3290.1 voltage=2.651 V[0m
+[0;32mI (145775) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (145775) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.99, mode=FILLING[0m
+[0;33mW (145825) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (146825) PH: raw=3289.8 voltage=2.651 V[0m
+[0;32mI (147025) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (147025) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.99, mode=FILLING[0m
+[0;32mI (148075) PH: raw=3258.9 voltage=2.626 V[0m
+[0;33mW (148235) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (148275) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (148275) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.13, mode=FILLING[0m
+[0;32mI (149325) PH: raw=3253.5 voltage=2.622 V[0m
+[0;32mI (149525) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (149525) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.16, mode=FILLING[0m
+[0;32mI (150575) PH: raw=3304.4 voltage=2.663 V[0m
+[0;33mW (150655) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (150805) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (150805) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.93, mode=FILLING[0m
+[0;32mI (151855) PH: raw=3266.6 voltage=2.632 V[0m
+[0;32mI (152055) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (152055) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.10, mode=FILLING[0m
+[0;33mW (153065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (153095) PH: raw=3253.0 voltage=2.621 V[0m
+[0;32mI (153295) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (153295) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.16, mode=FILLING[0m
+[0;32mI (154345) PH: raw=3275.8 voltage=2.640 V[0m
+[0;32mI (154545) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (154545) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;33mW (155485) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (155585) PH: raw=3252.3 voltage=2.621 V[0m
+[0;32mI (155785) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (155785) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.16, mode=FILLING[0m
+[0;32mI (156825) PH: raw=3267.7 voltage=2.633 V[0m
+[0;32mI (157025) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (157025) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;33mW (157905) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (158065) PH: raw=3301.3 voltage=2.660 V[0m
+[0;32mI (158265) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (158265) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.94, mode=FILLING[0m
+[0;32mI (159315) PH: raw=3272.0 voltage=2.637 V[0m
+[0;32mI (159515) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (159515) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.07, mode=FILLING[0m
+[0;33mW (160315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (160555) PH: raw=3305.0 voltage=2.663 V[0m
+[0;32mI (160755) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (160755) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.93, mode=FILLING[0m
+[0;32mI (161805) PH: raw=3273.1 voltage=2.638 V[0m
+[0;32mI (162005) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (162005) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.07, mode=FILLING[0m
+[0;33mW (162735) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (163055) PH: raw=3266.5 voltage=2.632 V[0m
+[0;32mI (163255) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (163255) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.10, mode=FILLING[0m
+[0;32mI (164305) PH: raw=3258.3 voltage=2.626 V[0m
+[0;32mI (164505) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (164505) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.13, mode=FILLING[0m
+[0;33mW (165155) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (165545) PH: raw=3268.9 voltage=2.634 V[0m
+[0;32mI (165745) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (165745) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (166795) PH: raw=3258.6 voltage=2.626 V[0m
+[0;32mI (166995) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (166995) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.13, mode=FILLING[0m
+[0;33mW (167565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (168035) PH: raw=3271.8 voltage=2.637 V[0m
+[0;32mI (168235) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (168235) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.07, mode=FILLING[0m
+[0;32mI (169285) PH: raw=3268.2 voltage=2.634 V[0m
+[0;32mI (169485) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (169485) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;33mW (169985) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (170525) PH: raw=3257.4 voltage=2.625 V[0m
+[0;32mI (170725) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (170725) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.14, mode=FILLING[0m
+[0;32mI (171775) PH: raw=3261.0 voltage=2.628 V[0m
+[0;32mI (171975) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (171975) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.12, mode=FILLING[0m
+[0;33mW (172405) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (173015) PH: raw=3258.1 voltage=2.626 V[0m
+[0;32mI (173215) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (173215) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.14, mode=FILLING[0m
+[0;32mI (174265) PH: raw=3272.0 voltage=2.637 V[0m
+[0;32mI (174465) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (174465) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.07, mode=FILLING[0m
+[0;33mW (174815) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (175505) PH: raw=3261.6 voltage=2.628 V[0m
+[0;32mI (175705) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (175705) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.12, mode=FILLING[0m
+[0;32mI (176755) PH: raw=3267.6 voltage=2.633 V[0m
+[0;32mI (176985) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (176985) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;33mW (177235) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (178025) PH: raw=3304.2 voltage=2.663 V[0m
+[0;32mI (178225) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (178225) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.93, mode=FILLING[0m
+[0;32mI (179265) PH: raw=3276.4 voltage=2.640 V[0m
+[0;32mI (179465) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (179465) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.05, mode=FILLING[0m
+[0;33mW (179655) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (180505) PH: raw=3261.6 voltage=2.628 V[0m
+[0;32mI (180705) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (180705) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.12, mode=FILLING[0m
+[0;32mI (181755) PH: raw=3285.8 voltage=2.648 V[0m
+[0;32mI (181955) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (181955) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.01, mode=FILLING[0m
+W (182065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai
+[0;32mI (182995) PH: raw=3255.7 voltage=2.624 V[0m
+[0;32mI (183195) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (183195) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.15, mode=FILLING[0m
+[0;32mI (184245) PH: raw=3297.4 voltage=2.657 V[0m
+[0;32mI (184445) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (184445) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.96, mode=FILLING[0m
+[0;33mW (184485) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (185495) PH: raw=3291.3 voltage=2.652 V[0m
+[0;32mI (185695) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (185695) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.99, mode=FILLING[0m
+[0;32mI (186745) PH: raw=3265.7 voltage=2.632 V[0m
+[0;33mW (186895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (186975) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (186975) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.10, mode=FILLING[0m
+[0;32mI (188025) PH: raw=3287.0 voltage=2.649 V[0m
+[0;32mI (188225) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (188225) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.01, mode=FILLING[0m
+[0;32mI (189275) PH: raw=3268.0 voltage=2.634 V[0m
+[0;33mW (189315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (189475) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (189475) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (190525) PH: raw=3256.6 voltage=2.624 V[0m
+[0;32mI (190725) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (190725) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.14, mode=FILLING[0m
+[0;33mW (191735) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (191765) PH: raw=3267.3 voltage=2.633 V[0m
+[0;32mI (191965) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (191965) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (193015) PH: raw=3252.8 voltage=2.621 V[0m
+[0;32mI (193215) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (193215) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.16, mode=FILLING[0m
+[0;33mW (194145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (194255) PH: raw=3265.6 voltage=2.632 V[0m
+[0;32mI (194455) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (194455) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.10, mode=FILLING[0m
+[0;32mI (195495) PH: raw=3296.2 voltage=2.656 V[0m
+[0;32mI (195695) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (195695) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.97, mode=FILLING[0m
+[0;33mW (196565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (196735) PH: raw=3296.9 voltage=2.657 V[0m
+[0;32mI (196935) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (196935) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.96, mode=FILLING[0m
+[0;32mI (197985) PH: raw=3300.6 voltage=2.660 V[0m
+[0;32mI (198185) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (198185) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.95, mode=FILLING[0m
+[0;33mW (198985) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (199225) PH: raw=3292.6 voltage=2.653 V[0m
+[0;32mI (199425) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (199425) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.98, mode=FILLING[0m
+[0;32mI (200475) PH: raw=3299.6 voltage=2.659 V[0m
+[0;32mI (200675) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (200675) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.95, mode=FILLING[0m
+[0;33mW (201395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (201725) PH: raw=3279.4 voltage=2.643 V[0m
+[0;32mI (201925) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (201925) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.04, mode=FILLING[0m
+[0;32mI (202975) PH: raw=3250.0 voltage=2.619 V[0m
+[0;32mI (203175) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (203175) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.17, mode=FILLING[0m
+[0;33mW (203815) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (204215) PH: raw=3283.5 voltage=2.646 V[0m
+[0;32mI (204415) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (204415) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;32mI (205465) PH: raw=3258.1 voltage=2.626 V[0m
+[0;32mI (205665) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (205665) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.14, mode=FILLING[0m
+[0;33mW (206235) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (206705) PH: raw=3281.7 voltage=2.645 V[0m
+[0;32mI (206905) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (206905) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.03, mode=FILLING[0m
+[0;32mI (207955) PH: raw=3258.9 voltage=2.626 V[0m
+[0;32mI (208155) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (208155) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.13, mode=FILLING[0m
+[0;33mW (208645) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (209195) PH: raw=3284.5 voltage=2.647 V[0m
+[0;32mI (209395) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (209395) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;32mI (210445) PH: raw=3260.0 voltage=2.627 V[0m
+[0;32mI (210645) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (210645) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.13, mode=FILLING[0m
+[0;33mW (211065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (211685) PH: raw=3282.1 voltage=2.645 V[0m
+[0;32mI (211885) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (211885) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.03, mode=FILLING[0m
+[0;32mI (212935) PH: raw=3252.2 voltage=2.621 V[0m
+[0;32mI (213135) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (213135) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.16, mode=FILLING[0m
+[0;33mW (213485) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (214175) PH: raw=3286.8 voltage=2.649 V[0m
+[0;32mI (214375) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (214375) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.01, mode=FILLING[0m
+[0;32mI (215415) PH: raw=3303.1 voltage=2.662 V[0m
+[0;32mI (215615) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (215615) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.93, mode=FILLING[0m
+[0;33mW (215895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (216655) PH: raw=3297.1 voltage=2.657 V[0m
+[0;32mI (216855) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (216855) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.96, mode=FILLING[0m
+[0;32mI (217905) PH: raw=3298.4 voltage=2.658 V[0m
+[0;32mI (218105) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (218105) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.96, mode=FILLING[0m
+[0;33mW (218315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (219145) PH: raw=3305.0 voltage=2.663 V[0m
+[0;32mI (219345) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (219345) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.93, mode=FILLING[0m
+[0;32mI (220395) PH: raw=3293.2 voltage=2.654 V[0m
+[0;32mI (220595) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (220595) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.98, mode=FILLING[0m
+[0;33mW (220735) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (221635) PH: raw=3315.2 voltage=2.672 V[0m
+[0;32mI (221835) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (221835) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.88, mode=FILLING[0m
+[0;32mI (222875) PH: raw=3275.1 voltage=2.639 V[0m
+[0;32mI (223075) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (223075) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;33mW (223145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (224115) PH: raw=3263.8 voltage=2.630 V[0m
+[0;32mI (224315) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (224315) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;32mI (225365) PH: raw=3284.8 voltage=2.647 V[0m
+[0;32mI (225565) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (225565) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;33mW (225565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (226625) PH: raw=3262.2 voltage=2.629 V[0m
+[0;32mI (226825) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (226825) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.12, mode=FILLING[0m
+[0;32mI (227875) PH: raw=3285.6 voltage=2.648 V[0m
+[0;33mW (227985) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (228075) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (228075) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.01, mode=FILLING[0m
+[0;32mI (229125) PH: raw=3309.0 voltage=2.667 V[0m
+[0;32mI (229325) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (229325) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.91, mode=FILLING[0m
+[0;32mI (230375) PH: raw=3283.9 voltage=2.646 V[0m
+[0;33mW (230395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (230575) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (230575) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;32mI (231625) PH: raw=3263.4 voltage=2.630 V[0m
+[0;32mI (231825) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (231825) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;33mW (232815) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (232875) PH: raw=3278.3 voltage=2.642 V[0m
+[0;32mI (233075) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (233075) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.05, mode=FILLING[0m
+[0;32mI (234125) PH: raw=3312.2 voltage=2.669 V[0m
+[0;32mI (234325) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (234325) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.89, mode=FILLING[0m
+[0;33mW (235235) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (235365) PH: raw=3273.0 voltage=2.638 V[0m
+[0;32mI (235565) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (235565) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.07, mode=FILLING[0m
+[0;32mI (236615) PH: raw=3309.0 voltage=2.667 V[0m
+[0;32mI (236815) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (236815) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.91, mode=FILLING[0m
+[0;33mW (237645) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (237855) PH: raw=3258.1 voltage=2.626 V[0m
+[0;32mI (238055) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (238055) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.14, mode=FILLING[0m
+[0;32mI (239105) PH: raw=3300.4 voltage=2.660 V[0m
+[0;32mI (239305) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (239305) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.95, mode=FILLING[0m
+[0;33mW (240065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (240355) PH: raw=3300.7 voltage=2.660 V[0m
+[0;32mI (240555) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (240555) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.95, mode=FILLING[0m
+[0;32mI (241605) PH: raw=3282.2 voltage=2.645 V[0m
+[0;32mI (241805) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (241805) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.03, mode=FILLING[0m
+[0;33mW (242485) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (242845) PH: raw=3303.0 voltage=2.662 V[0m
+[0;32mI (243045) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (243045) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.93, mode=FILLING[0m
+[0;32mI (244095) PH: raw=3281.4 voltage=2.644 V[0m
+[0;32mI (244295) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (244295) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.03, mode=FILLING[0m
+[0;33mW (244895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (245335) PH: raw=3306.6 voltage=2.665 V[0m
+[0;32mI (245535) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (245535) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.92, mode=FILLING[0m
+[0;32mI (246575) PH: raw=3284.1 voltage=2.647 V[0m
+[0;32mI (246775) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (246775) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;33mW (247315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (247815) PH: raw=3269.1 voltage=2.634 V[0m
+[0;32mI (248015) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (248015) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (249065) PH: raw=3277.2 voltage=2.641 V[0m
+[0;32mI (249265) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (249265) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.05, mode=FILLING[0m
+[0;33mW (249735) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (250305) PH: raw=3269.7 voltage=2.635 V[0m
+[0;32mI (250535) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (250535) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;32mI (251585) PH: raw=3289.3 voltage=2.651 V[0m
+[0;32mI (251785) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (251785) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;33mW (252145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (252835) PH: raw=3269.3 voltage=2.635 V[0m
+[0;32mI (253035) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (253035) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (254075) PH: raw=3288.3 voltage=2.650 V[0m
+[0;32mI (254275) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (254275) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;33mW (254565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (255315) PH: raw=3305.4 voltage=2.664 V[0m
+[0;32mI (255515) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (255515) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.92, mode=FILLING[0m
+[0;32mI (256565) PH: raw=3288.9 voltage=2.650 V[0m
+[0;32mI (256765) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (256765) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;33mW (256985) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (257805) PH: raw=3303.5 voltage=2.662 V[0m
+[0;32mI (258005) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (258005) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.93, mode=FILLING[0m
+[0;32mI (259055) PH: raw=3289.1 voltage=2.651 V[0m
+[0;32mI (259255) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (259255) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;33mW (259395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (260295) PH: raw=3302.8 voltage=2.662 V[0m
+[0;32mI (260495) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (260495) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.94, mode=FILLING[0m
+[0;32mI (261545) PH: raw=3290.7 voltage=2.652 V[0m
+[0;32mI (261745) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (261745) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.99, mode=FILLING[0m
+[0;33mW (261815) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (262785) PH: raw=3307.1 voltage=2.665 V[0m
+[0;32mI (262985) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (262985) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.92, mode=FILLING[0m
+[0;32mI (264035) PH: raw=3296.5 voltage=2.657 V[0m
+[0;33mW (264225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (264235) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (264235) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.96, mode=FILLING[0m
+[0;32mI (265285) PH: raw=3273.6 voltage=2.638 V[0m
+[0;32mI (265485) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (265485) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.07, mode=FILLING[0m
+[0;32mI (266535) PH: raw=3258.1 voltage=2.626 V[0m
+[0;33mW (266645) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (266735) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (266735) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.14, mode=FILLING[0m
+[0;32mI (267785) PH: raw=3304.0 voltage=2.663 V[0m
+[0;32mI (267985) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (267985) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.93, mode=FILLING[0m
+[0;32mI (269025) PH: raw=3257.4 voltage=2.625 V[0m
+[0;33mW (269065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (269255) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (269255) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.14, mode=FILLING[0m
+[0;32mI (270305) PH: raw=3274.7 voltage=2.639 V[0m
+[0;32mI (270505) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (270505) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;33mW (271475) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (271545) PH: raw=3296.4 voltage=2.656 V[0m
+[0;32mI (271745) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (271745) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.96, mode=FILLING[0m
+[0;32mI (272795) PH: raw=3275.5 voltage=2.640 V[0m
+[0;32mI (272995) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (272995) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;33mW (273895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (274035) PH: raw=3299.7 voltage=2.659 V[0m
+[0;32mI (274235) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (274235) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.95, mode=FILLING[0m
+[0;32mI (275285) PH: raw=3269.8 voltage=2.635 V[0m
+[0;32mI (275485) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (275485) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;33mW (276315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (276525) PH: raw=3297.7 voltage=2.657 V[0m
+[0;32mI (276725) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (276725) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.96, mode=FILLING[0m
+[0;32mI (277765) PH: raw=3313.9 voltage=2.671 V[0m
+[0;32mI (277965) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (277965) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.89, mode=FILLING[0m
+[0;33mW (278725) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (279015) PH: raw=3294.9 voltage=2.655 V[0m
+[0;32mI (279215) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (279215) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.97, mode=FILLING[0m
+[0;32mI (280265) PH: raw=3257.7 voltage=2.625 V[0m
+[0;32mI (280465) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (280465) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.14, mode=FILLING[0m
+[0;33mW (281145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (281505) PH: raw=3290.9 voltage=2.652 V[0m
+[0;32mI (281705) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (281705) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.99, mode=FILLING[0m
+[0;32mI (282755) PH: raw=3269.5 voltage=2.635 V[0m
+[0;32mI (282955) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (282955) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;33mW (283565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (283995) PH: raw=3283.2 voltage=2.646 V[0m
+[0;32mI (284195) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (284195) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;32mI (285245) PH: raw=3257.4 voltage=2.625 V[0m
+[0;32mI (285445) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (285445) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.14, mode=FILLING[0m
+[0;33mW (285975) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (286485) PH: raw=3278.8 voltage=2.642 V[0m
+[0;32mI (286685) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (286685) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.04, mode=FILLING[0m
+[0;32mI (287735) PH: raw=3272.4 voltage=2.637 V[0m
+[0;32mI (287935) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (287935) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.07, mode=FILLING[0m
+[0;33mW (288395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (288975) PH: raw=3243.0 voltage=2.613 V[0m
+[0;32mI (289175) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (289175) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.20, mode=FILLING[0m
+[0;32mI (290225) PH: raw=3294.8 voltage=2.655 V[0m
+[0;32mI (290425) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (290425) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.97, mode=FILLING[0m
+[0;33mW (290815) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (291475) PH: raw=3294.0 voltage=2.654 V[0m
+[0;32mI (291675) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (291675) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.98, mode=FILLING[0m
+[0;32mI (292715) PH: raw=3294.9 voltage=2.655 V[0m
+[0;32mI (292915) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (292915) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.97, mode=FILLING[0m
+[0;33mW (293225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (293955) PH: raw=3317.9 voltage=2.674 V[0m
+[0;32mI (294185) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (294185) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.87, mode=FILLING[0m
+[0;32mI (295235) PH: raw=3295.1 voltage=2.655 V[0m
+[0;32mI (295435) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (295435) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.97, mode=FILLING[0m
+[0;33mW (295645) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (296475) PH: raw=3267.8 voltage=2.633 V[0m
+[0;32mI (296675) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (296675) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (297715) PH: raw=3258.0 voltage=2.626 V[0m
+[0;32mI (297915) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (297915) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.14, mode=FILLING[0m
+[0;33mW (298065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (298955) PH: raw=3269.2 voltage=2.635 V[0m
+[0;32mI (299155) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (299155) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (300205) PH: raw=3267.0 voltage=2.633 V[0m
+[0;32mI (300405) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (300405) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.10, mode=FILLING[0m
+[0;33mW (300475) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (301445) PH: raw=3255.2 voltage=2.623 V[0m
+[0;32mI (301645) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (301645) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.15, mode=FILLING[0m
+[0;32mI (302695) PH: raw=3294.1 voltage=2.655 V[0m
+[0;32mI (302895) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (302895) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.97, mode=FILLING[0m
+[0;33mW (302895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (303955) PH: raw=3245.3 voltage=2.615 V[0m
+[0;32mI (304155) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (304155) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.19, mode=FILLING[0m
+[0;32mI (305205) PH: raw=3310.9 voltage=2.668 V[0m
+[0;33mW (305315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (305405) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (305405) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.90, mode=FILLING[0m
+[0;32mI (306455) PH: raw=3289.0 voltage=2.651 V[0m
+[0;32mI (306655) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (306655) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;32mI (307705) PH: raw=3250.6 voltage=2.620 V[0m
+[0;33mW (307735) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (307905) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (307905) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.17, mode=FILLING[0m
+[0;32mI (308955) PH: raw=3287.0 voltage=2.649 V[0m
+[0;32mI (309155) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (309155) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.01, mode=FILLING[0m
+[0;33mW (310145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (310195) PH: raw=3239.5 voltage=2.611 V[0m
+[0;32mI (310395) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (310395) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.22, mode=FILLING[0m
+[0;32mI (311445) PH: raw=3303.0 voltage=2.662 V[0m
+[0;32mI (311645) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (311645) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.93, mode=FILLING[0m
+[0;33mW (312565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (312685) PH: raw=3256.5 voltage=2.624 V[0m
+[0;32mI (312885) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (312885) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.14, mode=FILLING[0m
+[0;32mI (313935) PH: raw=3321.8 voltage=2.677 V[0m
+[0;32mI (314135) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (314135) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.85, mode=FILLING[0m
+[0;33mW (314975) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (315175) PH: raw=3285.6 voltage=2.648 V[0m
+[0;32mI (315375) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (315375) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.01, mode=FILLING[0m
+[0;32mI (316415) PH: raw=3242.1 voltage=2.613 V[0m
+[0;32mI (316615) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (316615) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.21, mode=FILLING[0m
+[0;33mW (317395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (317655) PH: raw=3271.1 voltage=2.636 V[0m
+[0;32mI (317855) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (317855) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;32mI (318905) PH: raw=3271.4 voltage=2.636 V[0m
+[0;32mI (319105) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (319105) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;33mW (319815) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (320145) PH: raw=3271.3 voltage=2.636 V[0m
+[0;32mI (320345) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (320345) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;32mI (321395) PH: raw=3282.2 voltage=2.645 V[0m
+[0;32mI (321595) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (321595) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.03, mode=FILLING[0m
+[0;33mW (322225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (322635) PH: raw=3265.9 voltage=2.632 V[0m
+[0;32mI (322835) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (322835) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.10, mode=FILLING[0m
+[0;32mI (323885) PH: raw=3285.7 voltage=2.648 V[0m
+[0;32mI (324085) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (324085) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.01, mode=FILLING[0m
+[0;33mW (324645) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (325125) PH: raw=3280.2 voltage=2.643 V[0m
+[0;32mI (325325) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (325325) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.04, mode=FILLING[0m
+[0;32mI (326375) PH: raw=3281.5 voltage=2.644 V[0m
+[0;32mI (326575) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (326575) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.03, mode=FILLING[0m
+[0;33mW (327065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (327615) PH: raw=3285.5 voltage=2.648 V[0m
+[0;32mI (327815) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (327815) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.01, mode=FILLING[0m
+[0;32mI (328865) PH: raw=3274.2 voltage=2.639 V[0m
+[0;32mI (329065) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (329065) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;33mW (329475) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (330105) PH: raw=3279.4 voltage=2.643 V[0m
+[0;32mI (330305) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (330305) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.04, mode=FILLING[0m
+[0;32mI (331355) PH: raw=3269.0 voltage=2.634 V[0m
+[0;32mI (331555) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (331555) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;33mW (331895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (332595) PH: raw=3269.8 voltage=2.635 V[0m
+[0;32mI (332795) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (332795) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;32mI (333845) PH: raw=3271.0 voltage=2.636 V[0m
+[0;32mI (334045) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (334045) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;33mW (334315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (335085) PH: raw=3266.2 voltage=2.632 V[0m
+[0;32mI (335315) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (335315) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.10, mode=FILLING[0m
+[0;32mI (336365) PH: raw=3272.1 voltage=2.637 V[0m
+[0;32mI (336565) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (336565) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.07, mode=FILLING[0m
+[0;33mW (336725) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (337605) PH: raw=3283.5 voltage=2.646 V[0m
+[0;32mI (337805) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (337805) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;32mI (338855) PH: raw=3269.8 voltage=2.635 V[0m
+[0;32mI (339055) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (339055) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;33mW (339145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (340095) PH: raw=3279.0 voltage=2.642 V[0m
+[0;32mI (340295) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (340295) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.04, mode=FILLING[0m
+[0;32mI (341345) PH: raw=3269.9 voltage=2.635 V[0m
+[0;32mI (341545) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (341545) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;33mW (341565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (342595) PH: raw=3276.2 voltage=2.640 V[0m
+[0;32mI (342795) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (342795) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.05, mode=FILLING[0m
+[0;32mI (343845) PH: raw=3282.8 voltage=2.645 V[0m
+[0;33mW (343975) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (344045) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (344045) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.03, mode=FILLING[0m
+[0;32mI (345095) PH: raw=3271.7 voltage=2.637 V[0m
+[0;32mI (345295) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (345295) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.07, mode=FILLING[0m
+[0;32mI (346345) PH: raw=3268.8 voltage=2.634 V[0m
+[0;33mW (346395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (346545) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (346545) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (347595) PH: raw=3284.7 voltage=2.647 V[0m
+[0;32mI (347795) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (347795) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;33mW (348815) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (348835) PH: raw=3267.2 voltage=2.633 V[0m
+[0;32mI (349035) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (349035) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (350085) PH: raw=3284.1 voltage=2.647 V[0m
+[0;32mI (350285) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (350285) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;33mW (351225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (351325) PH: raw=3267.0 voltage=2.633 V[0m
+[0;32mI (351525) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (351525) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.10, mode=FILLING[0m
+[0;32mI (352565) PH: raw=3264.4 voltage=2.631 V[0m
+[0;32mI (352765) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (352765) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;33mW (353645) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (353805) PH: raw=3289.0 voltage=2.650 V[0m
+[0;32mI (354005) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (354005) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;32mI (355055) PH: raw=3251.7 voltage=2.620 V[0m
+[0;32mI (355255) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (355255) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.16, mode=FILLING[0m
+[0;33mW (356065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (356295) PH: raw=3277.9 voltage=2.642 V[0m
+[0;32mI (356495) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (356495) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.05, mode=FILLING[0m
+[0;32mI (357535) PH: raw=3309.8 voltage=2.667 V[0m
+[0;32mI (357735) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (357735) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.90, mode=FILLING[0m
+[0;33mW (358475) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (358785) PH: raw=3264.3 voltage=2.631 V[0m
+[0;32mI (358985) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (358985) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;32mI (360025) PH: raw=3288.2 voltage=2.650 V[0m
+[0;32mI (360225) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (360225) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;33mW (360895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (361265) PH: raw=3317.3 voltage=2.673 V[0m
+[0;32mI (361465) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (361465) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.87, mode=FILLING[0m
+[0;32mI (362515) PH: raw=3266.0 voltage=2.632 V[0m
+[0;32mI (362715) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (362715) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.10, mode=FILLING[0m
+[0;33mW (363315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (363755) PH: raw=3289.7 voltage=2.651 V[0m
+[0;32mI (363955) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (363955) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.99, mode=FILLING[0m
+[0;32mI (365005) PH: raw=3249.0 voltage=2.618 V[0m
+[0;32mI (365205) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (365205) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.18, mode=FILLING[0m
+[0;33mW (365725) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (366245) PH: raw=3264.7 voltage=2.631 V[0m
+[0;32mI (366445) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (366445) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;32mI (367495) PH: raw=3270.5 voltage=2.636 V[0m
+[0;32mI (367695) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (367695) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.08, mode=FILLING[0m
+[0;33mW (368145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (368735) PH: raw=3268.3 voltage=2.634 V[0m
+[0;32mI (368935) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (368935) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (369975) PH: raw=3274.1 voltage=2.638 V[0m
+[0;32mI (370175) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (370175) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;33mW (370565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (371225) PH: raw=3275.5 voltage=2.640 V[0m
+[0;32mI (371425) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (371425) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;32mI (372465) PH: raw=3272.1 voltage=2.637 V[0m
+[0;32mI (372665) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (372665) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.07, mode=FILLING[0m
+[0;33mW (372975) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (373705) PH: raw=3281.1 voltage=2.644 V[0m
+[0;32mI (373935) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (373935) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.03, mode=FILLING[0m
+[0;32mI (374985) PH: raw=3300.5 voltage=2.660 V[0m
+[0;32mI (375185) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (375185) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.95, mode=FILLING[0m
+[0;33mW (375395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (376225) PH: raw=3313.6 voltage=2.670 V[0m
+[0;32mI (376425) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (376425) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.89, mode=FILLING[0m
+[0;32mI (377475) PH: raw=3289.6 voltage=2.651 V[0m
+[0;32mI (377675) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (377675) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.99, mode=FILLING[0m
+[0;33mW (377815) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (378715) PH: raw=3312.4 voltage=2.669 V[0m
+[0;32mI (378915) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (378915) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.89, mode=FILLING[0m
+[0;32mI (379955) PH: raw=3305.5 voltage=2.664 V[0m
+[0;32mI (380155) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (380155) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.92, mode=FILLING[0m
+[0;33mW (380225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (381195) PH: raw=3269.4 voltage=2.635 V[0m
+[0;32mI (381395) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (381395) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (382445) PH: raw=3309.0 voltage=2.667 V[0m
+[0;32mI (382645) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (382645) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.91, mode=FILLING[0m
+[0;33mW (382645) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (383705) PH: raw=3271.0 voltage=2.636 V[0m
+[0;32mI (383905) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (383905) WATER_CTRL: dist=3.3 cm, level=2.5 cm, pH=7.08, mode=FILLING[0m
+[0;32mI (384955) PH: raw=3311.2 voltage=2.668 V[0m
+[0;33mW (385065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (385155) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (385155) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.90, mode=FILLING[0m
+[0;32mI (386205) PH: raw=3293.8 voltage=2.654 V[0m
+[0;32mI (386405) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (386405) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.98, mode=FILLING[0m
+[0;32mI (387445) PH: raw=3307.4 voltage=2.665 V[0m
+[0;33mW (387485) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (387645) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (387645) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.91, mode=FILLING[0m
+[0;32mI (388695) PH: raw=3297.9 voltage=2.658 V[0m
+[0;32mI (388925) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (388925) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.96, mode=FILLING[0m
+[0;33mW (389895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (389965) PH: raw=3268.2 voltage=2.634 V[0m
+[0;32mI (390165) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (390165) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.09, mode=FILLING[0m
+[0;32mI (391215) PH: raw=3260.6 voltage=2.628 V[0m
+[0;32mI (391415) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (391415) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.12, mode=FILLING[0m
+[0;33mW (392315) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (392455) PH: raw=3272.5 voltage=2.637 V[0m
+[0;32mI (392655) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (392655) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.07, mode=FILLING[0m
+[0;32mI (393705) PH: raw=3257.8 voltage=2.625 V[0m
+[0;32mI (393905) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (393905) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.14, mode=FILLING[0m
+[0;33mW (394725) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (394945) PH: raw=3274.3 voltage=2.639 V[0m
+[0;32mI (395145) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (395145) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;32mI (396195) PH: raw=3262.9 voltage=2.629 V[0m
+[0;32mI (396395) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (396395) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.11, mode=FILLING[0m
+[0;33mW (397145) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (397445) PH: raw=3276.4 voltage=2.640 V[0m
+[0;32mI (397645) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (397645) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.05, mode=FILLING[0m
+[0;32mI (398695) PH: raw=3298.0 voltage=2.658 V[0m
+[0;32mI (398895) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (398895) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.96, mode=FILLING[0m
+[0;33mW (399565) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (399935) PH: raw=3278.2 voltage=2.642 V[0m
+[0;32mI (400135) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (400135) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.05, mode=FILLING[0m
+[0;32mI (401185) PH: raw=3296.0 voltage=2.656 V[0m
+[0;32mI (401385) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (401385) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.97, mode=FILLING[0m
+[0;33mW (401975) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (402425) PH: raw=3274.2 voltage=2.639 V[0m
+[0;32mI (402625) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (402625) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;32mI (403675) PH: raw=3289.1 voltage=2.651 V[0m
+[0;32mI (403875) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (403875) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;33mW (404395) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (404915) PH: raw=3278.3 voltage=2.642 V[0m
+[0;32mI (405115) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (405115) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.05, mode=FILLING[0m
+[0;32mI (406165) PH: raw=3288.0 voltage=2.650 V[0m
+[0;32mI (406365) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (406365) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;33mW (406815) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (407405) PH: raw=3278.5 voltage=2.642 V[0m
+[0;32mI (407605) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (407605) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.04, mode=FILLING[0m
+[0;32mI (408655) PH: raw=3290.4 voltage=2.652 V[0m
+[0;32mI (408855) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (408855) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.99, mode=FILLING[0m
+[0;33mW (409225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (409905) PH: raw=3275.0 voltage=2.639 V[0m
+[0;32mI (410105) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (410105) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.06, mode=FILLING[0m
+[0;32mI (411145) PH: raw=3291.7 voltage=2.653 V[0m
+[0;32mI (411345) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (411345) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=6.99, mode=FILLING[0m
+[0;33mW (411645) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (412385) PH: raw=3282.6 voltage=2.645 V[0m
+[0;32mI (412585) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (412585) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.03, mode=FILLING[0m
+[0;32mI (413635) PH: raw=3289.0 voltage=2.650 V[0m
+[0;32mI (413835) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (413835) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.00, mode=FILLING[0m
+[0;33mW (414065) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (414875) PH: raw=3285.1 voltage=2.647 V[0m
+[0;32mI (415075) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (415075) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.01, mode=FILLING[0m
+[0;32mI (416125) PH: raw=3283.1 voltage=2.646 V[0m
+[0;32mI (416325) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (416325) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;33mW (416475) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (417365) PH: raw=3283.7 voltage=2.646 V[0m
+[0;32mI (417565) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (417565) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;32mI (418615) PH: raw=3283.9 voltage=2.646 V[0m
+[0;32mI (418815) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (418815) WATER_CTRL: dist=3.6 cm, level=2.2 cm, pH=7.02, mode=FILLING[0m
+[0;33mW (418895) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (419855) PH: raw=

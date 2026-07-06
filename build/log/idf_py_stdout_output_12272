@@ -1,0 +1,507 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_R�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=32f1ch (208668) map[0m
+[0;32mI (160) esp_image: segment 1: paddr=00042f44 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00046f38 vaddr=40080000 size=090e0h ( 37088) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a4ca0h (674976) map[0m
+[0;32mI (412) esp_image: segment 4: paddr=000f4cc8 vaddr=400890e0 size=0fea0h ( 65184) load[0m
+[0;32mI (438) esp_image: segment 5: paddr=00104b70 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (450) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (460) cpu_start: Multicore app[0m
+[0;32mI (469) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (469) app_init: Project name:     iot[0m
+[0;32mI (473) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 27 2026 18:36:26[0m
+[0;32mI (481) app_init: ELF file SHA256:  0e6b1bda1...[0m
+[0;32mI (485) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (490) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (502) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (513) heap_init: At 3FFB8770 len 00027890 (158 KiB): DRAM[0m
+[0;32mI (519) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (524) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (529) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (536) spi_flash: detected chip: generic[0m
+[0;32mI (538) spi_flash: flash io: dio[0m
+[0;33mW (541) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (554) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (564) main_task: Started on CPU0[0m
+[0;32mI (574) main_task: Calling app_main()[0m
+[0;32mI (604) WIFI_PORTAL: Dang ket noi WiFi SSID: ipx[0m
+[0;32mI (624) wifi:wifi driver task: 3ffc073c, prio:23, stack:6656, core=0[0m
+[0;32mI (634) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (634) wifi:wifi certification version: v7.0[0m
+[0;32mI (634) wifi:config NVS flash: enabled[0m
+[0;32mI (634) wifi:config nano formatting: disabled[0m
+[0;32mI (644) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (644) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (654) wifi:Init management short buffer num: 32[0m
+[0;32mI (654) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (664) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (664) wifi:Init static rx buffer num: 10[0m
+[0;32mI (664) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (674) wifi_init: rx ba win: 6[0m
+[0;32mI (674) wifi_init: accept mbox: 6[0m
+[0;32mI (674) wifi_init: tcpip mbox: 32[0m
+[0;32mI (684) wifi_init: udp mbox: 6[0m
+[0;32mI (684) wifi_init: tcp mbox: 6[0m
+[0;32mI (684) wifi_init: tcp tx win: 5760[0m
+[0;32mI (694) wifi_init: tcp rx win: 5760[0m
+[0;32mI (694) wifi_init: tcp mss: 1440[0m
+[0;32mI (694) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (704) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (704) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (714) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (794) wifi:mode : sta (78:1c:3c:b7:7e:c0)[0m
+[0;32mI (794) wifi:enable tsf[0m
+[0;32mI (804) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (804) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (814) WATER_CTRL: Dang khoi tao LCD I2C addr=0x27 SDA=21 SCL=22[0m
+[0;32mI (894) WATER_CTRL: Da gui chuoi khoi dong len LCD: Water Ctrl Init[0m
+[0;32mI (894) gpio: GPIO[5]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (894) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (904) WATER_CTRL: pH=20.89[0m
+[0;32mI (904) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (934) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (944) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (1944) WATER_CTRL: pH=20.89[0m
+[0;32mI (1944) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (1964) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (1974) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (2974) WATER_CTRL: pH=20.89[0m
+[0;32mI (2974) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (2994) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (3004) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (3214) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (4004) WATER_CTRL: pH=20.77[0m
+[0;32mI (4004) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (4024) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (4034) WATER_CTRL: LCD line 2: M:DRAIN pH:20.8 [0m
+[0;32mI (5034) WATER_CTRL: pH=20.89[0m
+[0;32mI (5034) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (5054) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (5064) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+���������������������������������������������������������������� (5634) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai
+[0;32mI (6064) WATER_CTRL: pH=20.89[0m
+[0;32mI (6064) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (6084) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (6094) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+���������������������������������������������������������������� (7094) WATER_CTRL: pH=20.89
+[0;32mI (7094) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (7114) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (7124) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (8044) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (8124) WATER_CTRL: pH=20.89[0m
+[0;32mI (8124) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (8144) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (8154) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (9154) WATER_CTRL: pH=20.89[0m
+[0;32mI (9154) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (9174) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (9184) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (10184) WATER_CTRL: pH=20.89[0m
+[0;32mI (10184) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (10204) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (10214) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (10464) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (11214) WATER_CTRL: pH=20.87[0m
+[0;32mI (11214) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (11234) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (11244) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (12244) WATER_CTRL: pH=20.89[0m
+[0;32mI (12244) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (12264) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (12274) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (12884) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (13274) WATER_CTRL: pH=20.89[0m
+[0;32mI (13274) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (13294) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (13304) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (14304) WATER_CTRL: pH=20.89[0m
+[0;32mI (14304) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (14324) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (14334) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (15294) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (15334) WATER_CTRL: pH=20.89[0m
+[0;32mI (15334) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (15354) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (15364) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (16364) WATER_CTRL: pH=20.89[0m
+[0;32mI (16364) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (16384) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (16394) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (17394) WATER_CTRL: pH=20.89[0m
+[0;32mI (17394) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (17414) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (17424) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (17714) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (18424) WATER_CTRL: pH=20.89[0m
+[0;32mI (18424) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (18444) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (18464) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (19464) WATER_CTRL: pH=20.89[0m
+[0;32mI (19464) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (19484) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (19494) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (20134) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (20494) WATER_CTRL: pH=20.88[0m
+[0;32mI (20494) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (20514) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (20524) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (21534) WATER_CTRL: pH=20.89[0m
+[0;32mI (21534) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (21554) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (21564) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (22544) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (22564) WATER_CTRL: pH=20.89[0m
+[0;32mI (22564) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (22584) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (22594) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (23594) WATER_CTRL: pH=20.89[0m
+[0;32mI (23594) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (23614) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (23624) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (24624) WATER_CTRL: pH=20.89[0m
+[0;32mI (24624) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (24644) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (24654) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (24964) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (25654) WATER_CTRL: pH=20.89[0m
+[0;32mI (25654) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (25674) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (25684) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (26684) WATER_CTRL: pH=20.89[0m
+[0;32mI (26684) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (26704) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (26714) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (27374) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (27714) WATER_CTRL: pH=20.89[0m
+[0;32mI (27714) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (27734) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (27744) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (28754) WATER_CTRL: pH=20.89[0m
+[0;32mI (28754) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (28774) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (28784) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (29784) WATER_CTRL: pH=20.89[0m
+[0;32mI (29784) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;33mW (29794) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (29804) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (29824) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (30824) WATER_CTRL: pH=20.89[0m
+[0;32mI (30824) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (30844) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (30854) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (31854) WATER_CTRL: pH=20.89[0m
+[0;32mI (31854) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (31874) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (31884) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (32214) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (32884) WATER_CTRL: pH=20.89[0m
+[0;32mI (32884) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (32904) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (32914) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (33914) WATER_CTRL: pH=20.89[0m
+[0;32mI (33914) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (33934) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (33944) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (34624) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (34944) WATER_CTRL: pH=20.89[0m
+[0;32mI (34944) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (34964) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (34974) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (35974) WATER_CTRL: pH=20.89[0m
+[0;32mI (35974) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (35994) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (36004) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (37004) WATER_CTRL: pH=20.89[0m
+[0;32mI (37004) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (37014) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (37034) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (37044) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (38034) WATER_CTRL: pH=20.89[0m
+[0;32mI (38034) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (38054) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (38064) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (39064) WATER_CTRL: pH=20.83[0m
+[0;32mI (39064) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (39084) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (39094) WATER_CTRL: LCD line 2: M:DRAIN pH:20.8 [0m
+[0;33mW (39464) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (40094) WATER_CTRL: pH=20.89[0m
+[0;32mI (40094) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (40114) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (40124) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+���������������������������������������������������������������� (41124) WATER_CTRL: pH=20.89
+[0;32mI (41124) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (41144) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (41154) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (41874) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (42154) WATER_CTRL: pH=20.89[0m
+[0;32mI (42154) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (42174) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (42184) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (43184) WATER_CTRL: pH=20.89[0m
+[0;32mI (43184) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (43204) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (43214) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (44214) WATER_CTRL: pH=20.89[0m
+[0;32mI (44214) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (44224) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (44244) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (44294) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (45244) WATER_CTRL: pH=20.89[0m
+[0;32mI (45244) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (45264) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (45274) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (46284) WATER_CTRL: pH=20.89[0m
+[0;32mI (46284) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (46304) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (46314) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (46714) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (47314) WATER_CTRL: pH=20.89[0m
+[0;32mI (47314) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (47334) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (47354) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (48354) WATER_CTRL: pH=20.89[0m
+[0;32mI (48354) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (48374) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (48384) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (49124) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (49384) WATER_CTRL: pH=20.89[0m
+[0;32mI (49384) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (49404) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (49414) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (50414) WATER_CTRL: pH=20.89[0m
+[0;32mI (50414) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (50434) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (50444) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (51444) WATER_CTRL: pH=20.89[0m
+[0;32mI (51444) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+���������������������������������������������������������������� (51454) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    
+[0;32mI (51474) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (51544) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (52474) WATER_CTRL: pH=20.89[0m
+[0;32mI (52474) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (52494) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (52504) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (53504) WATER_CTRL: pH=20.89[0m
+[0;32mI (53504) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (53524) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (53534) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (53964) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (54534) WATER_CTRL: pH=20.89[0m
+[0;32mI (54534) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (54554) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (54564) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (55574) WATER_CTRL: pH=20.89[0m
+[0;32mI (55574) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (55594) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (55604) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (56374) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (56604) WATER_CTRL: pH=20.89[0m
+[0;32mI (56604) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (56624) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (56644) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (57644) WATER_CTRL: pH=20.89[0m
+[0;32mI (57644) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (57664) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (57674) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (58674) WATER_CTRL: pH=20.89[0m
+[0;32mI (58674) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (58684) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (58704) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (58794) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (59704) WATER_CTRL: pH=20.89[0m
+[0;32mI (59704) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (59724) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (59734) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (60734) WATER_CTRL: pH=20.89[0m
+[0;32mI (60734) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (60754) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (60764) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (61204) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (61764) WATER_CTRL: pH=20.89[0m
+[0;32mI (61764) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (61784) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (61794) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (62794) WATER_CTRL: pH=20.89[0m
+[0;32mI (62794) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (62814) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (62824) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (63624) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (63824) WATER_CTRL: pH=20.89[0m
+[0;32mI (63824) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (63844) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (63854) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (64854) WATER_CTRL: pH=20.89[0m
+[0;32mI (64854) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (64874) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (64884) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (65884) WATER_CTRL: pH=20.89[0m
+[0;32mI (65884) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (65894) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (65914) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (66044) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (66914) WATER_CTRL: pH=20.89[0m
+[0;32mI (66914) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (66934) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (66944) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (67944) WATER_CTRL: pH=20.89[0m
+[0;32mI (67944) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (67964) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (67974) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (68454) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (68974) WATER_CTRL: pH=20.89[0m
+[0;32mI (68974) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (68994) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (69004) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (70004) WATER_CTRL: pH=20.89[0m
+[0;32mI (70004) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (70024) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (70034) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (70874) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (71034) WATER_CTRL: pH=20.89[0m
+[0;32mI (71034) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (71054) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (71064) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (72064) WATER_CTRL: pH=20.89[0m
+[0;32mI (72064) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (72084) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (72094) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (73104) WATER_CTRL: pH=20.89[0m
+[0;32mI (73104) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (73124) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (73134) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (73294) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (74134) WATER_CTRL: pH=20.89[0m
+[0;32mI (74134) WATER_CTRL: dist=4.4 cm, level=25.6 cm, mode=DRAINING[0m
+[0;32mI (74154) WATER_CTRL: LCD line 1: Lvl: 25.6 cm    [0m
+[0;32mI (74164) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (75174) WATER_CTRL: pH=20.89[0m
+[0;32mI (75174) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (75194) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (75204) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (75704) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (76204) WATER_CTRL: pH=20.89[0m
+[0;32mI (76204) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (76224) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (76234) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (77234) WATER_CTRL: pH=20.89[0m
+[0;32mI (77234) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (77254) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (77264) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (78124) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (78264) WATER_CTRL: pH=20.89[0m
+[0;32mI (78264) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (78284) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (78294) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (79294) WATER_CTRL: pH=20.89[0m
+[0;32mI (79294) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (79314) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (79324) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (80324) WATER_CTRL: pH=20.89[0m
+[0;32mI (80324) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (80344) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (80354) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (80544) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (81354) WATER_CTRL: pH=20.89[0m
+[0;32mI (81354) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (81374) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (81384) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (82384) WATER_CTRL: pH=20.89[0m
+[0;32mI (82384) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (82404) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (82414) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (82954) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (83414) WATER_CTRL: pH=20.89[0m
+[0;32mI (83414) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (83434) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (83454) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (84454) WATER_CTRL: pH=20.89[0m
+[0;32mI (84454) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (84474) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (84484) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (85374) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (85484) WATER_CTRL: pH=20.89[0m
+[0;32mI (85484) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (85504) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (85514) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (86524) WATER_CTRL: pH=20.89[0m
+[0;32mI (86524) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (86544) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (86554) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (87554) WATER_CTRL: pH=20.89[0m
+[0;32mI (87554) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (87574) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (87584) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (87784) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (88584) WATER_CTRL: pH=20.89[0m
+[0;32mI (88584) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (88604) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (88614) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (89614) WATER_CTRL: pH=20.89[0m
+[0;32mI (89614) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (89634) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (89644) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (90204) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (90644) WATER_CTRL: pH=20.89[0m
+[0;32mI (90644) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (90664) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (90674) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (91674) WATER_CTRL: pH=20.89[0m
+[0;32mI (91674) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (91694) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (91704) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (92624) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (92704) WATER_CTRL: pH=20.89[0m
+[0;32mI (92704) WATER_CTRL: dist=3.7 cm, level=26.3 cm, mode=DRAINING[0m
+[0;32mI (92724) WATER_CTRL: LCD line 1: Lvl: 26.3 cm    [0m
+[0;32mI (92734) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (93734) WATER_CTRL: pH=20.89[0m
+[0;32mI (93734) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (93754) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (93764) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (94764) WATER_CTRL: pH=20.89[0m
+[0;32mI (94764) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (94784) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (94794) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (95034) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (95794) WATER_CTRL: pH=20.89[0m
+[0;32mI (95794) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (95814) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (95824) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (96824) WATER_CTRL: pH=20.89[0m
+[0;32mI (96824) WATER_CTRL: dist=4.5 cm, level=25.5 cm, mode=DRAINING[0m
+[0;32mI (96844) WATER_CTRL: LCD line 1: Lvl: 25.5 cm    [0m
+[0;32mI (96854) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m

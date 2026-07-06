@@ -1,0 +1,843 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FA�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=32cfch (208124) map[0m
+[0;32mI (160) esp_image: segment 1: paddr=00042d24 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00046d18 vaddr=40080000 size=09300h ( 37632) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a4a10h (674320) map[0m
+[0;32mI (412) esp_image: segment 4: paddr=000f4a38 vaddr=40089300 size=0fc80h ( 64640) load[0m
+[0;32mI (437) esp_image: segment 5: paddr=001046c0 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (449) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (460) cpu_start: Multicore app[0m
+[0;32mI (468) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (469) app_init: Project name:     iot[0m
+[0;32mI (472) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 22 2026 22:05:10[0m
+[0;32mI (481) app_init: ELF file SHA256:  fa5de13d3...[0m
+[0;32mI (485) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (490) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (502) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (513) heap_init: At 3FFB8768 len 00027898 (158 KiB): DRAM[0m
+[0;32mI (518) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (523) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (529) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (536) spi_flash: detected chip: generic[0m
+[0;32mI (538) spi_flash: flash io: dio[0m
+[0;33mW (541) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (553) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (564) main_task: Started on CPU0[0m
+[0;32mI (574) main_task: Calling app_main()[0m
+[0;32mI (614) wifi:wifi driver task: 3ffc07ec, prio:23, stack:6656, core=0[0m
+[0;32mI (624) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (624) wifi:wifi certification version: v7.0[0m
+[0;32mI (624) wifi:config NVS flash: enabled[0m
+[0;32mI (624) wifi:config nano formatting: disabled[0m
+[0;32mI (634) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (634) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (644) wifi:Init management short buffer num: 32[0m
+[0;32mI (644) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (654) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (654) wifi:Init static rx buffer num: 10[0m
+[0;32mI (654) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (664) wifi_init: rx ba win: 6[0m
+[0;32mI (664) wifi_init: accept mbox: 6[0m
+[0;32mI (664) wifi_init: tcpip mbox: 32[0m
+[0;32mI (674) wifi_init: udp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp tx win: 5760[0m
+[0;32mI (684) wifi_init: tcp rx win: 5760[0m
+[0;32mI (684) wifi_init: tcp mss: 1440[0m
+[0;32mI (684) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (684) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (954) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (1024) wifi:mode : softAP (78:1c:3c:b7:7e:c1)[0m
+[0;32mI (1034) wifi:Total power save buffer number: 16[0m
+[0;32mI (1034) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (1034) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (1034) WIFI_PORTAL: Chua co WiFi. Ket noi AP 'ESP32-WATER-SETUP' mat khau '12345678', mo http://192.168.4.1[0m
+[0;32mI (1034) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;33mW (1054) WIFI_PORTAL: Blynk token rong, bo qua MQTT[0m
+[0;32mI (1054) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1064) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1144) gpio: GPIO[5]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1144) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1154) WATER_CTRL: pH=20.89[0m
+[0;33mW (1184) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (2184) WATER_CTRL: pH=20.89[0m
+[0;33mW (2214) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (3214) WATER_CTRL: pH=20.89[0m
+[0;33mW (3244) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (4244) WATER_CTRL: pH=20.89[0m
+[0;33mW (4274) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (5274) WATER_CTRL: pH=20.89[0m
+[0;33mW (5304) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (6304) WATER_CTRL: pH=20.89[0m
+[0;33mW (6334) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (7334) WATER_CTRL: pH=20.89[0m
+[0;33mW (7364) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (8364) WATER_CTRL: pH=20.89[0m
+[0;33mW (8394) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (9394) WATER_CTRL: pH=20.89[0m
+[0;33mW (9424) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (10424) WATER_CTRL: pH=20.89[0m
+[0;33mW (10454) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (11454) WATER_CTRL: pH=20.89[0m
+[0;33mW (11484) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (12484) WATER_CTRL: pH=20.89[0m
+[0;33mW (12514) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (13514) WATER_CTRL: pH=20.89[0m
+[0;33mW (13544) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (14544) WATER_CTRL: pH=20.89[0m
+[0;33mW (14574) WATER_CTRL: Khong doc duoc HC-SR04[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=32cfch (208124) map[0m
+[0;32mI (160) esp_image: segment 1: paddr=00042d24 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00046d18 vaddr=40080000 size=09300h ( 37632) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a4a10h (674320) map[0m
+[0;32mI (412) esp_image: segment 4: paddr=000f4a38 vaddr=40089300 size=0fc80h ( 64640) load[0m
+[0;32mI (437) esp_image: segment 5: paddr=001046c0 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (449) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (460) cpu_start: Multicore app[0m
+[0;32mI (468) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (469) app_init: Project name:     iot[0m
+[0;32mI (472) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 22 2026 22:05:10[0m
+[0;32mI (481) app_init: ELF file SHA256:  fa5de13d3...[0m
+[0;32mI (485) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (490) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (502) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (513) heap_init: At 3FFB8768 len 00027898 (158 KiB): DRAM[0m
+[0;32mI (518) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (523) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (529) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (536) spi_flash: detected chip: generic[0m
+[0;32mI (538) spi_flash: flash io: dio[0m
+[0;33mW (541) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (553) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (564) main_task: Started on CPU0[0m
+[0;32mI (574) main_task: Calling app_main()[0m
+[0;32mI (614) wifi:wifi driver task: 3ffc07ec, prio:23, stack:6656, core=0[0m
+[0;32mI (624) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (634) wifi:wifi certification version: v7.0[0m
+[0;32mI (634) wifi:config NVS flash: enabled[0m
+[0;32mI (634) wifi:config nano formatting: disabled[0m
+[0;32mI (634) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (634) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (644) wifi:Init management short buffer num: 32[0m
+[0;32mI (644) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (654) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (654) wifi:Init static rx buffer num: 10[0m
+[0;32mI (664) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (664) wifi_init: rx ba win: 6[0m
+[0;32mI (664) wifi_init: accept mbox: 6[0m
+[0;32mI (664) wifi_init: tcpip mbox: 32[0m
+[0;32mI (674) wifi_init: udp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp tx win: 5760[0m
+[0;32mI (684) wifi_init: tcp rx win: 5760[0m
+[0;32mI (684) wifi_init: tcp mss: 1440[0m
+[0;32mI (684) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (694) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (704) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (774) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (814) wifi:mode : softAP (78:1c:3c:b7:7e:c1)[0m
+[0;32mI (814) wifi:Total power save buffer number: 16[0m
+[0;32mI (824) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (824) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (824) WIFI_PORTAL: Chua co WiFi. Ket noi AP 'ESP32-WATER-SETUP' mat khau '12345678', mo http://192.168.4.1[0m
+[0;32mI (824) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;33mW (844) WIFI_PORTAL: Blynk token rong, bo qua MQTT[0m
+[0;32mI (844) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (854) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (944) gpio: GPIO[5]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (944) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (954) WATER_CTRL: pH=13.48[0m
+[0;33mW (984) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (1984) WATER_CTRL: pH=20.89[0m
+[0;33mW (2014) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (3014) WATER_CTRL: pH=20.89[0m
+[0;33mW (3044) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (4044) WATER_CTRL: pH=20.89[0m
+[0;33mW (4074) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (5074) WATER_CTRL: pH=20.89[0m
+[0;33mW (5104) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (6104) WATER_CTRL: pH=20.89[0m
+[0;33mW (6134) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (7134) WATER_CTRL: pH=20.89[0m
+[0;33mW (7164) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (8164) WATER_CTRL: pH=20.89[0m
+[0;33mW (8194) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (9194) WATER_CTRL: pH=20.89[0m
+[0;33mW (9224) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (10224) WATER_CTRL: pH=20.89[0m
+[0;33mW (10254) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (11254) WATER_CTRL: pH=20.89[0m
+[0;33mW (11284) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (12284) WATER_CTRL: pH=20.89[0m
+[0;33mW (12314) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (13314) WATER_CTRL: pH=20.89[0m
+[0;33mW (13344) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (14344) WATER_CTRL: pH=20.89[0m
+[0;33mW (14374) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (15374) WATER_CTRL: pH=20.89[0m
+[0;33mW (15404) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (16404) WATER_CTRL: pH=20.89[0m
+[0;33mW (16434) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (17434) WATER_CTRL: pH=20.89[0m
+[0;33mW (17464) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (18464) WATER_CTRL: pH=20.89[0m
+[0;33mW (18494) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (19494) WATER_CTRL: pH=20.89[0m
+[0;33mW (19524) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (20524) WATER_CTRL: pH=20.89[0m
+[0;33mW (20554) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (21554) WATER_CTRL: pH=20.89[0m
+[0;33mW (21584) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (22584) WATER_CTRL: pH=20.89[0m
+[0;33mW (22614) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (23614) WATER_CTRL: pH=20.89[0m
+[0;33mW (23644) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (24644) WATER_CTRL: pH=20.89[0m
+[0;33mW (24674) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (25674) WATER_CTRL: pH=20.89[0m
+[0;33mW (25704) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (26704) WATER_CTRL: pH=20.89[0m
+[0;33mW (26734) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (27734) WATER_CTRL: pH=20.89[0m
+[0;33mW (27764) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (28764) WATER_CTRL: pH=20.89[0m
+[0;33mW (28794) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (29794) WATER_CTRL: pH=20.89[0m
+[0;33mW (29824) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (30824) WATER_CTRL: pH=20.89[0m
+[0;33mW (30854) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (31854) WATER_CTRL: pH=20.89[0m
+[0;33mW (31884) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (32884) WATER_CTRL: pH=20.89[0m
+[0;33mW (32914) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (33914) WATER_CTRL: pH=20.89[0m
+[0;33mW (33944) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (34944) WATER_CTRL: pH=20.89[0m
+[0;33mW (34974) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (35974) WATER_CTRL: pH=20.89[0m
+[0;33mW (36004) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (37004) WATER_CTRL: pH=20.89[0m
+[0;33mW (37034) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (38034) WATER_CTRL: pH=20.89[0m
+[0;33mW (38064) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (39064) WATER_CTRL: pH=20.89[0m
+[0;33mW (39094) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (40094) WATER_CTRL: pH=20.89[0m
+[0;33mW (40124) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (41124) WATER_CTRL: pH=20.89[0m
+[0;33mW (41154) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (42154) WATER_CTRL: pH=20.89[0m
+[0;33mW (42184) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (43184) WATER_CTRL: pH=20.89[0m
+[0;33mW (43214) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (44214) WATER_CTRL: pH=20.89[0m
+[0;33mW (44244) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (45244) WATER_CTRL: pH=20.89[0m
+[0;33mW (45274) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (46274) WATER_CTRL: pH=20.89[0m
+[0;33mW (46304) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (47304) WATER_CTRL: pH=20.89[0m
+[0;33mW (47334) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (48334) WATER_CTRL: pH=20.89[0m
+[0;33mW (48364) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (49364) WATER_CTRL: pH=20.89[0m
+[0;33mW (49394) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (50394) WATER_CTRL: pH=20.89[0m
+[0;33mW (50424) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (51424) WATER_CTRL: pH=20.89[0m
+[0;33mW (51454) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (52454) WATER_CTRL: pH=20.89[0m
+[0;33mW (52484) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (53484) WATER_CTRL: pH=20.89[0m
+[0;33mW (53514) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (54514) WATER_CTRL: pH=20.89[0m
+[0;33mW (54544) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (55544) WATER_CTRL: pH=20.89[0m
+[0;33mW (55574) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (56574) WATER_CTRL: pH=20.89[0m
+[0;33mW (56604) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (57604) WATER_CTRL: pH=20.89[0m
+[0;33mW (57634) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (58634) WATER_CTRL: pH=20.89[0m
+[0;33mW (58664) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (59664) WATER_CTRL: pH=20.89[0m
+[0;33mW (59694) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (60694) WATER_CTRL: pH=20.89[0m
+[0;33mW (60724) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (61724) WATER_CTRL: pH=20.89[0m
+[0;33mW (61754) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (62754) WATER_CTRL: pH=20.89[0m
+[0;33mW (62784) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (63784) WATER_CTRL: pH=20.89[0m
+[0;33mW (63814) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (64814) WATER_CTRL: pH=20.89[0m
+[0;32mI (64814) WATER_CTRL: dist=24.6 cm, level=5.4 cm, mode=1[0m
+[0;32mI (65844) WATER_CTRL: pH=20.89[0m
+[0;32mI (65844) WATER_CTRL: dist=65.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (66884) WATER_CTRL: pH=20.89[0m
+[0;32mI (66884) WATER_CTRL: dist=22.8 cm, level=7.2 cm, mode=1[0m
+[0;32mI (67914) WATER_CTRL: pH=20.89[0m
+[0;32mI (67914) WATER_CTRL: dist=18.0 cm, level=12.0 cm, mode=0[0m
+[0;32mI (68944) WATER_CTRL: pH=20.89[0m
+[0;32mI (68944) WATER_CTRL: dist=22.8 cm, level=7.2 cm, mode=1[0m
+[0;32mI (69974) WATER_CTRL: pH=20.89[0m
+[0;32mI (69984) WATER_CTRL: dist=227.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (71014) WATER_CTRL: pH=20.89[0m
+[0;32mI (71014) WATER_CTRL: dist=29.7 cm, level=0.3 cm, mode=1[0m
+[0;32mI (72044) WATER_CTRL: pH=20.89[0m
+[0;32mI (72044) WATER_CTRL: dist=28.4 cm, level=1.6 cm, mode=1[0m
+[0;32mI (73074) WATER_CTRL: pH=20.89[0m
+[0;32mI (73074) WATER_CTRL: dist=6.8 cm, level=23.2 cm, mode=0[0m
+[0;32mI (74104) WATER_CTRL: pH=20.89[0m
+[0;32mI (74104) WATER_CTRL: dist=7.7 cm, level=22.3 cm, mode=0[0m
+[0;32mI (75134) WATER_CTRL: pH=20.89[0m
+[0;32mI (75134) WATER_CTRL: dist=7.7 cm, level=22.3 cm, mode=0[0m
+[0;32mI (76164) WATER_CTRL: pH=20.89[0m
+[0;32mI (76164) WATER_CTRL: dist=7.7 cm, level=22.3 cm, mode=0[0m
+[0;32mI (77194) WATER_CTRL: pH=20.89[0m
+[0;32mI (77194) WATER_CTRL: dist=11.4 cm, level=18.6 cm, mode=0[0m
+[0;32mI (78224) WATER_CTRL: pH=20.89[0m
+[0;32mI (78224) WATER_CTRL: dist=11.4 cm, level=18.6 cm, mode=0[0m
+[0;32mI (79254) WATER_CTRL: pH=20.89[0m
+[0;32mI (79254) WATER_CTRL: dist=11.4 cm, level=18.6 cm, mode=0[0m
+[0;32mI (80284) WATER_CTRL: pH=20.89[0m
+[0;32mI (80284) WATER_CTRL: dist=12.0 cm, level=18.0 cm, mode=0[0m
+[0;32mI (81314) WATER_CTRL: pH=20.89[0m
+[0;32mI (81314) WATER_CTRL: dist=11.4 cm, level=18.6 cm, mode=0[0m
+[0;32mI (82344) WATER_CTRL: pH=20.89[0m
+[0;32mI (82344) WATER_CTRL: dist=11.7 cm, level=18.3 cm, mode=0[0m
+[0;32mI (83374) WATER_CTRL: pH=20.89[0m
+[0;32mI (83374) WATER_CTRL: dist=11.0 cm, level=19.0 cm, mode=0[0m
+[0;32mI (84404) WATER_CTRL: pH=20.89[0m
+[0;32mI (84404) WATER_CTRL: dist=2.9 cm, level=27.1 cm, mode=2[0m
+[0;32mI (85434) WATER_CTRL: pH=20.89[0m
+[0;32mI (85434) WATER_CTRL: dist=3.9 cm, level=26.1 cm, mode=2[0m
+[0;32mI (86464) WATER_CTRL: pH=20.89[0m
+[0;32mI (86464) WATER_CTRL: dist=3.6 cm, level=26.4 cm, mode=2[0m
+[0;32mI (87494) WATER_CTRL: pH=20.89[0m
+[0;32mI (87494) WATER_CTRL: dist=3.9 cm, level=26.1 cm, mode=2[0m
+[0;32mI (88524) WATER_CTRL: pH=20.89[0m
+[0;32mI (88524) WATER_CTRL: dist=4.9 cm, level=25.1 cm, mode=2[0m
+[0;32mI (89554) WATER_CTRL: pH=20.89[0m
+[0;32mI (89554) WATER_CTRL: dist=11.0 cm, level=19.0 cm, mode=0[0m
+[0;32mI (90584) WATER_CTRL: pH=20.89[0m
+[0;32mI (90584) WATER_CTRL: dist=11.0 cm, level=19.0 cm, mode=0[0m
+[0;32mI (91614) WATER_CTRL: pH=20.89[0m
+[0;32mI (91614) WATER_CTRL: dist=10.7 cm, level=19.3 cm, mode=0[0m
+[0;32mI (92644) WATER_CTRL: pH=20.89[0m
+[0;32mI (92644) WATER_CTRL: dist=11.0 cm, level=19.0 cm, mode=0[0m
+[0;32mI (93674) WATER_CTRL: pH=20.89[0m
+[0;32mI (93674) WATER_CTRL: dist=10.7 cm, level=19.3 cm, mode=0[0m
+[0;32mI (94704) WATER_CTRL: pH=20.89[0m
+[0;32mI (94704) WATER_CTRL: dist=11.4 cm, level=18.6 cm, mode=0[0m
+[0;32mI (95734) WATER_CTRL: pH=20.89[0m
+[0;32mI (95734) WATER_CTRL: dist=9.4 cm, level=20.6 cm, mode=0[0m
+[0;32mI (96764) WATER_CTRL: pH=20.89[0m
+[0;32mI (96764) WATER_CTRL: dist=3.3 cm, level=26.7 cm, mode=2[0m
+[0;32mI (97794) WATER_CTRL: pH=20.89[0m
+[0;32mI (97794) WATER_CTRL: dist=2.3 cm, level=27.7 cm, mode=2[0m
+[0;32mI (98824) WATER_CTRL: pH=20.89[0m
+[0;32mI (98824) WATER_CTRL: dist=3.6 cm, level=26.4 cm, mode=2[0m
+[0;32mI (99854) WATER_CTRL: pH=20.89[0m
+[0;32mI (99854) WATER_CTRL: dist=10.7 cm, level=19.3 cm, mode=0[0m
+[0;32mI (100884) WATER_CTRL: pH=20.89[0m
+[0;32mI (100884) WATER_CTRL: dist=12.1 cm, level=17.9 cm, mode=0[0m
+[0;32mI (101914) WATER_CTRL: pH=20.89[0m
+[0;32mI (101914) WATER_CTRL: dist=9.7 cm, level=20.3 cm, mode=0[0m
+[0;32mI (102944) WATER_CTRL: pH=20.89[0m
+[0;33mW (102974) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (103974) WATER_CTRL: pH=20.89[0m
+[0;33mW (104004) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (105004) WATER_CTRL: pH=20.89[0m
+[0;32mI (105004) WATER_CTRL: dist=6.7 cm, level=23.3 cm, mode=0[0m
+[0;32mI (106034) WATER_CTRL: pH=20.89[0m
+[0;32mI (106034) WATER_CTRL: dist=9.4 cm, level=20.6 cm, mode=0[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=32cfch (208124) map[0m
+[0;32mI (160) esp_image: segment 1: paddr=00042d24 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00046d18 vaddr=40080000 size=09300h ( 37632) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a4a10h (674320) map[0m
+[0;32mI (412) esp_image: segment 4: paddr=000f4a38 vaddr=40089300 size=0fc80h ( 64640) load[0m
+[0;32mI (437) esp_image: segment 5: paddr=001046c0 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (449) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (460) cpu_start: Multicore app[0m
+[0;32mI (468) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (469) app_init: Project name:     iot[0m
+[0;32mI (472) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 22 2026 22:05:10[0m
+[0;32mI (481) app_init: ELF file SHA256:  fa5de13d3...[0m
+[0;32mI (485) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (490) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (502) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (513) heap_init: At 3FFB8768 len 00027898 (158 KiB): DRAM[0m
+[0;32mI (518) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (523) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (529) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (536) spi_flash: detected chip: generic[0m
+[0;32mI (538) spi_flash: flash io: dio[0m
+[0;33mW (541) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (553) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (564) main_task: Started on CPU0[0m
+[0;32mI (574) main_task: Calling app_main()[0m
+[0;32mI (614) wifi:wifi driver task: 3ffc07ec, prio:23, stack:6656, core=0[0m
+[0;32mI (624) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (634) wifi:wifi certification version: v7.0[0m
+[0;32mI (634) wifi:config NVS flash: enabled[0m
+[0;32mI (634) wifi:config nano formatting: disabled[0m
+[0;32mI (634) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (634) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (644) wifi:Init management short buffer num: 32[0m
+[0;32mI (644) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (654) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (654) wifi:Init static rx buffer num: 10[0m
+[0;32mI (654) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (664) wifi_init: rx ba win: 6[0m
+[0;32mI (664) wifi_init: accept mbox: 6[0m
+[0;32mI (664) wifi_init: tcpip mbox: 32[0m
+[0;32mI (674) wifi_init: udp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp tx win: 5760[0m
+[0;32mI (684) wifi_init: tcp rx win: 5760[0m
+[0;32mI (684) wifi_init: tcp mss: 1440[0m
+[0;32mI (684) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (694) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (704) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (784) wifi:mode : softAP (78:1c:3c:b7:7e:c1)[0m
+[0;32mI (794) wifi:Total power save buffer number: 16[0m
+[0;32mI (794) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (794) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (794) WIFI_PORTAL: Chua co WiFi. Ket noi AP 'ESP32-WATER-SETUP' mat khau '12345678', mo http://192.168.4.1[0m
+[0;32mI (794) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;33mW (814) WIFI_PORTAL: Blynk token rong, bo qua MQTT[0m
+[0;32mI (814) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (824) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (904) gpio: GPIO[5]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (904) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (914) WATER_CTRL: pH=20.89[0m
+[0;32mI (914) WATER_CTRL: dist=65.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (1944) WATER_CTRL: pH=20.89[0m
+[0;32mI (1954) WATER_CTRL: dist=162.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (2984) WATER_CTRL: pH=20.89[0m
+[0;32mI (2994) WATER_CTRL: dist=162.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (4024) WATER_CTRL: pH=20.89[0m
+[0;32mI (4034) WATER_CTRL: dist=162.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (5064) WATER_CTRL: pH=20.89[0m
+[0;32mI (5064) WATER_CTRL: dist=50.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (6094) WATER_CTRL: pH=20.35[0m
+[0;32mI (6104) WATER_CTRL: dist=162.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (7134) WATER_CTRL: pH=20.89[0m
+[0;32mI (7144) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (8174) WATER_CTRL: pH=20.89[0m
+[0;32mI (8184) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (9214) WATER_CTRL: pH=20.89[0m
+[0;32mI (9224) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (10254) WATER_CTRL: pH=20.89[0m
+[0;32mI (10264) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (11294) WATER_CTRL: pH=20.89[0m
+[0;32mI (11304) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (12334) WATER_CTRL: pH=20.89[0m
+[0;32mI (12344) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (13374) WATER_CTRL: pH=20.89[0m
+[0;32mI (13384) WATER_CTRL: dist=162.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (14414) WATER_CTRL: pH=20.89[0m
+[0;32mI (14414) WATER_CTRL: dist=60.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (15444) WATER_CTRL: pH=20.89[0m
+[0;32mI (15454) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (16484) WATER_CTRL: pH=20.89[0m
+[0;32mI (16494) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (17524) WATER_CTRL: pH=20.89[0m
+[0;32mI (17534) WATER_CTRL: dist=162.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (18564) WATER_CTRL: pH=20.89[0m
+[0;32mI (18574) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (19604) WATER_CTRL: pH=20.89[0m
+[0;32mI (19614) WATER_CTRL: dist=162.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (20644) WATER_CTRL: pH=20.89[0m
+[0;32mI (20654) WATER_CTRL: dist=162.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (21684) WATER_CTRL: pH=20.89[0m
+[0;32mI (21684) WATER_CTRL: dist=70.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (22724) WATER_CTRL: pH=20.89[0m
+[0;32mI (22734) WATER_CTRL: dist=162.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (23764) WATER_CTRL: pH=20.89[0m
+[0;32mI (23774) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (24804) WATER_CTRL: pH=20.88[0m
+[0;32mI (24814) WATER_CTRL: dist=162.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (25844) WATER_CTRL: pH=20.07[0m
+[0;32mI (25854) WATER_CTRL: dist=162.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (26884) WATER_CTRL: pH=20.59[0m
+[0;32mI (26894) WATER_CTRL: dist=162.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (27924) WATER_CTRL: pH=20.89[0m
+[0;32mI (27934) WATER_CTRL: dist=162.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (28964) WATER_CTRL: pH=20.89[0m
+[0;32mI (28974) WATER_CTRL: dist=162.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (30004) WATER_CTRL: pH=20.89[0m
+[0;32mI (30014) WATER_CTRL: dist=162.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (31044) WATER_CTRL: pH=20.89[0m
+[0;32mI (31054) WATER_CTRL: dist=162.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (32084) WATER_CTRL: pH=20.89[0m
+[0;32mI (32094) WATER_CTRL: dist=162.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (33124) WATER_CTRL: pH=20.89[0m
+[0;32mI (33134) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (34164) WATER_CTRL: pH=20.89[0m
+[0;32mI (34174) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (35204) WATER_CTRL: pH=20.89[0m
+[0;32mI (35214) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (36244) WATER_CTRL: pH=20.89[0m
+[0;32mI (36254) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (37284) WATER_CTRL: pH=20.89[0m
+[0;32mI (37294) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (38324) WATER_CTRL: pH=20.89[0m
+[0;32mI (38334) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (39364) WATER_CTRL: pH=20.08[0m
+[0;32mI (39374) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (40404) WATER_CTRL: pH=20.50[0m
+[0;32mI (40414) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (41444) WATER_CTRL: pH=20.89[0m
+[0;32mI (41454) WATER_CTRL: dist=129.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (42484) WATER_CTRL: pH=20.89[0m
+[0;32mI (42494) WATER_CTRL: dist=162.4 cm, level=0.0 cm, mode=1[0m
+[0;32mI (43524) WATER_CTRL: pH=20.89[0m
+[0;32mI (43534) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (44564) WATER_CTRL: pH=20.89[0m
+[0;32mI (44564) WATER_CTRL: dist=5.5 cm, level=24.5 cm, mode=0[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=32cfch (208124) map[0m
+[0;32mI (160) esp_image: segment 1: paddr=00042d24 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00046d18 vaddr=40080000 size=09300h ( 37632) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a4a10h (674320) map[0m
+[0;32mI (412) esp_image: segment 4: paddr=000f4a38 vaddr=40089300 size=0fc80h ( 64640) load[0m
+[0;32mI (437) esp_image: segment 5: paddr=001046c0 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (449) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (460) cpu_start: Multicore app[0m
+[0;32mI (468) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (469) app_init: Project name:     iot[0m
+[0;32mI (472) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 22 2026 22:05:10[0m
+[0;32mI (481) app_init: ELF file SHA256:  fa5de13d3...[0m
+[0;32mI (485) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (490) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (502) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (513) heap_init: At 3FFB8768 len 00027898 (158 KiB): DRAM[0m
+[0;32mI (518) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (523) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (529) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (536) spi_flash: detected chip: generic[0m
+[0;32mI (538) spi_flash: flash io: dio[0m
+[0;33mW (541) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (553) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (564) main_task: Started on CPU0[0m
+[0;32mI (574) main_task: Calling app_main()[0m
+[0;32mI (614) wifi:wifi driver task: 3ffc07ec, prio:23, stack:6656, core=0[0m
+[0;32mI (624) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (634) wifi:wifi certification version: v7.0[0m
+[0;32mI (634) wifi:config NVS flash: enabled[0m
+[0;32mI (634) wifi:config nano formatting: disabled[0m
+[0;32mI (634) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (634) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (644) wifi:Init management short buffer num: 32[0m
+[0;32mI (644) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (654) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (654) wifi:Init static rx buffer num: 10[0m
+[0;32mI (654) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (664) wifi_init: rx ba win: 6[0m
+[0;32mI (664) wifi_init: accept mbox: 6[0m
+[0;32mI (664) wifi_init: tcpip mbox: 32[0m
+[0;32mI (674) wifi_init: udp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp tx win: 5760[0m
+[0;32mI (684) wifi_init: tcp rx win: 5760[0m
+[0;32mI (684) wifi_init: tcp mss: 1440[0m
+[0;32mI (684) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (694) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (704) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (784) wifi:mode : softAP (78:1c:3c:b7:7e:c1)[0m
+[0;32mI (784) wifi:Total power save buffer number: 16[0m
+[0;32mI (784) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (784) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (794) WIFI_PORTAL: Chua co WiFi. Ket noi AP 'ESP32-WATER-SETUP' mat khau '12345678', mo http://192.168.4.1[0m
+[0;32mI (794) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;33mW (814) WIFI_PORTAL: Blynk token rong, bo qua MQTT[0m
+[0;32mI (814) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (814) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (894) gpio: GPIO[5]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (894) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (894) WATER_CTRL: pH=20.89[0m
+[0;33mW (934) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (1934) WATER_CTRL: pH=20.89[0m
+[0;32mI (1944) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (2974) WATER_CTRL: pH=20.89[0m
+[0;32mI (2984) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (4014) WATER_CTRL: pH=20.89[0m
+[0;32mI (4024) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (5054) WATER_CTRL: pH=20.89[0m
+[0;32mI (5064) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (6094) WATER_CTRL: pH=20.89[0m
+[0;32mI (6104) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (7134) WATER_CTRL: pH=20.89[0m
+[0;32mI (7144) WATER_CTRL: dist=139.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (8174) WATER_CTRL: pH=20.89[0m
+[0;32mI (8184) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (9214) WATER_CTRL: pH=20.89[0m
+[0;32mI (9224) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (10254) WATER_CTRL: pH=20.89[0m
+[0;32mI (10264) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (11294) WATER_CTRL: pH=20.52[0m
+[0;32mI (11304) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (12334) WATER_CTRL: pH=20.14[0m
+[0;32mI (12344) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (13374) WATER_CTRL: pH=20.47[0m
+[0;32mI (13384) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (14414) WATER_CTRL: pH=20.89[0m
+[0;32mI (14424) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (15454) WATER_CTRL: pH=20.89[0m
+[0;32mI (15464) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (16494) WATER_CTRL: pH=20.89[0m
+[0;32mI (16504) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (17534) WATER_CTRL: pH=20.89[0m
+[0;32mI (17544) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (18574) WATER_CTRL: pH=20.89[0m
+[0;32mI (18584) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (19614) WATER_CTRL: pH=20.89[0m
+[0;32mI (19624) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (20654) WATER_CTRL: pH=20.89[0m
+[0;32mI (20664) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (21694) WATER_CTRL: pH=20.89[0m
+[0;32mI (21704) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (22734) WATER_CTRL: pH=20.89[0m
+[0;32mI (22744) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (23774) WATER_CTRL: pH=20.89[0m
+[0;32mI (23784) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (24814) WATER_CTRL: pH=20.89[0m
+[0;32mI (24824) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (25854) WATER_CTRL: pH=20.89[0m
+[0;32mI (25864) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (26894) WATER_CTRL: pH=20.89[0m
+[0;32mI (26904) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (27934) WATER_CTRL: pH=20.89[0m
+[0;32mI (27944) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (28974) WATER_CTRL: pH=20.89[0m
+[0;32mI (28984) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (30014) WATER_CTRL: pH=20.89[0m
+[0;32mI (30024) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (31054) WATER_CTRL: pH=20.89[0m
+[0;32mI (31064) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (32094) WATER_CTRL: pH=20.89[0m
+[0;32mI (32104) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (33134) WATER_CTRL: pH=20.81[0m
+[0;32mI (33144) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (34174) WATER_CTRL: pH=20.30[0m
+[0;32mI (34184) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (35214) WATER_CTRL: pH=20.34[0m
+[0;32mI (35224) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (36254) WATER_CTRL: pH=20.60[0m
+[0;32mI (36264) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (37294) WATER_CTRL: pH=20.89[0m
+[0;32mI (37304) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (38334) WATER_CTRL: pH=20.89[0m
+[0;32mI (38344) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (39374) WATER_CTRL: pH=20.89[0m
+[0;32mI (39384) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (40414) WATER_CTRL: pH=20.89[0m
+[0;32mI (40424) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (41454) WATER_CTRL: pH=20.89[0m
+[0;32mI (41464) WATER_CTRL: dist=162.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (42494) WATER_CTRL: pH=20.89[0m
+[0;32mI (42504) WATER_CTRL: dist=162.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (43534) WATER_CTRL: pH=20.89[0m
+[0;32mI (43544) WATER_CTRL: dist=163.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (44574) WATER_CTRL: pH=20.89[0m
+[0;32mI (44584) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (45614) WATER_CTRL: pH=20.89[0m
+[0;32mI (45624) WATER_CTRL: dist=162.6 cm, level=0.0 cm, mode=1[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=32cfch (208124) map[0m
+[0;32mI (160) esp_image: segment 1: paddr=00042d24 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00046d18 vaddr=40080000 size=09300h ( 37632) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a4a10h (674320) map[0m
+[0;32mI (412) esp_image: segment 4: paddr=000f4a38 vaddr=40089300 size=0fc80h ( 64640) load[0m
+[0;32mI (437) esp_image: segment 5: paddr=001046c0 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (449) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (460) cpu_start: Multicore app[0m
+[0;32mI (468) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (469) app_init: Project name:     iot[0m
+[0;32mI (472) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 22 2026 22:05:10[0m
+[0;32mI (481) app_init: ELF file SHA256:  fa5de13d3...[0m
+[0;32mI (485) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (490) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (502) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (513) heap_init: At 3FFB8768 len 00027898 (158 KiB): DRAM[0m
+[0;32mI (518) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (523) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (529) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (536) spi_flash: detected chip: generic[0m
+[0;32mI (538) spi_flash: flash io: dio[0m
+[0;33mW (541) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (553) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (564) main_task: Started on CPU0[0m
+[0;32mI (574) main_task: Calling app_main()[0m
+[0;32mI (614) wifi:wifi driver task: 3ffc07ec, prio:23, stack:6656, core=0[0m
+[0;32mI (624) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (634) wifi:wifi certification version: v7.0[0m
+[0;32mI (634) wifi:config NVS flash: enabled[0m
+[0;32mI (634) wifi:config nano formatting: disabled[0m
+[0;32mI (634) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (634) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (644) wifi:Init management short buffer num: 32[0m
+[0;32mI (644) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (654) wifi:Init static rx buffer size: 1600[0m
+[0;32

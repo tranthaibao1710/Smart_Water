@@ -1,0 +1,235 @@
+ets Jul 29 2019 12:21:46ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=3314ch (209228) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00043174 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00047168 vaddr=40080000 size=08eb0h ( 36528) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a5128h (676136) map[0m
+[0;32mI (413) esp_image: segment 4: paddr=000f5150 vaddr=40088eb0 size=100d0h ( 65744) load[0m
+[0;32mI (438) esp_image: segment 5: paddr=00105228 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (450) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (451) boot: Disabling RNG early entropy source...[0m
+[0;32mI (461) cpu_start: Multicore app[0m
+[0;32mI (469) cpu_start: Pro cpu start user code[0m
+[0;32mI (470) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (470) app_init: Application information:[0m
+[0;32mI (470) app_init: Project name:     iot[0m
+[0;32mI (473) app_init: App version:      1[0m
+[0;32mI (477) app_init: Compile time:     Apr 27 2026 18:36:26[0m
+[0;32mI (482) app_init: ELF file SHA256:  4ce8ea7f0...[0m
+[0;32mI (486) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (491) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (495) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (499) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (503) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (509) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8778 len 00027888 (158 KiB): DRAM[0m
+[0;32mI (519) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (524) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (530) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (537) spi_flash: detected chip: generic[0m
+[0;32mI (539) spi_flash: flash io: dio[0m
+[0;33mW (542) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (554) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (565) main_task: Started on CPU0[0m
+[0;32mI (575) main_task: Calling app_main()[0m
+[0;32mI (605) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (605) WIFI_PORTAL: Dang ket noi WiFi SSID: ipx[0m
+[0;32mI (615) wifi:wifi driver task: 3ffc1130, prio:23, stack:6656, core=0[0m
+[0;32mI (625) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (635) wifi:wifi certification version: v7.0[0m
+[0;32mI (635) wifi:config NVS flash: enabled[0m
+[0;32mI (635) wifi:config nano formatting: disabled[0m
+[0;32mI (635) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (635) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (645) wifi:Init management short buffer num: 32[0m
+[0;32mI (645) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (655) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (655) wifi:Init static rx buffer num: 10[0m
+[0;32mI (655) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (665) wifi_init: rx ba win: 6[0m
+[0;32mI (665) wifi_init: accept mbox: 6[0m
+[0;32mI (665) wifi_init: tcpip mbox: 32[0m
+[0;32mI (675) wifi_init: udp mbox: 6[0m
+[0;32mI (675) wifi_init: tcp mbox: 6[0m
+[0;32mI (675) wifi_init: tcp tx win: 5760[0m
+[0;32mI (685) wifi_init: tcp rx win: 5760[0m
+[0;32mI (685) wifi_init: tcp mss: 1440[0m
+[0;32mI (685) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (695) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (695) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (705) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (785) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (805) wifi:mode : sta (78:1c:3c:b7:7e:c0)[0m
+[0;32mI (805) wifi:enable tsf[0m
+[0;32mI (825) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (825) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1555) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1555) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1565) WATER_CTRL: Dang khoi tao LCD I2C addr=0x27 SDA=21 SCL=22[0m
+[0;32mI (1635) WATER_CTRL: Da gui chuoi khoi dong len LCD: Water Ctrl Init[0m
+[0;32mI (1635) gpio: GPIO[5]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1635) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1645) WATER_CTRL: pH=20.89[0m
+[0;33mW (1675) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (2105) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2115) wifi:Association refused temporarily time 196, comeback time 296 (TUs)[0m
+[0;32mI (2415) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (3685) wifi:state: auth -> assoc (0x0)[0m
+[1;31mE (3685) wifi:Association refused too many times, max allowed 1[0m
+[0;32mI (3695) wifi:state: assoc -> init (0xd010)[0m
+[0;32mI (3705) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (3705) WIFI_PORTAL: WiFi mat ket noi, reason=208 (unknown), dang thu ket noi lai[0m
+[0;32mI (4675) WATER_CTRL: pH=20.89[0m
+[0;32mI (4675) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (4675) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=DRAINING[0m
+[0;32mI (4695) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (4705) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (4705) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=WaterLevel value=28.0[0m
+[0;33mW (4715) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=pH value=20.89[0m
+[0;33mW (4725) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=PumpDrain value=1[0m
+[0;33mW (4735) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=PumpFill value=0[0m
+[0;33mW (4735) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=Mode value=DRAINING[0m
+[0;33mW (6125) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (6135) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (6135) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (7445) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (7465) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (7535) wifi:connected with ipx, aid = 1, channel 6, BW20, bssid = 72:66:11:54:cf:5b[0m
+[0;32mI (7535) wifi:security: WPA3-SAE, phy: bgn, rssi: -16[0m
+[0;32mI (7545) wifi:pm start, type: 1[0m
+
+[0;32mI (7545) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (7575) wifi:<ba-add>idx:0 (ifx:0, 72:66:11:54:cf:5b), tid:0, ssn:18, winSize:64[0m
+[0;32mI (7605) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (7745) WATER_CTRL: pH=20.89[0m
+[0;32mI (7745) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (7745) WATER_CTRL: dist=2.9 cm, level=27.1 cm, mode=DRAINING[0m
+[0;32mI (7765) WATER_CTRL: LCD line 1: Lvl: 27.1 cm    [0m
+[0;32mI (7775) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (7775) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=WaterLevel value=27.1[0m
+[0;33mW (7775) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=pH value=20.89[0m
+[0;33mW (7785) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=PumpDrain value=1[0m
+[0;33mW (7795) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=PumpFill value=0[0m
+[0;33mW (7805) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=Mode value=DRAINING[0m
+[0;32mI (8605) esp_netif_handlers: sta ip: 172.20.10.8, mask: 255.255.255.240, gw: 172.20.10.1[0m
+[0;32mI (8605) WIFI_PORTAL: Da ket noi WiFi, IP: 172.20.10.8[0m
+[0;32mI (10735) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (10815) WATER_CTRL: pH=20.89[0m
+[0;32mI (10815) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (10815) WATER_CTRL: dist=3.3 cm, level=26.7 cm, mode=DRAINING[0m
+[0;32mI (10835) WATER_CTRL: LCD line 1: Lvl: 26.7 cm    [0m
+[0;32mI (10845) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (10845) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=WaterLevel value=26.7[0m
+[0;33mW (10855) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=pH value=20.89[0m
+[0;33mW (10855) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=PumpDrain value=1[0m
+[0;33mW (10865) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=PumpFill value=0[0m
+[0;33mW (10875) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=Mode value=DRAINING[0m
+[0;32mI (13885) WATER_CTRL: pH=20.89[0m
+[0;32mI (13885) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (13885) WATER_CTRL: dist=2.3 cm, level=27.7 cm, mode=DRAINING[0m
+[0;32mI (13905) WATER_CTRL: LCD line 1: Lvl: 27.7 cm    [0m
+[0;32mI (13915) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (13915) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=WaterLevel value=27.7[0m
+[0;33mW (13925) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=pH value=20.89[0m
+[0;33mW (13935) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=PumpDrain value=1[0m
+[0;33mW (13945) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=PumpFill value=0[0m
+[0;33mW (13955) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffcaab0 datastream=Mode value=DRAINING[0m
+[0;32mI (13955) WIFI_PORTAL: Blynk MQTT connected[0m
+[0;32mI (16965) WATER_CTRL: pH=20.89[0m
+[0;32mI (16965) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (16965) WATER_CTRL: dist=1.7 cm, level=28.3 cm, mode=DRAINING[0m
+[0;32mI (16985) WATER_CTRL: LCD line 1: Lvl: 28.3 cm    [0m
+[0;32mI (16995) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (17005) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.3 msg_id=7514[0m
+[0;32mI (17005) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=36107[0m
+[0;32mI (17005) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=48349[0m
+[0;32mI (17015) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=57386[0m
+[0;32mI (17025) WIFI_PORTAL: Blynk publish topic=ds/Mode value=DRAINING msg_id=33419[0m
+[0;32mI (20025) WATER_CTRL: pH=20.89[0m
+[0;33mW (20055) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (23055) WATER_CTRL: pH=2.56[0m
+[0;32mI (23055) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (23055) WATER_CTRL: dist=8.0 cm, level=22.0 cm, mode=IDLE[0m
+[0;32mI (23075) WATER_CTRL: LCD line 1: Lvl: 22.0 cm    [0m
+[0;32mI (23095) WATER_CTRL: LCD line 2: M:IDLE  pH: 2.6 [0m
+[0;32mI (23095) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=22.0 msg_id=13602[0m
+[0;32mI (23105) WIFI_PORTAL: Blynk publish topic=ds/pH value=2.56 msg_id=21418[0m
+[0;32mI (23105) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=17270[0m
+[0;32mI (23105) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=39920[0m
+[0;32mI (23115) WIFI_PORTAL: Blynk publish topic=ds/Mode value=IDLE msg_id=32962[0m
+[0;32mI (26125) WATER_CTRL: pH=20.76[0m
+[0;32mI (26125) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (26125) WATER_CTRL: dist=16.4 cm, level=13.6 cm, mode=IDLE[0m
+[0;32mI (26145) WATER_CTRL: LCD line 1: Lvl: 13.6 cm    [0m
+[0;32mI (26165) WATER_CTRL: LCD line 2: M:IDLE  pH:20.8 [0m
+[0;32mI (26165) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=13.6 msg_id=7206[0m
+[0;32mI (26165) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.76 msg_id=64021[0m
+[0;32mI (26175) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=43556[0m
+[0;32mI (26175) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=45471[0m
+[0;32mI (26185) WIFI_PORTAL: Blynk publish topic=ds/Mode value=IDLE msg_id=5393[0m
+[0;33mW (29105) WIFI_PORTAL: Giu nut BOOT 5000 ms, xoa WiFi credentials va restart[0m
+[0;32mI (29185) WATER_CTRL: pH=20.34[0m
+[0;32mI (29185) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (29185) WATER_CTRL: dist=16.4 cm, level=13.6 cm, mode=IDLE[0m
+[0;32mI (29205) WATER_CTRL: LCD line 1: Lvl: 13.6 cm    [0m
+[0;32mI (29215) WATER_CTRL: LCD line 2: M:IDLE  pH:20.3 [0m
+[0;32mI (29225) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=13.6 msg_id=8997[0m
+[0;32mI (29225) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.34 msg_id=37134[0m
+[0;32mI (29235) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=62688[0m
+[0;32mI (29235) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=34915[0m
+[0;32mI (29245) WIFI_PORTAL: Blynk publish topic=ds/Mode value=IDLE msg_id=16985[0m
+[0;32mI (29615) wifi:state: run -> init (0x0)[0m
+[0;32mI (29625) wifi:pm stop, total sleep time: 17272692 us / 22077720 us[0m
+
+[0;32mI (29625) wifi:<ba-del>idx:0, tid:0[0m
+[0;32mI (29625) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (29635) WIFI_PORTAL: WiFi mat ket noi, reason=8 (station left AP), dang thu ket noi lai[0m
+[1;31mE (29635) esp-tls-mbedtls: read error :-0x004C[0m
+[1;31mE (29645) transport_base: esp_tls_conn_read error, errno=Software caused connection abort[0m
+[1;31mE (29645) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=113[0m
+[1;31mE (29655) WIFI_PORTAL: Blynk MQTT error[0m
+[1;31mE (29665) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;33mW (29665) WIFI_PORTAL: Blynk MQTT disconnected[0m
+[0;32mI (29685) wifi:flush txq[0m
+[0;32mI (29685) wifi:stop sw txq[0m
+[0;32mI (29685) wifi:lmac stop hw txq[0m
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI

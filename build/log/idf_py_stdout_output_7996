@@ -1,0 +1,1611 @@
+ets Jul 29 2019 12:21:�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=330ach (209068) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=000430d4 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=000470c8 vaddr=40080000 size=08f50h ( 36688) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a4fe0h (675808) map[0m
+[0;32mI (412) esp_image: segment 4: paddr=000f5008 vaddr=40088f50 size=10030h ( 65584) load[0m
+[0;32mI (438) esp_image: segment 5: paddr=00105040 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (450) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (461) cpu_start: Multicore app[0m
+[0;32mI (469) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (469) app_init: Project name:     iot[0m
+[0;32mI (473) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 27 2026 18:36:26[0m
+[0;32mI (481) app_init: ELF file SHA256:  009548717...[0m
+[0;32mI (486) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (491) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (503) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (509) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFB8778 len 00027888 (158 KiB): DRAM[0m
+[0;32mI (519) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (524) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (530) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (537) spi_flash: detected chip: generic[0m
+[0;32mI (539) spi_flash: flash io: dio[0m
+[0;33mW (542) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (554) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (565) main_task: Started on CPU0[0m
+[0;32mI (575) main_task: Calling app_main()[0m
+[0;32mI (605) WIFI_PORTAL: Dang ket noi WiFi SSID: ipx[0m
+[0;32mI (615) wifi:wifi driver task: 3ffc0744, prio:23, stack:6656, core=0[0m
+[0;32mI (625) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (625) wifi:wifi certification version: v7.0[0m
+[0;32mI (625) wifi:config NVS flash: enabled[0m
+[0;32mI (625) wifi:config nano formatting: disabled[0m
+[0;32mI (635) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (635) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (645) wifi:Init management short buffer num: 32[0m
+[0;32mI (645) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (655) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (655) wifi:Init static rx buffer num: 10[0m
+[0;32mI (655) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (665) wifi_init: rx ba win: 6[0m
+[0;32mI (665) wifi_init: accept mbox: 6[0m
+[0;32mI (665) wifi_init: tcpip mbox: 32[0m
+[0;32mI (675) wifi_init: udp mbox: 6[0m
+[0;32mI (675) wifi_init: tcp mbox: 6[0m
+[0;32mI (675) wifi_init: tcp tx win: 5760[0m
+[0;32mI (685) wifi_init: tcp rx win: 5760[0m
+[0;32mI (685) wifi_init: tcp mss: 1440[0m
+[0;32mI (685) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (695) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (695) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (725) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (805) wifi:mode : sta (78:1c:3c:b7:7e:c0)[0m
+[0;32mI (805) wifi:enable tsf[0m
+[0;32mI (815) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (815) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (825) WATER_CTRL: Dang khoi tao LCD I2C addr=0x27 SDA=21 SCL=22[0m
+[0;32mI (895) WATER_CTRL: Da gui chuoi khoi dong len LCD: Water Ctrl Init[0m
+[0;32mI (895) gpio: GPIO[5]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (895) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (905) WATER_CTRL: pH=19.61[0m
+[0;32mI (915) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (915) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=DRAINING[0m
+[0;32mI (935) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (955) WATER_CTRL: LCD line 2: M:DRAIN pH:19.6 [0m
+[0;33mW (955) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=WaterLevel value=28.0[0m
+[0;33mW (955) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=pH value=19.61[0m
+[0;33mW (965) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpDrain value=1[0m
+[0;33mW (975) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpFill value=0[0m
+[0;33mW (985) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=Mode value=DRAINING[0m
+[0;33mW (995) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=AutoManual value=0[0m
+[0;33mW (1005) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualDrain value=0[0m
+[0;33mW (1015) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualFill value=0[0m
+[0;33mW (3225) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (4025) WATER_CTRL: pH=20.89[0m
+[0;32mI (4025) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (4025) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=DRAINING[0m
+[0;32mI (4045) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (4055) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (4055) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=WaterLevel value=28.0[0m
+[0;33mW (4055) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=pH value=20.89[0m
+[0;33mW (4065) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpDrain value=1[0m
+[0;33mW (4075) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpFill value=0[0m
+[0;33mW (4085) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=Mode value=DRAINING[0m
+[0;33mW (4095) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=AutoManual value=0[0m
+[0;33mW (4105) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualDrain value=0[0m
+[0;33mW (4115) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualFill value=0[0m
+[0;33mW (5635) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (7125) WATER_CTRL: pH=20.89[0m
+[0;32mI (7125) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (7125) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=DRAINING[0m
+[0;32mI (7145) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (7155) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (7155) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=WaterLevel value=28.0[0m
+[0;33mW (7155) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=pH value=20.89[0m
+[0;33mW (7165) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpDrain value=1[0m
+[0;33mW (7175) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpFill value=0[0m
+[0;33mW (7185) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=Mode value=DRAINING[0m
+[0;33mW (7195) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=AutoManual value=0[0m
+[0;33mW (7205) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualDrain value=0[0m
+[0;33mW (7215) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualFill value=0[0m
+[0;33mW (8055) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (8065) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (8065) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (10335) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (10345) WATER_CTRL: pH=20.89[0m
+[0;32mI (10345) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (10345) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=DRAINING[0m
+[0;32mI (10365) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (10385) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (10385) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=WaterLevel value=28.0[0m
+[0;33mW (10385) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=pH value=20.89[0m
+[0;33mW (10395) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpDrain value=1[0m
+[0;33mW (10405) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpFill value=0[0m
+[0;33mW (10415) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=Mode value=DRAINING[0m
+[0;32mI (10415) wifi:Association refused temporarily time 196, comeback time 296 (TUs)[0m
+[0;33mW (10425) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=AutoManual value=0[0m
+[0;33mW (10435) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualDrain value=0[0m
+[0;33mW (10445) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualFill value=0[0m
+[0;32mI (10735) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (11475) wifi:state: auth -> init (0x600)[0m
+[0;32mI (11505) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (11505) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (13455) WATER_CTRL: pH=20.89[0m
+[0;32mI (13455) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (13455) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=DRAINING[0m
+[0;32mI (13475) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (13485) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (13485) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=WaterLevel value=28.0[0m
+[0;33mW (13485) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=pH value=20.89[0m
+[0;33mW (13495) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpDrain value=1[0m
+[0;33mW (13505) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpFill value=0[0m
+[0;33mW (13515) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=Mode value=DRAINING[0m
+[0;33mW (13525) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=AutoManual value=0[0m
+[0;33mW (13535) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualDrain value=0[0m
+[0;33mW (13545) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualFill value=0[0m
+[0;33mW (13915) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;33mW (16335) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (16555) WATER_CTRL: pH=20.89[0m
+[0;32mI (16555) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (16555) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=DRAINING[0m
+[0;32mI (16575) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (16585) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (16595) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=WaterLevel value=28.0[0m
+[0;33mW (16595) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=pH value=20.89[0m
+[0;33mW (16605) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpDrain value=1[0m
+[0;33mW (16615) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpFill value=0[0m
+[0;33mW (16625) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=Mode value=DRAINING[0m
+[0;33mW (16625) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=AutoManual value=0[0m
+[0;33mW (16635) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualDrain value=0[0m
+[0;33mW (16645) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualFill value=0[0m
+[0;33mW (18745) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (19655) WATER_CTRL: pH=20.89[0m
+[0;32mI (19655) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (19655) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=DRAINING[0m
+[0;32mI (19675) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (19685) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (19685) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=WaterLevel value=28.0[0m
+[0;33mW (19685) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=pH value=20.89[0m
+[0;33mW (19695) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpDrain value=1[0m
+[0;33mW (19705) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpFill value=0[0m
+[0;33mW (19715) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=Mode value=DRAINING[0m
+[0;33mW (19725) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=AutoManual value=0[0m
+[0;33mW (19735) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualDrain value=0[0m
+[0;33mW (19745) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualFill value=0[0m
+[0;33mW (21165) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (21175) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (21175) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (22465) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (22475) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (22565) wifi:connected with ipx, aid = 1, channel 6, BW20, bssid = 7e:76:8d:9d:a8:2a[0m
+[0;32mI (22575) wifi:security: WPA3-SAE, phy: bgn, rssi: -18[0m
+[0;32mI (22595) wifi:pm start, type: 1[0m
+
+[0;32mI (22595) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (22625) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (22755) WATER_CTRL: pH=20.89[0m
+[0;32mI (22755) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (22755) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=DRAINING[0m
+[0;32mI (22775) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (22785) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (22785) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=WaterLevel value=28.0[0m
+[0;33mW (22785) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=pH value=20.89[0m
+[0;33mW (22795) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpDrain value=1[0m
+[0;33mW (22805) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpFill value=0[0m
+[0;33mW (22815) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=Mode value=DRAINING[0m
+[0;33mW (22825) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=AutoManual value=0[0m
+[0;33mW (22835) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualDrain value=0[0m
+[0;33mW (22845) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualFill value=0[0m
+[0;32mI (25855) WATER_CTRL: pH=20.89[0m
+[0;32mI (25855) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (25855) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=DRAINING[0m
+[0;32mI (25875) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (25885) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (25885) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=WaterLevel value=28.0[0m
+[0;33mW (25885) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=pH value=20.89[0m
+[0;33mW (25895) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpDrain value=1[0m
+[0;33mW (25905) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpFill value=0[0m
+[0;33mW (25915) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=Mode value=DRAINING[0m
+[0;33mW (25925) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=AutoManual value=0[0m
+[0;33mW (25935) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualDrain value=0[0m
+[0;33mW (25945) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualFill value=0[0m
+[0;32mI (28955) WATER_CTRL: pH=20.89[0m
+[0;32mI (28955) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (28955) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=DRAINING[0m
+[0;32mI (28975) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (28995) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (28995) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=WaterLevel value=28.0[0m
+[0;33mW (28995) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=pH value=20.89[0m
+[0;33mW (29005) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpDrain value=1[0m
+[0;33mW (29015) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpFill value=0[0m
+[0;33mW (29025) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=Mode value=DRAINING[0m
+[0;33mW (29035) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=AutoManual value=0[0m
+[0;33mW (29035) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualDrain value=0[0m
+[0;33mW (29045) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualFill value=0[0m
+[0;32mI (30315) wifi:<ba-add>idx:0 (ifx:0, 7e:76:8d:9d:a8:2a), tid:0, ssn:2, winSize:64[0m
+[0;32mI (31335) esp_netif_handlers: sta ip: 172.20.10.8, mask: 255.255.255.240, gw: 172.20.10.1[0m
+[0;32mI (31335) WIFI_PORTAL: Da ket noi WiFi, IP: 172.20.10.8[0m
+[0;32mI (31865) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (32055) WATER_CTRL: pH=20.89[0m
+[0;32mI (32055) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (32055) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=DRAINING[0m
+[0;32mI (32075) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (32085) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;33mW (32085) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=WaterLevel value=28.0[0m
+[0;33mW (32095) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=pH value=20.89[0m
+[0;33mW (32095) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpDrain value=1[0m
+[0;33mW (32105) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=PumpFill value=0[0m
+[0;33mW (32115) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=Mode value=DRAINING[0m
+[0;33mW (32125) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=AutoManual value=0[0m
+[0;33mW (32135) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualDrain value=0[0m
+[0;33mW (32145) WIFI_PORTAL: Bo qua publish Blynk: connected=0 client=0x3ffca164 datastream=ManualFill value=0[0m
+[0;32mI (32565) WIFI_PORTAL: Blynk MQTT connected[0m
+[0;32mI (35155) WATER_CTRL: pH=20.89[0m
+[0;32mI (35155) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (35155) WATER_CTRL: dist=1.7 cm, level=28.3 cm, mode=DRAINING[0m
+[0;32mI (35175) WATER_CTRL: LCD line 1: Lvl: 28.3 cm    [0m
+[0;32mI (35185) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (35195) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.3 msg_id=1693[0m
+[0;32mI (35195) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=17856[0m
+[0;32mI (35205) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=13646[0m
+[0;32mI (35205) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=29877[0m
+[0;32mI (35215) WIFI_PORTAL: Blynk publish topic=ds/Mode value=DRAINING msg_id=40058[0m
+[0;32mI (35215) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=0 msg_id=6719[0m
+[0;32mI (35225) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=36244[0m
+[0;32mI (35235) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=48350[0m
+[0;32mI (38235) WATER_CTRL: pH=20.89[0m
+[0;32mI (38235) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (38235) WATER_CTRL: dist=2.3 cm, level=27.7 cm, mode=DRAINING[0m
+[0;32mI (38255) WATER_CTRL: LCD line 1: Lvl: 27.7 cm    [0m
+[0;32mI (38265) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (38275) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.7 msg_id=20030[0m
+[0;32mI (38275) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=5963[0m
+[0;32mI (38285) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=21138[0m
+[0;32mI (38285) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=19805[0m
+[0;32mI (38295) WIFI_PORTAL: Blynk publish topic=ds/Mode value=DRAINING msg_id=10148[0m
+[0;32mI (38295) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=0 msg_id=27303[0m
+[0;32mI (38305) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=32959[0m
+[0;32mI (38315) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=22157[0m
+[0;32mI (41315) WATER_CTRL: pH=20.89[0m
+[0;32mI (41315) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (41315) WATER_CTRL: dist=2.3 cm, level=27.7 cm, mode=DRAINING[0m
+[0;32mI (41335) WATER_CTRL: LCD line 1: Lvl: 27.7 cm    [0m
+[0;32mI (41345) WATER_CTRL: LCD line 2: M:DRAIN pH:20.9 [0m
+[0;32mI (41355) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.7 msg_id=5926[0m
+[0;32mI (41355) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=3630[0m
+[0;32mI (41365) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=471[0m
+[0;32mI (41365) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=16207[0m
+[0;32mI (41375) WIFI_PORTAL: Blynk publish topic=ds/Mode value=DRAINING msg_id=48894[0m
+[0;32mI (41375) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=0 msg_id=57274[0m
+[0;32mI (41385) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=16970[0m
+[0;32mI (41395) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=58897[0m
+[0;32mI (42095) WIFI_PORTAL: Blynk downlink topic=downlink/ds/AutoManual data=1[0m
+[0;32mI (42095) WATER_CTRL: Blynk AutoManual=MANUAL[0m
+[0;32mI (43215) WIFI_PORTAL: Blynk downlink topic=downlink/ds/AutoManual data=1[0m
+[0;32mI (43215) WATER_CTRL: Blynk AutoManual=MANUAL[0m
+[0;32mI (44395) WATER_CTRL: pH=20.89[0m
+[0;32mI (44395) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (44395) WATER_CTRL: dist=1.7 cm, level=28.3 cm, mode=MANUAL[0m
+[0;32mI (44415) WATER_CTRL: LCD line 1: Lvl: 28.3 cm    [0m
+[0;32mI (44425) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (44435) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.3 msg_id=43469[0m
+[0;32mI (44435) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=40696[0m
+[0;32mI (44445) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=31388[0m
+[0;32mI (44445) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=37819[0m
+[0;32mI (44455) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=47165[0m
+[0;32mI (44455) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=36992[0m
+[0;32mI (44465) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=18969[0m
+[0;32mI (44475) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=35885[0m
+[0;32mI (47475) WATER_CTRL: pH=20.89[0m
+[0;32mI (47475) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (47475) WATER_CTRL: dist=2.6 cm, level=27.4 cm, mode=MANUAL[0m
+[0;32mI (47495) WATER_CTRL: LCD line 1: Lvl: 27.4 cm    [0m
+[0;32mI (47515) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (47515) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.4 msg_id=28159[0m
+[0;32mI (47525) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=64650[0m
+[0;32mI (47525) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=34118[0m
+[0;32mI (47525) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=14023[0m
+[0;32mI (47535) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=62711[0m
+[0;32mI (47545) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=60811[0m
+[0;32mI (47555) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=8875[0m
+[0;32mI (47555) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=2211[0m
+[0;32mI (50565) WATER_CTRL: pH=20.89[0m
+[0;32mI (50565) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (50565) WATER_CTRL: dist=2.3 cm, level=27.7 cm, mode=MANUAL[0m
+[0;32mI (50585) WATER_CTRL: LCD line 1: Lvl: 27.7 cm    [0m
+[0;32mI (50595) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (50605) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.7 msg_id=19389[0m
+[0;32mI (50605) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=1498[0m
+[0;32mI (50615) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=12326[0m
+[0;32mI (50615) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=16153[0m
+[0;32mI (50625) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=32803[0m
+[0;32mI (50635) WIFI_PORTAL: Blynk downlink topic=downlink/ds/ManualDrain data=1[0m
+[0;32mI (50635) WATER_CTRL: Blynk ManualDrain=ON[0m
+[0;32mI (50645) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=22359[0m
+[0;32mI (50645) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=22607[0m
+[0;32mI (50655) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=16611[0m
+[0;32mI (53655) WATER_CTRL: pH=20.89[0m
+[0;32mI (53655) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (53655) WATER_CTRL: dist=2.3 cm, level=27.7 cm, mode=MANUAL[0m
+[0;32mI (53675) WATER_CTRL: LCD line 1: Lvl: 27.7 cm    [0m
+[0;32mI (53685) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (53695) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.7 msg_id=20389[0m
+[0;32mI (53695) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=56628[0m
+[0;32mI (53705) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=10642[0m
+[0;32mI (53705) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=28667[0m
+[0;32mI (53715) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=14533[0m
+[0;32mI (53725) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=10654[0m
+[0;32mI (53725) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=5709[0m
+[0;32mI (53735) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=50386[0m
+[0;32mI (56735) WATER_CTRL: pH=20.89[0m
+[0;32mI (56735) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (56735) WATER_CTRL: dist=2.3 cm, level=27.7 cm, mode=MANUAL[0m
+[0;32mI (56755) WATER_CTRL: LCD line 1: Lvl: 27.7 cm    [0m
+[0;32mI (56765) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (56775) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.7 msg_id=4171[0m
+[0;32mI (56775) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=46425[0m
+[0;32mI (56785) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=31402[0m
+[0;32mI (56785) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=31592[0m
+[0;32mI (56795) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=26360[0m
+[0;32mI (56795) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=60287[0m
+[0;32mI (56805) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=53640[0m
+[0;32mI (56815) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=33110[0m
+[0;32mI (59815) WATER_CTRL: pH=20.89[0m
+[0;32mI (59815) WATER_CTRL: Bom xa: BAT, Bom cap: TAT[0m
+[0;32mI (59815) WATER_CTRL: dist=3.3 cm, level=26.7 cm, mode=MANUAL[0m
+[0;32mI (59835) WATER_CTRL: LCD line 1: Lvl: 26.7 cm    [0m
+[0;32mI (59845) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (59855) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=26.7 msg_id=22407[0m
+[0;32mI (59855) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=19488[0m
+[0;32mI (59865) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=24193[0m
+[0;32mI (59865) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=46836[0m
+[0;32mI (59875) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=25984[0m
+[0;32mI (59875) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=36098[0m
+[0;32mI (59885) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=50945[0m
+[0;32mI (59895) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=60662[0m
+[0;32mI (61335) WIFI_PORTAL: Blynk downlink topic=downlink/ds/ManualFill data=1[0m
+[0;32mI (61345) WATER_CTRL: Blynk ManualFill=ON[0m
+[0;32mI (62895) WATER_CTRL: pH=20.89[0m
+[0;32mI (62895) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (62895) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (62915) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (62925) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (62935) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=950[0m
+[0;32mI (62935) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=11325[0m
+[0;32mI (62945) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=32576[0m
+[0;32mI (62945) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=51799[0m
+[0;32mI (62955) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=34611[0m
+[0;32mI (62955) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=3737[0m
+[0;32mI (62965) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=11924[0m
+[0;32mI (62975) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=20590[0m
+[0;32mI (65975) WATER_CTRL: pH=20.89[0m
+[0;32mI (65975) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (65975) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (65995) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (66005) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (66015) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=41578[0m
+[0;32mI (66015) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=50756[0m
+[0;32mI (66015) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=39061[0m
+[0;32mI (66025) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=27314[0m
+[0;32mI (66035) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=3826[0m
+[0;32mI (66035) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=25163[0m
+[0;32mI (66045) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=59346[0m
+[0;32mI (66055) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=38151[0m
+[0;32mI (69055) WATER_CTRL: pH=20.89[0m
+[0;32mI (69055) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (69055) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (69075) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (69085) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (69095) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=11071[0m
+[0;32mI (69095) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=15194[0m
+[0;32mI (69105) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=41888[0m
+[0;32mI (69105) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=21969[0m
+[0;32mI (69115) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=47656[0m
+[0;32mI (69115) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=17293[0m
+[0;32mI (69125) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=55871[0m
+[0;32mI (69135) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=47262[0m
+[0;32mI (72135) WATER_CTRL: pH=20.89[0m
+[0;32mI (72135) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (72135) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (72155) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (72165) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (72175) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=298[0m
+[0;32mI (72175) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=52437[0m
+[0;32mI (72185) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=20501[0m
+[0;32mI (72185) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=3220[0m
+[0;32mI (72195) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=17699[0m
+[0;32mI (72195) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=61681[0m
+[0;32mI (72205) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=5696[0m
+[0;32mI (72215) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=792[0m
+[0;32mI (75215) WATER_CTRL: pH=20.89[0m
+[0;32mI (75215) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (75215) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (75235) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (75245) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (75255) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=7430[0m
+[0;32mI (75255) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=3251[0m
+[0;32mI (75265) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=27015[0m
+[0;32mI (75265) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=54615[0m
+[0;32mI (75275) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=60049[0m
+[0;32mI (75275) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=64179[0m
+[0;32mI (75285) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=49715[0m
+[0;32mI (75295) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=61531[0m
+[0;32mI (78295) WATER_CTRL: pH=20.89[0m
+[0;32mI (78295) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (78295) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (78315) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (78325) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (78335) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=60226[0m
+[0;32mI (78345) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=254[0m
+[0;32mI (78345) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=51826[0m
+[0;32mI (78345) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=41542[0m
+[0;32mI (78355) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=32963[0m
+[0;32mI (78365) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=34111[0m
+[0;32mI (78365) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=10630[0m
+[0;32mI (78375) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=62288[0m
+[0;32mI (81385) WATER_CTRL: pH=20.89[0m
+[0;32mI (81385) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (81385) WATER_CTRL: dist=1.7 cm, level=28.3 cm, mode=MANUAL[0m
+[0;32mI (81405) WATER_CTRL: LCD line 1: Lvl: 28.3 cm    [0m
+[0;32mI (81425) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (81425) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.3 msg_id=6448[0m
+[0;32mI (81435) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=45510[0m
+[0;32mI (81435) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=50579[0m
+[0;32mI (81435) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=16012[0m
+[0;32mI (81445) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=40175[0m
+[0;32mI (81455) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=12630[0m
+[0;32mI (81455) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=51336[0m
+[0;32mI (81465) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=7690[0m
+[0;32mI (84475) WATER_CTRL: pH=20.89[0m
+[0;33mW (84505) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (86935) WIFI_PORTAL: Blynk downlink topic=downlink/ds/ManualDrain data=0[0m
+[0;32mI (86945) WATER_CTRL: Blynk ManualDrain=OFF[0m
+[0;32mI (87505) WATER_CTRL: pH=20.89[0m
+[0;32mI (87505) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (87505) WATER_CTRL: dist=1.7 cm, level=28.3 cm, mode=MANUAL[0m
+[0;32mI (87525) WATER_CTRL: LCD line 1: Lvl: 28.3 cm    [0m
+[0;32mI (87535) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (87545) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.3 msg_id=3980[0m
+[0;32mI (87545) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=24940[0m
+[0;32mI (87555) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=59380[0m
+[0;32mI (87555) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=22762[0m
+[0;32mI (87565) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=38801[0m
+[0;32mI (87565) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=50069[0m
+[0;32mI (87575) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=16371[0m
+[0;32mI (87585) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=26696[0m
+[0;32mI (90585) WATER_CTRL: pH=20.89[0m
+[0;32mI (90585) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (90585) WATER_CTRL: dist=2.6 cm, level=27.4 cm, mode=MANUAL[0m
+[0;32mI (90605) WATER_CTRL: LCD line 1: Lvl: 27.4 cm    [0m
+[0;32mI (90625) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (90625) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.4 msg_id=159[0m
+[0;32mI (90635) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=408[0m
+[0;32mI (90635) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=18054[0m
+[0;32mI (90635) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=30730[0m
+[0;32mI (90645) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=4460[0m
+[0;32mI (90655) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=22046[0m
+[0;32mI (90665) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=3365[0m
+[0;32mI (90665) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=7016[0m
+[0;32mI (93675) WATER_CTRL: pH=20.89[0m
+[0;32mI (93675) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (93675) WATER_CTRL: dist=2.6 cm, level=27.4 cm, mode=MANUAL[0m
+[0;32mI (93695) WATER_CTRL: LCD line 1: Lvl: 27.4 cm    [0m
+[0;32mI (93715) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (93715) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.4 msg_id=4419[0m
+[0;32mI (93725) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=44055[0m
+[0;32mI (93725) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=25456[0m
+[0;32mI (93725) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=29420[0m
+[0;32mI (93735) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=59592[0m
+[0;32mI (93745) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=65006[0m
+[0;32mI (93745) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=38483[0m
+[0;32mI (93755) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=9545[0m
+[0;32mI (96765) WATER_CTRL: pH=20.89[0m
+[0;32mI (96765) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (96765) WATER_CTRL: dist=2.6 cm, level=27.4 cm, mode=MANUAL[0m
+[0;32mI (96785) WATER_CTRL: LCD line 1: Lvl: 27.4 cm    [0m
+[0;32mI (96795) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (96805) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.4 msg_id=61228[0m
+[0;32mI (96805) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=64577[0m
+[0;32mI (96815) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=42423[0m
+[0;32mI (96815) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=29033[0m
+[0;32mI (96825) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=13056[0m
+[0;32mI (96835) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=36263[0m
+[0;32mI (96835) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=53071[0m
+[0;32mI (96845) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=27048[0m
+[0;32mI (99845) WATER_CTRL: pH=20.89[0m
+[0;32mI (99845) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (99845) WATER_CTRL: dist=1.7 cm, level=28.3 cm, mode=MANUAL[0m
+[0;32mI (99865) WATER_CTRL: LCD line 1: Lvl: 28.3 cm    [0m
+[0;32mI (99875) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (99885) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.3 msg_id=25751[0m
+[0;32mI (99885) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=44632[0m
+[0;32mI (99895) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=10928[0m
+[0;32mI (99895) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=26231[0m
+[0;32mI (99905) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=6359[0m
+[0;32mI (99905) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=36617[0m
+[0;32mI (99915) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=14127[0m
+[0;32mI (99925) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=43185[0m
+[0;32mI (102925) WATER_CTRL: pH=20.89[0m
+[0;32mI (102925) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (102925) WATER_CTRL: dist=1.7 cm, level=28.3 cm, mode=MANUAL[0m
+[0;32mI (102945) WATER_CTRL: LCD line 1: Lvl: 28.3 cm    [0m
+[0;32mI (102955) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (102965) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.3 msg_id=63768[0m
+[0;32mI (102965) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=6729[0m
+[0;32mI (102975) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=39666[0m
+[0;32mI (102975) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=10089[0m
+[0;32mI (102985) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=56386[0m
+[0;32mI (102985) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=41693[0m
+[0;32mI (102995) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=15002[0m
+[0;32mI (103005) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=41801[0m
+[0;32mI (106005) WATER_CTRL: pH=20.89[0m
+[0;32mI (106005) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (106005) WATER_CTRL: dist=2.9 cm, level=27.1 cm, mode=MANUAL[0m
+[0;32mI (106025) WATER_CTRL: LCD line 1: Lvl: 27.1 cm    [0m
+[0;32mI (106035) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (106045) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.1 msg_id=45055[0m
+[0;32mI (106045) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=62515[0m
+[0;32mI (106055) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=14858[0m
+[0;32mI (106055) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=609[0m
+[0;32mI (106065) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=58837[0m
+[0;32mI (106065) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=31439[0m
+[0;32mI (106075) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=51166[0m
+[0;32mI (106085) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=24884[0m
+[0;32mI (109085) WATER_CTRL: pH=20.89[0m
+[0;32mI (109085) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (109085) WATER_CTRL: dist=2.9 cm, level=27.1 cm, mode=MANUAL[0m
+[0;32mI (109105) WATER_CTRL: LCD line 1: Lvl: 27.1 cm    [0m
+[0;32mI (109115) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (109125) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.1 msg_id=11591[0m
+[0;32mI (109125) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=15808[0m
+[0;32mI (109135) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=36346[0m
+[0;32mI (109135) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=37401[0m
+[0;32mI (109145) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=58930[0m
+[0;32mI (109145) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=40062[0m
+[0;32mI (109155) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=23984[0m
+[0;32mI (109165) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=51929[0m
+[0;32mI (112165) WATER_CTRL: pH=20.89[0m
+[0;32mI (112165) WATER_CTRL: Bom xa: TAT, Bom cap: BAT[0m
+[0;32mI (112165) WATER_CTRL: dist=1.7 cm, level=28.3 cm, mode=MANUAL[0m
+[0;32mI (112185) WATER_CTRL: LCD line 1: Lvl: 28.3 cm    [0m
+[0;32mI (112195) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (112205) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.3 msg_id=35286[0m
+[0;32mI (112215) WIFI_PORTAL: Blynk downlink topic=downlink/ds/ManualFill data=0[0m
+[0;32mI (112215) WATER_CTRL: Blynk ManualFill=OFF[0m
+[0;32mI (112215) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=63863[0m
+[0;32mI (112225) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=44526[0m
+[0;32mI (112225) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=20838[0m
+[0;32mI (112235) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=37395[0m
+[0;32mI (112245) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=28476[0m
+[0;32mI (112245) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=22649[0m
+[0;32mI (112255) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=3026[0m
+[0;32mI (115265) WATER_CTRL: pH=20.89[0m
+[0;32mI (115265) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (115265) WATER_CTRL: dist=1.7 cm, level=28.3 cm, mode=MANUAL[0m
+[0;32mI (115285) WATER_CTRL: LCD line 1: Lvl: 28.3 cm    [0m
+[0;32mI (115305) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (115305) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.3 msg_id=24116[0m
+[0;32mI (115315) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=13248[0m
+[0;32mI (115315) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=5100[0m
+[0;32mI (115325) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=43992[0m
+[0;32mI (115325) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=15998[0m
+[0;32mI (115335) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=33724[0m
+[0;32mI (115345) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=7656[0m
+[0;32mI (115345) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=54403[0m
+[0;32mI (118355) WATER_CTRL: pH=20.89[0m
+[0;32mI (118355) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (118355) WATER_CTRL: dist=2.3 cm, level=27.7 cm, mode=MANUAL[0m
+[0;32mI (118375) WATER_CTRL: LCD line 1: Lvl: 27.7 cm    [0m
+[0;32mI (118385) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (118395) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.7 msg_id=65085[0m
+[0;32mI (118395) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=53354[0m
+[0;32mI (118405) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=35881[0m
+[0;32mI (118405) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=47035[0m
+[0;32mI (118415) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=41450[0m
+[0;32mI (118425) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=61038[0m
+[0;32mI (118425) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=41561[0m
+[0;32mI (118435) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=8276[0m
+[0;32mI (121445) WATER_CTRL: pH=20.89[0m
+[0;32mI (121445) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (121445) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (121465) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (121475) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (121485) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=57918[0m
+[0;32mI (121485) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=24794[0m
+[0;32mI (121495) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=26006[0m
+[0;32mI (121495) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=33026[0m
+[0;32mI (121505) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=51657[0m
+[0;32mI (121515) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=38282[0m
+[0;32mI (121515) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=15803[0m
+[0;32mI (121525) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=18306[0m
+[0;32mI (124525) WATER_CTRL: pH=20.89[0m
+[0;32mI (124525) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (124525) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (124545) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (124555) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (124565) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=13432[0m
+[0;32mI (124565) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=51882[0m
+[0;32mI (124575) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=49620[0m
+[0;32mI (124575) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=48381[0m
+[0;32mI (124585) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=4551[0m
+[0;32mI (124585) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=24600[0m
+[0;32mI (124595) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=2310[0m
+[0;32mI (124605) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=47384[0m
+[0;32mI (127605) WATER_CTRL: pH=20.89[0m
+[0;32mI (127605) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (127605) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (127625) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (127635) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (127645) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=10965[0m
+[0;32mI (127645) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=26026[0m
+[0;32mI (127655) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=26124[0m
+[0;32mI (127655) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=22672[0m
+[0;32mI (127665) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=2065[0m
+[0;32mI (127665) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=1285[0m
+[0;32mI (127675) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=16736[0m
+[0;32mI (127685) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=26884[0m
+[0;32mI (130685) WATER_CTRL: pH=20.89[0m
+[0;32mI (130685) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (130685) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (130705) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (130715) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (130725) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=35965[0m
+[0;32mI (130725) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=47408[0m
+[0;32mI (130735) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=40822[0m
+[0;32mI (130735) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=42984[0m
+[0;32mI (130745) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=26905[0m
+[0;32mI (130745) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=4746[0m
+[0;32mI (130755) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=43171[0m
+[0;32mI (130765) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=31549[0m
+[0;32mI (133765) WATER_CTRL: pH=20.89[0m
+[0;32mI (133765) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (133765) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (133785) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (133795) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (133805) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=35437[0m
+[0;32mI (133805) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=44169[0m
+[0;32mI (133805) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=59228[0m
+[0;32mI (133815) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=7260[0m
+[0;32mI (133825) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=31641[0m
+[0;32mI (133825) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=62791[0m
+[0;32mI (133835) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=10416[0m
+[0;32mI (133845) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=6190[0m
+[0;32mI (136845) WATER_CTRL: pH=20.89[0m
+[0;32mI (136845) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (136845) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (136865) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (136875) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (136885) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=23486[0m
+[0;32mI (136885) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=35665[0m
+[0;32mI (136895) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=58607[0m
+[0;32mI (136895) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=29615[0m
+[0;32mI (136905) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=23947[0m
+[0;32mI (136905) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=25836[0m
+[0;32mI (136915) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=59480[0m
+[0;32mI (136925) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=40835[0m
+[0;32mI (139925) WATER_CTRL: pH=20.89[0m
+[0;32mI (139925) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (139925) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (139945) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (139955) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (139965) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=64364[0m
+[0;32mI (139965) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=941[0m
+[0;32mI (139975) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=54991[0m
+[0;32mI (139975) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=50824[0m
+[0;32mI (139985) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=62563[0m
+[0;32mI (139985) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=23030[0m
+[0;32mI (139995) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=30500[0m
+[0;32mI (140005) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=56500[0m
+[0;32mI (143005) WATER_CTRL: pH=20.89[0m
+[0;32mI (143005) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (143005) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (143025) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (143035) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (143045) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=40485[0m
+[0;32mI (143045) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=18454[0m
+[0;32mI (143055) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=42264[0m
+[0;32mI (143055) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=6418[0m
+[0;32mI (143065) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=41317[0m
+[0;32mI (143065) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=49836[0m
+[0;32mI (143075) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=51538[0m
+[0;32mI (143085) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=19512[0m
+[0;32mI (146085) WATER_CTRL: pH=20.89[0m
+[0;32mI (146085) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (146085) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (146105) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (146115) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (146125) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=10431[0m
+[0;32mI (146135) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=59988[0m
+[0;32mI (146135) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=29514[0m
+[0;32mI (146135) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=3119[0m
+[0;32mI (146145) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=24763[0m
+[0;32mI (146155) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=9561[0m
+[0;32mI (146155) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=25868[0m
+[0;32mI (146165) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=16814[0m
+[0;32mI (149175) WATER_CTRL: pH=20.89[0m
+[0;32mI (149175) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (149175) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (149195) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (149215) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (149215) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=16400[0m
+[0;32mI (149225) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=28802[0m
+[0;32mI (149225) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=23824[0m
+[0;32mI (149225) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=15690[0m
+[0;32mI (149235) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=16499[0m
+[0;32mI (149245) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=38238[0m
+[0;32mI (149255) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=47531[0m
+[0;32mI (149255) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=34108[0m
+[0;32mI (152265) WATER_CTRL: pH=20.89[0m
+[0;32mI (152265) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (152265) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (152285) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (152295) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (152305) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=31715[0m
+[0;32mI (152305) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=35953[0m
+[0;32mI (152315) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=38598[0m
+[0;32mI (152315) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=56593[0m
+[0;32mI (152325) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=1579[0m
+[0;32mI (152325) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=64043[0m
+[0;32mI (152335) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=17398[0m
+[0;32mI (152345) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=39058[0m
+[0;32mI (155345) WATER_CTRL: pH=20.89[0m
+[0;32mI (155345) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (155345) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (155365) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (155375) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (155385) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=20787[0m
+[0;32mI (155385) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=34365[0m
+[0;32mI (155395) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=56103[0m
+[0;32mI (155395) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=44640[0m
+[0;32mI (155405) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=32676[0m
+[0;32mI (155405) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=50883[0m
+[0;32mI (155415) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=31906[0m
+[0;32mI (155425) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=19613[0m
+[0;32mI (158425) WATER_CTRL: pH=20.89[0m
+[0;32mI (158425) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (158425) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (158445) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (158455) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (158465) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=40865[0m
+[0;32mI (158465) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=20237[0m
+[0;32mI (158475) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=30211[0m
+[0;32mI (158475) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=39880[0m
+[0;32mI (158485) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=22332[0m
+[0;32mI (158485) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=48788[0m
+[0;32mI (158495) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=31211[0m
+[0;32mI (158505) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=62356[0m
+[0;32mI (161505) WATER_CTRL: pH=20.89[0m
+[0;32mI (161505) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (161505) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (161525) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (161535) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (161545) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=10261[0m
+[0;32mI (161545) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=34952[0m
+[0;32mI (161545) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=62382[0m
+[0;32mI (161555) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=37930[0m
+[0;32mI (161565) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=59177[0m
+[0;32mI (161565) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=30976[0m
+[0;32mI (161575) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=32086[0m
+[0;32mI (161585) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=48222[0m
+[0;32mI (164585) WATER_CTRL: pH=20.80[0m
+[0;32mI (164585) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (164585) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (164605) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (164615) WATER_CTRL: LCD line 2: M:MAN   pH:20.8 [0m
+[0;32mI (164625) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=39845[0m
+[0;32mI (164625) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.80 msg_id=38396[0m
+[0;32mI (164635) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=42555[0m
+[0;32mI (164635) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=9683[0m
+[0;32mI (164645) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=37020[0m
+[0;32mI (164655) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=32842[0m
+[0;32mI (164655) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=22785[0m
+[0;32mI (164665) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=1054[0m
+[0;32mI (167665) WATER_CTRL: pH=20.89[0m
+[0;32mI (167665) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (167665) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (167685) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (167695) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (167705) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=50897[0m
+[0;32mI (167705) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=23004[0m
+[0;32mI (167705) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=45432[0m
+[0;32mI (167715) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=62911[0m
+[0;32mI (167725) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=21850[0m
+[0;32mI (167725) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=58853[0m
+[0;32mI (167735) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=41865[0m
+[0;32mI (167745) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=20967[0m
+[0;32mI (170745) WATER_CTRL: pH=20.89[0m
+[0;32mI (170745) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (170745) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (170765) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (170775) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (170785) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=51463[0m
+[0;32mI (170785) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=53997[0m
+[0;32mI (170785) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=11904[0m
+[0;32mI (170795) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=4992[0m
+[0;32mI (170805) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=26813[0m
+[0;32mI (170805) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=17875[0m
+[0;32mI (170815) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=30701[0m
+[0;32mI (170825) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=23923[0m
+[0;32mI (173825) WATER_CTRL: pH=20.82[0m
+[0;32mI (173825) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (173825) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (173845) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (173855) WATER_CTRL: LCD line 2: M:MAN   pH:20.8 [0m
+[0;32mI (173865) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=34981[0m
+[0;32mI (173865) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.82 msg_id=15037[0m
+[0;32mI (173875) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=22887[0m
+[0;32mI (173875) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=7838[0m
+[0;32mI (173885) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=35527[0m
+[0;32mI (173885) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=11091[0m
+[0;32mI (173895) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=34492[0m
+[0;32mI (173905) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=39840[0m
+[0;32mI (176905) WATER_CTRL: pH=20.89[0m
+[0;32mI (176905) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (176905) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (176925) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (176935) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (176945) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=27967[0m
+[0;32mI (176955) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=29360[0m
+[0;32mI (176955) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=3904[0m
+[0;32mI (176955) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=34221[0m
+[0;32mI (176965) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=4793[0m
+[0;32mI (176975) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=54475[0m
+[0;32mI (176975) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=14492[0m
+[0;32mI (176985) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=12020[0m
+[0;32mI (179995) WATER_CTRL: pH=20.89[0m
+[0;32mI (179995) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (179995) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (180015) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (180035) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (180035) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=13147[0m
+[0;32mI (180045) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=12293[0m
+[0;32mI (180045) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=20387[0m
+[0;32mI (180045) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=51424[0m
+[0;32mI (180055) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=49063[0m
+[0;32mI (180065) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=22094[0m
+[0;32mI (180075) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=59927[0m
+[0;32mI (180075) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=22221[0m
+[0;32mI (183085) WATER_CTRL: pH=20.89[0m
+[0;32mI (183085) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (183085) WATER_CTRL: dist=25.4 cm, level=4.6 cm, mode=MANUAL[0m
+[0;32mI (183105) WATER_CTRL: LCD line 1: Lvl:  4.6 cm    [0m
+[0;32mI (183115) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (183125) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=4.6 msg_id=34212[0m
+[0;32mI (183125) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=18369[0m
+[0;32mI (183135) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=53883[0m
+[0;32mI (183135) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=57127[0m
+[0;32mI (183145) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=60777[0m
+[0;32mI (183155) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=38728[0m
+[0;32mI (183155) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=36660[0m
+[0;32mI (183165) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=24575[0m
+[0;32mI (186165) WATER_CTRL: pH=20.89[0m
+[0;32mI (186165) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (186165) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (186185) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (186195) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (186205) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=63849[0m
+[0;32mI (186205) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=4377[0m
+[0;32mI (186215) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=62174[0m
+[0;32mI (186215) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=14297[0m
+[0;32mI (186225) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=64926[0m
+[0;32mI (186225) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=9463[0m
+[0;32mI (186235) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=27351[0m
+[0;32mI (186245) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=30772[0m
+[0;32mI (189245) WATER_CTRL: pH=20.89[0m
+[0;32mI (189245) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (189245) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (189265) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (189275) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (189285) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=32812[0m
+[0;32mI (189285) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=8636[0m
+[0;32mI (189285) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=13616[0m
+[0;32mI (189295) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=23013[0m
+[0;32mI (189305) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=21132[0m
+[0;32mI (189305) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=44631[0m
+[0;32mI (189315) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=56019[0m
+[0;32mI (189325) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=6907[0m
+[0;32mI (192325) WATER_CTRL: pH=20.89[0m
+[0;32mI (192325) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (192325) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (192345) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (192355) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (192365) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=17183[0m
+[0;32mI (192365) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=12344[0m
+[0;32mI (192375) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=34957[0m
+[0;32mI (192375) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=44853[0m
+[0;32mI (192385) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=58713[0m
+[0;32mI (192385) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=1987[0m
+[0;32mI (192395) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=47956[0m
+[0;32mI (192405) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=35178[0m
+[0;32mI (195405) WATER_CTRL: pH=20.89[0m
+[0;32mI (195405) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (195405) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (195425) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (195435) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (195445) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=47143[0m
+[0;32mI (195445) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=51344[0m
+[0;32mI (195455) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=8866[0m
+[0;32mI (195455) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=46921[0m
+[0;32mI (195465) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=12028[0m
+[0;32mI (195465) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=35658[0m
+[0;32mI (195475) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=49370[0m
+[0;32mI (195485) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=56623[0m
+[0;32mI (198485) WATER_CTRL: pH=20.89[0m
+[0;32mI (198485) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (198485) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (198505) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (198515) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (198525) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=49139[0m
+[0;32mI (198525) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=11120[0m
+[0;32mI (198535) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=18442[0m
+[0;32mI (198535) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=25550[0m
+[0;32mI (198545) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=8049[0m
+[0;32mI (198555) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=39330[0m
+[0;32mI (198555) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=44540[0m
+[0;32mI (198565) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=42532[0m
+[0;32mI (201565) WATER_CTRL: pH=20.89[0m
+[0;32mI (201565) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (201565) WATER_CTRL: dist=2.3 cm, level=27.7 cm, mode=MANUAL[0m
+[0;32mI (201585) WATER_CTRL: LCD line 1: Lvl: 27.7 cm    [0m
+[0;32mI (201595) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (201605) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.7 msg_id=16366[0m
+[0;32mI (201605) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=63617[0m
+[0;32mI (201605) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=49225[0m
+[0;32mI (201615) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=57574[0m
+[0;32mI (201625) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=29952[0m
+[0;32mI (201625) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=4156[0m
+[0;32mI (201635) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=46030[0m
+[0;32mI (201645) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=670[0m
+[0;32mI (204645) WATER_CTRL: pH=20.89[0m
+[0;32mI (204645) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (204645) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (204665) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (204675) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (204685) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=60045[0m
+[0;32mI (204685) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=38176[0m
+[0;32mI (204695) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=29976[0m
+[0;32mI (204695) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=51487[0m
+[0;32mI (204705) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=41672[0m
+[0;32mI (204705) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=41880[0m
+[0;32mI (204715) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=56670[0m
+[0;32mI (204725) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=17366[0m
+[0;32mI (207725) WATER_CTRL: pH=20.89[0m
+[0;32mI (207725) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (207725) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (207745) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (207755) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (207765) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=62379[0m
+[0;32mI (207765) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=10893[0m
+[0;32mI (207775) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=52704[0m
+[0;32mI (207775) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=64508[0m
+[0;32mI (207785) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=61432[0m
+[0;32mI (207795) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=29342[0m
+[0;32mI (207795) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=55661[0m
+[0;32mI (207805) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=10689[0m
+[0;32mI (210805) WATER_CTRL: pH=20.89[0m
+[0;32mI (210805) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (210805) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (210825) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (210845) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (210845) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=34398[0m
+[0;32mI (210855) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=64498[0m
+[0;32mI (210855) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=26202[0m
+[0;32mI (210855) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=2631[0m
+[0;32mI (210865) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=38394[0m
+[0;32mI (210875) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=357[0m
+[0;32mI (210875) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=20194[0m
+[0;32mI (210885) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=7785[0m
+[0;32mI (213895) WATER_CTRL: pH=20.89[0m
+[0;32mI (213895) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (213895) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (213915) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (213935) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (213935) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=60207[0m
+[0;32mI (213945) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=2689[0m
+[0;32mI (213945) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=47432[0m
+[0;32mI (213945) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=53639[0m
+[0;32mI (213955) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=32106[0m
+[0;32mI (213965) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=28706[0m
+[0;32mI (213975) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=25358[0m
+[0;32mI (213975) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=14489[0m
+[0;32mI (216985) WATER_CTRL: pH=20.89[0m
+[0;32mI (216985) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (216985) WATER_CTRL: dist=1.7 cm, level=28.3 cm, mode=MANUAL[0m
+[0;32mI (217005) WATER_CTRL: LCD line 1: Lvl: 28.3 cm    [0m
+[0;32mI (217015) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (217025) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.3 msg_id=57515[0m
+[0;32mI (217025) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=11629[0m
+[0;32mI (217035) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=18742[0m
+[0;32mI (217035) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=59212[0m
+[0;32mI (217045) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=17663[0m
+[0;32mI (217045) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=49391[0m
+[0;32mI (217055) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=43886[0m
+[0;32mI (217065) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=48865[0m
+[0;32mI (220065) WATER_CTRL: pH=20.89[0m
+[0;32mI (220065) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (220065) WATER_CTRL: dist=1.7 cm, level=28.3 cm, mode=MANUAL[0m
+[0;32mI (220085) WATER_CTRL: LCD line 1: Lvl: 28.3 cm    [0m
+[0;32mI (220095) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (220105) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.3 msg_id=26187[0m
+[0;32mI (220105) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=6058[0m
+[0;32mI (220105) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=9066[0m
+[0;32mI (220115) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=48611[0m
+[0;32mI (220125) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=6630[0m
+[0;32mI (220125) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=40576[0m
+[0;32mI (220135) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=3205[0m
+[0;32mI (220145) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=2794[0m
+[0;32mI (223145) WATER_CTRL: pH=20.89[0m
+[0;32mI (223145) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (223145) WATER_CTRL: dist=2.6 cm, level=27.4 cm, mode=MANUAL[0m
+[0;32mI (223165) WATER_CTRL: LCD line 1: Lvl: 27.4 cm    [0m
+[0;32mI (223175) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (223185) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=27.4 msg_id=50590[0m
+[0;32mI (223185) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=31508[0m
+[0;32mI (223185) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=49650[0m
+[0;32mI (223195) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=50826[0m
+[0;32mI (223205) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=8142[0m
+[0;32mI (223205) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=39853[0m
+[0;32mI (223215) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=41085[0m
+[0;32mI (223225) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=17350[0m
+[0;32mI (226225) WATER_CTRL: pH=20.84[0m
+[0;32mI (226225) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (226225) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (226245) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (226255) WATER_CTRL: LCD line 2: M:MAN   pH:20.8 [0m
+[0;32mI (226265) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=50722[0m
+[0;32mI (226265) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.84 msg_id=22577[0m
+[0;32mI (226275) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=52432[0m
+[0;32mI (226275) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=11236[0m
+[0;32mI (226285) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=29255[0m
+[0;32mI (226285) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=58894[0m
+[0;32mI (226295) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=24552[0m
+[0;32mI (226305) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=9771[0m
+[0;32mI (229305) WATER_CTRL: pH=20.89[0m
+[0;32mI (229305) WATER_CTRL: Bom xa: TAT, Bom cap: TAT[0m
+[0;32mI (229305) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (229325) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (229335) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (229345) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=45420[0m
+[0;32mI (229345) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=34759[0m
+[0;32mI (229355) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=0 msg_id=51307[0m
+[0;32mI (229355) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=0 msg_id=63540[0m
+[0;32mI (229365) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=56641[0m
+[0;32mI (229375) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=56409[0m
+[0;32mI (229375) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=0 msg_id=41353[0m
+[0;32mI (229385) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=0 msg_id=37755[0m
+[0;32mI (231225) WIFI_PORTAL: Blynk downlink topic=downlink/ds/ManualDrain data=1[0m
+[0;32mI (231225) WATER_CTRL: Blynk ManualDrain=ON[0m
+[0;32mI (232035) WIFI_PORTAL: Blynk downlink topic=downlink/ds/ManualFill data=1[0m
+[0;32mI (232035) WATER_CTRL: Blynk ManualFill=ON[0m
+[0;32mI (232385) WATER_CTRL: pH=20.89[0m
+[0;32mI (232385) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (232385) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (232405) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (232415) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (232425) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=64527[0m
+[0;32mI (232425) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=54097[0m
+[0;32mI (232425) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=31431[0m
+[0;32mI (232435) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=50269[0m
+[0;32mI (232445) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=20563[0m
+[0;32mI (232445) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=61101[0m
+[0;32mI (232455) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=43171[0m
+[0;32mI (232465) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=37751[0m
+[0;32mI (235465) WATER_CTRL: pH=20.89[0m
+[0;32mI (235465) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (235465) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (235485) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (235495) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (235505) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=57237[0m
+[0;32mI (235505) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=39377[0m
+[0;32mI (235515) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=8264[0m
+[0;32mI (235515) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=51813[0m
+[0;32mI (235525) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=20061[0m
+[0;32mI (235525) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=56347[0m
+[0;32mI (235535) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=45334[0m
+[0;32mI (235545) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=16438[0m
+[0;32mI (238545) WATER_CTRL: pH=20.89[0m
+[0;32mI (238545) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (238545) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (238565) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (238575) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (238585) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=4265[0m
+[0;32mI (238585) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=15148[0m
+[0;32mI (238595) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=54225[0m
+[0;32mI (238595) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=16262[0m
+[0;32mI (238605) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=14406[0m
+[0;32mI (238605) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=64274[0m
+[0;32mI (238615) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=36633[0m
+[0;32mI (238625) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=62928[0m
+[0;32mI (241625) WATER_CTRL: pH=20.89[0m
+[0;32mI (241625) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (241625) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (241645) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (241665) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (241665) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=48807[0m
+[0;32mI (241675) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=56369[0m
+[0;32mI (241675) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=43823[0m
+[0;32mI (241675) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=908[0m
+[0;32mI (241685) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=2947[0m
+[0;32mI (241695) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=11990[0m
+[0;32mI (241695) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=29662[0m
+[0;32mI (241705) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=28620[0m
+[0;32mI (244715) WATER_CTRL: pH=20.89[0m
+[0;32mI (244715) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (244715) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (244735) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (244755) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (244755) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=25100[0m
+[0;32mI (244765) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=4130[0m
+[0;32mI (244765) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=971[0m
+[0;32mI (244765) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=36189[0m
+[0;32mI (244775) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=7512[0m
+[0;32mI (244785) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=27025[0m
+[0;32mI (244785) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=26369[0m
+[0;32mI (244795) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=6807[0m
+[0;32mI (247805) WATER_CTRL: pH=20.89[0m
+[0;32mI (247805) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (247805) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (247825) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (247835) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (247845) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=14871[0m
+[0;32mI (247845) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=17065[0m
+[0;32mI (247855) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=2129[0m
+[0;32mI (247855) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=53577[0m
+[0;32mI (247865) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=45568[0m
+[0;32mI (247875) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=54083[0m
+[0;32mI (247875) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=7112[0m
+[0;32mI (247885) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=5751[0m
+[0;32mI (250885) WATER_CTRL: pH=20.89[0m
+[0;32mI (250885) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (250885) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (250905) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (250915) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (250925) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=36162[0m
+[0;32mI (250925) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=1586[0m
+[0;32mI (250935) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=38534[0m
+[0;32mI (250935) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=12448[0m
+[0;32mI (250945) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=14891[0m
+[0;32mI (250945) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=9823[0m
+[0;32mI (250955) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=37246[0m
+[0;32mI (250965) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=15736[0m
+[0;32mI (253965) WATER_CTRL: pH=20.89[0m
+[0;32mI (253965) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (253965) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (253985) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (253995) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (254005) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=19316[0m
+[0;32mI (254005) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=19640[0m
+[0;32mI (254015) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=35709[0m
+[0;32mI (254015) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=49250[0m
+[0;32mI (254025) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=43130[0m
+[0;32mI (254025) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=36217[0m
+[0;32mI (254035) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=18710[0m
+[0;32mI (254045) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=17414[0m
+[0;32mI (257045) WATER_CTRL: pH=20.89[0m
+[0;32mI (257045) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (257045) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (257065) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (257075) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (257085) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=29917[0m
+[0;32mI (257085) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=36752[0m
+[0;32mI (257095) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=49530[0m
+[0;32mI (257095) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=30572[0m
+[0;32mI (257105) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=15696[0m
+[0;32mI (257105) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=4039[0m
+[0;32mI (257115) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=58072[0m
+[0;32mI (257125) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=29940[0m
+[0;32mI (260125) WATER_CTRL: pH=20.89[0m
+[0;32mI (260125) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (260125) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (260145) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (260155) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (260165) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=10429[0m
+[0;32mI (260165) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=37586[0m
+[0;32mI (260175) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=63340[0m
+[0;32mI (260175) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=54060[0m
+[0;32mI (260185) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=1609[0m
+[0;32mI (260185) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=63397[0m
+[0;32mI (260195) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=18325[0m
+[0;32mI (260205) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=12869[0m
+[0;32mI (263205) WATER_CTRL: pH=20.89[0m
+[0;32mI (263205) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (263205) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (263225) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (263235) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (263245) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=38951[0m
+[0;32mI (263245) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=28245[0m
+[0;32mI (263255) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=14473[0m
+[0;32mI (263255) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=6377[0m
+[0;32mI (263265) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=29761[0m
+[0;32mI (263265) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=17494[0m
+[0;32mI (263275) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=60261[0m
+[0;32mI (263285) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=3364[0m
+[0;32mI (266285) WATER_CTRL: pH=20.89[0m
+[0;32mI (266285) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (266285) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (266305) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (266315) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (266325) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=28421[0m
+[0;32mI (266325) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=48603[0m
+[0;32mI (266335) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=33776[0m
+[0;32mI (266335) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=21760[0m
+[0;32mI (266345) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=31716[0m
+[0;32mI (266345) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=46325[0m
+[0;32mI (266355) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=45168[0m
+[0;32mI (266365) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=37830[0m
+[0;32mI (269365) WATER_CTRL: pH=20.89[0m
+[0;32mI (269365) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (269365) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (269385) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (269395) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (269405) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=20147[0m
+[0;32mI (269405) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=61528[0m
+[0;32mI (269415) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=49924[0m
+[0;32mI (269415) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=30662[0m
+[0;32mI (269425) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=48739[0m
+[0;32mI (269425) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=2942[0m
+[0;32mI (269435) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=56588[0m
+[0;32mI (269445) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=46606[0m
+[0;32mI (272445) WATER_CTRL: pH=20.89[0m
+[0;32mI (272445) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (272445) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (272465) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (272475) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (272485) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=34248[0m
+[0;32mI (272495) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=20419[0m
+[0;32mI (272495) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=10739[0m
+[0;32mI (272495) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=57784[0m
+[0;32mI (272505) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=3128[0m
+[0;32mI (272515) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=63823[0m
+[0;32mI (272515) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=63663[0m
+[0;32mI (272525) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=19771[0m
+[0;32mI (275535) WATER_CTRL: pH=20.89[0m
+[0;32mI (275535) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (275535) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (275555) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (275575) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (275575) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=55122[0m
+[0;32mI (275585) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=15522[0m
+[0;32mI (275585) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=57759[0m
+[0;32mI (275595) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=38318[0m
+[0;32mI (275595) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=16900[0m
+[0;32mI (275605) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=35701[0m
+[0;32mI (275615) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=65133[0m
+[0;32mI (275615) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=24729[0m
+[0;32mI (278625) WATER_CTRL: pH=20.89[0m
+[0;33mW (278655) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (281655) WATER_CTRL: pH=20.89[0m
+[0;32mI (281655) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (281655) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (281675) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (281685) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (281695) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=31829[0m
+[0;32mI (281695) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=33583[0m
+[0;32mI (281705) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=38009[0m
+[0;32mI (281705) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=64464[0m
+[0;32mI (281715) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=45381[0m
+[0;32mI (281715) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=61007[0m
+[0;32mI (281725) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=28085[0m
+[0;32mI (281735) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=26299[0m
+[0;32mI (284735) WATER_CTRL: pH=20.89[0m
+[0;32mI (284735) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (284735) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (284755) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (284765) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (284775) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=36147[0m
+[0;32mI (284775) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=1969[0m
+[0;32mI (284785) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=20986[0m
+[0;32mI (284785) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=43388[0m
+[0;32mI (284795) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=1178[0m
+[0;32mI (284805) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=31348[0m
+[0;32mI (284805) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=3895[0m
+[0;32mI (284815) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=45712[0m
+[0;32mI (287825) WATER_CTRL: pH=20.89[0m
+[0;32mI (287825) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (287825) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (287845) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (287865) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (287865) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=8140[0m
+[0;32mI (287875) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=1408[0m
+[0;32mI (287875) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=52187[0m
+[0;32mI (287875) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=59867[0m
+[0;32mI (287885) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=64390[0m
+[0;32mI (287895) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=17525[0m
+[0;32mI (287905) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=11341[0m
+[0;32mI (287905) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=25275[0m
+[0;32mI (290915) WATER_CTRL: pH=20.89[0m
+[0;32mI (290915) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (290915) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (290935) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (290945) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (290955) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=14681[0m
+[0;32mI (290955) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=33174[0m
+[0;32mI (290965) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=25673[0m
+[0;32mI (290965) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=64508[0m
+[0;32mI (290975) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=37440[0m
+[0;32mI (290985) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=4937[0m
+[0;32mI (290985) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=12611[0m
+[0;32mI (290995) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=10980[0m
+[0;32mI (293995) WATER_CTRL: pH=20.89[0m
+[0;32mI (293995) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (293995) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (294015) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (294025) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (294035) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=3746[0m
+[0;32mI (294035) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=977[0m
+[0;32mI (294045) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=25415[0m
+[0;32mI (294045) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=63385[0m
+[0;32mI (294055) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=50165[0m
+[0;32mI (294055) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=6083[0m
+[0;32mI (294065) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=40518[0m
+[0;32mI (294075) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=14438[0m
+[0;32mI (297075) WATER_CTRL: pH=20.89[0m
+[0;32mI (297075) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (297075) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (297095) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (297105) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (297115) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=3438[0m
+[0;32mI (297115) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=21981[0m
+[0;32mI (297125) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=13426[0m
+[0;32mI (297125) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=39249[0m
+[0;32mI (297135) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=40372[0m
+[0;32mI (297135) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=56030[0m
+[0;32mI (297145) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=471[0m
+[0;32mI (297155) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=58941[0m
+[0;32mI (300155) WATER_CTRL: pH=20.89[0m
+[0;32mI (300155) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (300155) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (300175) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (300185) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (300195) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=27907[0m
+[0;32mI (300195) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=35043[0m
+[0;32mI (300195) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=15787[0m
+[0;32mI (300205) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=35523[0m
+[0;32mI (300215) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=24025[0m
+[0;32mI (300215) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=14632[0m
+[0;32mI (300225) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=40843[0m
+[0;32mI (300235) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=26796[0m
+[0;32mI (303235) WATER_CTRL: pH=20.89[0m
+[0;32mI (303235) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (303235) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (303255) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (303265) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (303275) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=42620[0m
+[0;32mI (303275) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=6880[0m
+[0;32mI (303285) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=22581[0m
+[0;32mI (303285) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=31314[0m
+[0;32mI (303295) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=41483[0m
+[0;32mI (303295) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=52694[0m
+[0;32mI (303305) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=42773[0m
+[0;32mI (303315) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=62222[0m
+[0;32mI (306315) WATER_CTRL: pH=20.89[0m
+[0;32mI (306315) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (306315) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (306335) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (306345) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (306355) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=12997[0m
+[0;32mI (306355) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=6180[0m
+[0;32mI (306365) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=30422[0m
+[0;32mI (306365) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=26209[0m
+[0;32mI (306375) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=9353[0m
+[0;32mI (306375) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=63183[0m
+[0;32mI (306385) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=10621[0m
+[0;32mI (306395) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=28367[0m
+[0;32mI (309395) WATER_CTRL: pH=20.89[0m
+[0;32mI (309395) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (309395) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (309415) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (309425) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (309435) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=43425[0m
+[0;32mI (309435) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=37939[0m
+[0;32mI (309435) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=53256[0m
+[0;32mI (309445) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=56300[0m
+[0;32mI (309455) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=6124[0m
+[0;32mI (309455) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=57417[0m
+[0;32mI (309465) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=26560[0m
+[0;32mI (309475) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=48603[0m
+[0;32mI (312475) WATER_CTRL: pH=20.89[0m
+[0;32mI (312475) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (312475) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (312495) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (312505) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (312515) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=31088[0m
+[0;32mI (312515) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=30233[0m
+[0;32mI (312525) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=13266[0m
+[0;32mI (312525) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=57631[0m
+[0;32mI (312535) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=14327[0m
+[0;32mI (312535) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=12101[0m
+[0;32mI (312545) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=14605[0m
+[0;32mI (312555) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=44669[0m
+[0;32mI (315555) WATER_CTRL: pH=20.89[0m
+[0;32mI (315555) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (315555) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (315575) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (315585) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (315595) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=39136[0m
+[0;32mI (315605) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=39134[0m
+[0;32mI (315605) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=28748[0m
+[0;32mI (315605) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=24335[0m
+[0;32mI (315615) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=49320[0m
+[0;32mI (315625) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=18476[0m
+[0;32mI (315625) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=15805[0m
+[0;32mI (315635) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=65314[0m
+[0;32mI (318645) WATER_CTRL: pH=20.89[0m
+[0;32mI (318645) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (318645) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (318665) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (318685) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (318685) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=25307[0m
+[0;32mI (318695) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=23780[0m
+[0;32mI (318695) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=64340[0m
+[0;32mI (318705) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=61034[0m
+[0;32mI (318705) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=37667[0m
+[0;32mI (318715) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=42577[0m
+[0;32mI (318725) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=30817[0m
+[0;32mI (318725) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=5979[0m
+[0;32mI (321735) WATER_CTRL: pH=20.89[0m
+[0;33mW (321765) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (324765) WATER_CTRL: pH=20.89[0m
+[0;32mI (324765) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (324765) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (324785) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (324795) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (324805) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=31916[0m
+[0;32mI (324805) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=9313[0m
+[0;32mI (324815) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=6344[0m
+[0;32mI (324815) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=23292[0m
+[0;32mI (324825) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=20170[0m
+[0;32mI (324825) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=39143[0m
+[0;32mI (324835) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=15490[0m
+[0;32mI (324845) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=50811[0m
+[0;32mI (327845) WATER_CTRL: pH=20.89[0m
+[0;32mI (327845) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (327845) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (327865) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (327885) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (327885) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=15886[0m
+[0;32mI (327895) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=55513[0m
+[0;32mI (327895) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=37652[0m
+[0;32mI (327895) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=35544[0m
+[0;32mI (327905) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=49567[0m
+[0;32mI (327915) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=16893[0m
+[0;32mI (327925) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=29543[0m
+[0;32mI (327925) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=11298[0m
+[0;32mI (330935) WATER_CTRL: pH=20.89[0m
+[0;32mI (330935) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (330935) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (330955) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (330975) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (330975) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=11534[0m
+[0;32mI (330985) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=8025[0m
+[0;32mI (330985) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=14974[0m
+[0;32mI (330985) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=60954[0m
+[0;32mI (330995) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=46401[0m
+[0;32mI (331005) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=41102[0m
+[0;32mI (331015) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=56707[0m
+[0;32mI (331015) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=46030[0m
+[0;32mI (334025) WATER_CTRL: pH=20.89[0m
+[0;32mI (334025) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (334025) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (334045) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (334055) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (334065) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=1082[0m
+[0;32mI (334065) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=48216[0m
+[0;32mI (334075) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=14279[0m
+[0;32mI (334075) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=39266[0m
+[0;32mI (334085) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=60965[0m
+[0;32mI (334095) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=22973[0m
+[0;32mI (334095) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=41279[0m
+[0;32mI (334105) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=42720[0m
+[0;32mI (337105) WATER_CTRL: pH=20.89[0m
+[0;32mI (337105) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (337105) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (337125) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (337135) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (337145) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=16700[0m
+[0;32mI (337145) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=13294[0m
+[0;32mI (337155) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=21618[0m
+[0;32mI (337155) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=11641[0m
+[0;32mI (337165) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=59457[0m
+[0;32mI (337165) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=3790[0m
+[0;32mI (337175) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=10402[0m
+[0;32mI (337185) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=61205[0m
+[0;32mI (340185) WATER_CTRL: pH=20.89[0m
+[0;32mI (340185) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (340185) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (340205) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (340215) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (340225) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=5441[0m
+[0;32mI (340225) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=56826[0m
+[0;32mI (340235) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=53762[0m
+[0;32mI (340235) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=1773[0m
+[0;32mI (340245) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=11619[0m
+[0;32mI (340245) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=25910[0m
+[0;32mI (340255) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=30362[0m
+[0;32mI (340265) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=32211[0m
+[0;32mI (343265) WATER_CTRL: pH=20.89[0m
+[0;32mI (343265) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (343265) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (343285) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (343295) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (343305) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=60770[0m
+[0;32mI (343305) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=44640[0m
+[0;32mI (343315) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=58598[0m
+[0;32mI (343315) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=38954[0m
+[0;32mI (343325) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=19448[0m
+[0;32mI (343325) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=43803[0m
+[0;32mI (343335) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=24373[0m
+[0;32mI (343345) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=27034[0m
+[0;32mI (346345) WATER_CTRL: pH=20.89[0m
+[0;32mI (346345) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (346345) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (346365) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (346375) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (346385) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=40702[0m
+[0;32mI (346385) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=17242[0m
+[0;32mI (346395) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=52833[0m
+[0;32mI (346395) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=48303[0m
+[0;32mI (346405) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=45093[0m
+[0;32mI (346405) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=33525[0m
+[0;32mI (346415) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=63918[0m
+[0;32mI (346425) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=16214[0m
+[0;32mI (349425) WATER_CTRL: pH=20.89[0m
+[0;32mI (349425) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (349425) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (349445) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (349455) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (349465) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=34711[0m
+[0;32mI (349465) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=16669[0m
+[0;32mI (349465) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=21943[0m
+[0;32mI (349475) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=10205[0m
+[0;32mI (349485) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=38078[0m
+[0;32mI (349495) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=41235[0m
+[0;32mI (349495) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=46714[0m
+[0;32mI (349505) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=12414[0m
+[0;32mI (352505) WATER_CTRL: pH=20.89[0m
+[0;32mI (352505) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (352505) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (352525) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (352535) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (352545) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=10410[0m
+[0;32mI (352545) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=45368[0m
+[0;32mI (352555) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=49294[0m
+[0;32mI (352555) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=17063[0m
+[0;32mI (352565) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=46401[0m
+[0;32mI (352565) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=4923[0m
+[0;32mI (352575) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=35983[0m
+[0;32mI (352585) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=23764[0m
+[0;32mI (355585) WATER_CTRL: pH=20.89[0m
+[0;32mI (355585) WATER_CTRL: Bom xa: BAT, Bom cap: BAT[0m
+[0;32mI (355585) WATER_CTRL: dist=2.0 cm, level=28.0 cm, mode=MANUAL[0m
+[0;32mI (355605) WATER_CTRL: LCD line 1: Lvl: 28.0 cm    [0m
+[0;32mI (355615) WATER_CTRL: LCD line 2: M:MAN   pH:20.9 [0m
+[0;32mI (355625) WIFI_PORTAL: Blynk publish topic=ds/WaterLevel value=28.0 msg_id=58103[0m
+[0;32mI (355635) WIFI_PORTAL: Blynk publish topic=ds/pH value=20.89 msg_id=28610[0m
+[0;32mI (355635) WIFI_PORTAL: Blynk publish topic=ds/PumpDrain value=1 msg_id=5867[0m
+[0;32mI (355635) WIFI_PORTAL: Blynk publish topic=ds/PumpFill value=1 msg_id=1130[0m
+[0;32mI (355645) WIFI_PORTAL: Blynk publish topic=ds/Mode value=MANUAL msg_id=19012[0m
+[0;32mI (355655) WIFI_PORTAL: Blynk publish topic=ds/AutoManual value=1 msg_id=26283[0m
+[0;32mI (355655) WIFI_PORTAL: Blynk publish topic=ds/ManualDrain value=1 msg_id=5253[0m
+[0;32mI (355665) WIFI_PORTAL: Blynk publish topic=ds/ManualFill value=1 msg_id=37125[0m

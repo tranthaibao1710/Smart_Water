@@ -1,0 +1,20 @@
+fatal: detected dubious ownership in repository at 'C:/Espressif/frameworks/esp-idf-v5.4.3'
+'C:/Espressif/frameworks/esp-idf-v5.4.3' is owned by:
+	BUILTIN/Administrators (S-1-5-32-544)
+but the current user is:
+	BAOTHAI/FPTSHOP (S-1-5-21-2873788338-2924817327-1102334542-1001)
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory C:/Espressif/frameworks/esp-idf-v5.4.3
+CMake Error at C:/Espressif/frameworks/esp-idf-v5.4.3/tools/cmake/build.cmake:328 (message):
+  Failed to resolve component 'i2c' required by component 'lcd': unknown
+  name.
+Call Stack (most recent call first):
+  C:/Espressif/frameworks/esp-idf-v5.4.3/tools/cmake/build.cmake:371 (__build_resolve_and_add_req)
+  C:/Espressif/frameworks/esp-idf-v5.4.3/tools/cmake/build.cmake:372 (__build_expand_requirements)
+  C:/Espressif/frameworks/esp-idf-v5.4.3/tools/cmake/build.cmake:684 (__build_expand_requirements)
+  C:/Espressif/frameworks/esp-idf-v5.4.3/tools/cmake/project.cmake:722 (idf_build_process)
+  CMakeLists.txt:8 (project)
+
+
+ninja: error: rebuilding 'build.ninja': subcommand failed

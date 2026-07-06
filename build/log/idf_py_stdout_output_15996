@@ -1,0 +1,863 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_Rts Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=32dcch (208332) map[0m
+[0;32mI (160) esp_image: segment 1: paddr=00042df4 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00046de8 vaddr=40080000 size=09230h ( 37424) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a4b08h (674568) map[0m
+[0;32mI (412) esp_image: segment 4: paddr=000f4b30 vaddr=40089230 size=0fd50h ( 64848) load[0m
+[0;32mI (437) esp_image: segment 5: paddr=00104888 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (450) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (460) cpu_start: Multicore app[0m
+[0;32mI (469) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (469) app_init: Project name:     iot[0m
+[0;32mI (472) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 27 2026 18:36:26[0m
+[0;32mI (481) app_init: ELF file SHA256:  104d239e5...[0m
+[0;32mI (485) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (490) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (502) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (513) heap_init: At 3FFB8768 len 00027898 (158 KiB): DRAM[0m
+[0;32mI (518) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (524) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (529) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (536) spi_flash: detected chip: generic[0m
+[0;32mI (538) spi_flash: flash io: dio[0m
+[0;33mW (541) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (553) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (564) main_task: Started on CPU0[0m
+[0;32mI (574) main_task: Calling app_main()[0m
+[0;32mI (604) WIFI_PORTAL: Dang ket noi WiFi SSID: ipx[0m
+[0;32mI (614) wifi:wifi driver task: 3ffc07b8, prio:23, stack:6656, core=0[0m
+[0;32mI (624) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (624) wifi:wifi certification version: v7.0[0m
+[0;32mI (634) wifi:config NVS flash: enabled[0m
+[0;32mI (634) wifi:config nano formatting: disabled[0m
+[0;32mI (634) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (634) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (644) wifi:Init management short buffer num: 32[0m
+[0;32mI (644) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (654) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (654) wifi:Init static rx buffer num: 10[0m
+[0;32mI (654) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (664) wifi_init: rx ba win: 6[0m
+[0;32mI (664) wifi_init: accept mbox: 6[0m
+[0;32mI (664) wifi_init: tcpip mbox: 32[0m
+[0;32mI (674) wifi_init: udp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp tx win: 5760[0m
+[0;32mI (684) wifi_init: tcp rx win: 5760[0m
+[0;32mI (684) wifi_init: tcp mss: 1440[0m
+[0;32mI (684) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (694) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (694) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (724) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (804) wifi:mode : sta (78:1c:3c:b7:7e:c0)[0m
+[0;32mI (814) wifi:enable tsf[0m
+[0;32mI (814) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (814) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (894) gpio: GPIO[5]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (894) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (894) WATER_CTRL: pH=20.89[0m
+[0;32mI (904) WATER_CTRL: dist=62.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (1944) WATER_CTRL: pH=20.89[0m
+[0;32mI (1954) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (2984) WATER_CTRL: pH=20.89[0m
+[0;32mI (2994) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (3234) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (4024) WATER_CTRL: pH=20.89[0m
+[0;32mI (4034) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (5064) WATER_CTRL: pH=20.89[0m
+[0;32mI (5074) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (5644) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (6104) WATER_CTRL: pH=20.89[0m
+[0;32mI (6114) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (7144) WATER_CTRL: pH=20.89[0m
+[0;32mI (7154) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (8064) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (8184) WATER_CTRL: pH=20.89[0m
+[0;32mI (8194) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (9224) WATER_CTRL: pH=20.89[0m
+[0;32mI (9234) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (10264) WATER_CTRL: pH=20.89[0m
+[0;32mI (10274) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (10484) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (11304) WATER_CTRL: pH=20.89[0m
+[0;32mI (11314) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (12344) WATER_CTRL: pH=20.89[0m
+[0;32mI (12354) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (12894) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (13384) WATER_CTRL: pH=20.89[0m
+[0;32mI (13394) WATER_CTRL: dist=150.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (14424) WATER_CTRL: pH=20.89[0m
+[0;32mI (14434) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (15314) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (15464) WATER_CTRL: pH=20.89[0m
+[0;32mI (15474) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (16504) WATER_CTRL: pH=20.89[0m
+[0;32mI (16514) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (17544) WATER_CTRL: pH=20.89[0m
+[0;32mI (17554) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (17734) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (18584) WATER_CTRL: pH=20.89[0m
+[0;32mI (18594) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (19624) WATER_CTRL: pH=20.89[0m
+[0;32mI (19634) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (20144) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (20664) WATER_CTRL: pH=20.89[0m
+[0;32mI (20674) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (20764) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (20764) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (22044) wifi:state: auth -> init (0x600)[0m
+[0;32mI (22064) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (22064) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (22074) WATER_CTRL: pH=20.89[0m
+[0;32mI (22084) WATER_CTRL: dist=161.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (23114) WATER_CTRL: pH=20.89[0m
+[0;32mI (23124) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (24154) WATER_CTRL: pH=20.89[0m
+[0;32mI (24164) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (24484) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (24494) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (24494) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (25244) wifi:state: auth -> init (0x600)[0m
+[0;32mI (25244) WATER_CTRL: pH=20.89[0m
+[0;32mI (25254) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (25254) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (25264) WATER_CTRL: dist=213.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (26294) WATER_CTRL: pH=20.89[0m
+[0;32mI (26304) WATER_CTRL: dist=161.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (27334) WATER_CTRL: pH=20.89[0m
+[0;32mI (27344) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (27674) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (27684) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (27684) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (28424) WATER_CTRL: pH=20.89[0m
+[0;32mI (28444) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (28964) wifi:state: auth -> init (0x600)[0m
+[0;32mI (28974) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (28974) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (29474) WATER_CTRL: pH=20.89[0m
+[0;32mI (29484) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (30514) WATER_CTRL: pH=20.89[0m
+[0;32mI (30524) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;33mW (31394) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (31404) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (31404) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (32144) wifi:state: auth -> init (0x600)[0m
+[0;32mI (32144) WATER_CTRL: pH=20.89[0m
+[0;32mI (32154) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (32154) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (32164) WATER_CTRL: dist=244.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (33194) WATER_CTRL: pH=20.89[0m
+[0;32mI (33204) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (34234) WATER_CTRL: pH=20.89[0m
+[0;32mI (34244) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (34574) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (34584) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (34584) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (35314) WATER_CTRL: pH=20.89[0m
+[0;32mI (35334) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (35864) wifi:state: auth -> init (0x600)[0m
+[0;32mI (35874) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (35874) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (36364) WATER_CTRL: pH=20.89[0m
+[0;32mI (36374) WATER_CTRL: dist=140.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (37404) WATER_CTRL: pH=20.89[0m
+[0;32mI (37414) WATER_CTRL: dist=162.2 cm, level=0.0 cm, mode=1[0m
+[0;33mW (38294) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (38304) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (38304) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (39064) wifi:state: auth -> init (0x600)[0m
+[0;32mI (39064) WATER_CTRL: pH=20.89[0m
+[0;32mI (39074) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (39074) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (39084) WATER_CTRL: dist=261.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (40114) WATER_CTRL: pH=20.89[0m
+[0;32mI (40124) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (41154) WATER_CTRL: pH=20.89[0m
+[0;32mI (41164) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (41494) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (41514) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (41514) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (42254) WATER_CTRL: pH=20.89[0m
+[0;32mI (42264) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (42784) wifi:state: auth -> init (0x600)[0m
+[0;32mI (42804) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (42804) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (43294) WATER_CTRL: pH=20.89[0m
+[0;32mI (43304) WATER_CTRL: dist=139.4 cm, level=0.0 cm, mode=1[0m
+[0;32mI (44334) WATER_CTRL: pH=20.89[0m
+[0;32mI (44344) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (45224) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (45234) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (45234) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (45974) WATER_CTRL: pH=20.89[0m
+[0;32mI (45994) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (47024) WATER_CTRL: pH=20.89[0m
+[0;32mI (47034) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (48064) WATER_CTRL: pH=20.89[0m
+[0;32mI (48074) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (49104) WATER_CTRL: pH=20.89[0m
+[0;32mI (49114) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (49974) wifi:state: auth -> init (0x200)[0m
+[0;32mI (49984) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (49984) WIFI_PORTAL: WiFi mat ket noi, reason=2 (unknown), dang thu ket noi lai[0m
+[0;32mI (50144) WATER_CTRL: pH=20.89[0m
+[0;32mI (50154) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (51184) WATER_CTRL: pH=20.89[0m
+[0;32mI (51194) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (52224) WATER_CTRL: pH=20.89[0m
+[0;32mI (52234) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (52404) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (52414) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (52414) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (53264) WATER_CTRL: pH=20.89[0m
+[0;32mI (53274) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (53694) wifi:state: auth -> init (0x600)[0m
+[0;32mI (53704) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (53704) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (54734) WATER_CTRL: pH=20.89[0m
+[0;32mI (54744) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (55774) WATER_CTRL: pH=20.89[0m
+[0;32mI (55784) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (56124) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (56134) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (56134) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (56864) wifi:state: auth -> init (0x600)[0m
+[0;32mI (56874) WATER_CTRL: pH=20.89[0m
+[0;32mI (56884) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (56884) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (56894) WATER_CTRL: dist=299.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (57924) WATER_CTRL: pH=20.89[0m
+[0;32mI (57934) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (58964) WATER_CTRL: pH=20.89[0m
+[0;32mI (58974) WATER_CTRL: dist=161.9 cm, level=0.0 cm, mode=1[0m
+[0;33mW (59304) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (59314) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (59314) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (60064) WATER_CTRL: pH=20.89[0m
+[0;32mI (60074) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (60614) wifi:state: auth -> init (0x600)[0m
+[0;32mI (60624) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (60624) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (61114) WATER_CTRL: pH=20.89[0m
+[0;32mI (61124) WATER_CTRL: dist=153.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (62154) WATER_CTRL: pH=20.89[0m
+[0;32mI (62164) WATER_CTRL: dist=161.9 cm, level=0.0 cm, mode=1[0m
+[0;33mW (63044) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (63054) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (63054) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (63794) wifi:state: auth -> init (0x600)[0m
+[0;32mI (63794) WATER_CTRL: pH=20.89[0m
+[0;32mI (63804) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (63804) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (63814) WATER_CTRL: dist=0.4 cm, level=29.6 cm, mode=0[0m
+[0;32mI (64844) WATER_CTRL: pH=20.89[0m
+[0;32mI (64854) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (65884) WATER_CTRL: pH=20.89[0m
+[0;32mI (65894) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (66224) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (66234) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (66234) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (66964) WATER_CTRL: pH=20.89[0m
+[0;32mI (66984) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (67504) wifi:state: auth -> init (0x600)[0m
+[0;32mI (67514) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (67514) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (68014) WATER_CTRL: pH=20.89[0m
+[0;32mI (68024) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (69054) WATER_CTRL: pH=20.89[0m
+[0;32mI (69064) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (69934) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (69944) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (69944) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (70674) wifi:state: auth -> init (0x600)[0m
+[0;32mI (70684) WATER_CTRL: pH=20.89[0m
+[0;32mI (70694) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (70694) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (70704) WATER_CTRL: dist=277.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (71734) WATER_CTRL: pH=20.89[0m
+[0;32mI (71744) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (72774) WATER_CTRL: pH=20.89[0m
+[0;32mI (72784) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (73114) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (73124) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (73124) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (73854) WATER_CTRL: pH=20.89[0m
+[0;32mI (73874) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (74394) wifi:state: auth -> init (0x600)[0m
+[0;32mI (74414) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (74414) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (74904) WATER_CTRL: pH=20.89[0m
+[0;32mI (74914) WATER_CTRL: dist=136.5 cm, level=0.0 cm, mode=1[0m
+[0;32mI (75944) WATER_CTRL: pH=20.89[0m
+[0;32mI (75954) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (76834) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (76844) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (76844) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (77574) wifi:state: auth -> init (0x600)[0m
+[0;32mI (77584) WATER_CTRL: pH=20.89[0m
+[0;32mI (77594) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (77594) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (77604) WATER_CTRL: dist=278.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (78634) WATER_CTRL: pH=20.89[0m
+[0;32mI (78644) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (79674) WATER_CTRL: pH=20.89[0m
+[0;32mI (79684) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (80014) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (80024) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (80024) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (80754) WATER_CTRL: pH=20.89[0m
+[0;32mI (80774) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (81294) wifi:state: auth -> init (0x600)[0m
+[0;32mI (81314) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (81314) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (81804) WATER_CTRL: pH=20.89[0m
+[0;32mI (81814) WATER_CTRL: dist=138.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (82844) WATER_CTRL: pH=20.89[0m
+[0;32mI (82854) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (83734) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (83744) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (83744) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (84484) wifi:state: auth -> init (0x600)[0m
+[0;32mI (84484) WATER_CTRL: pH=20.89[0m
+[0;32mI (84494) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (84494) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;33mW (84514) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (85514) WATER_CTRL: pH=20.89[0m
+[0;32mI (85524) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (86554) WATER_CTRL: pH=20.89[0m
+[0;32mI (86564) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (86914) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (86924) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (86924) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (87684) WATER_CTRL: pH=20.89[0m
+[0;32mI (87694) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (88224) wifi:state: auth -> init (0x600)[0m
+[0;32mI (88234) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (88234) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (88724) WATER_CTRL: pH=20.89[0m
+[0;32mI (88734) WATER_CTRL: dist=137.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (89764) WATER_CTRL: pH=20.89[0m
+[0;32mI (89774) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (90654) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (90664) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (90664) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (91454) wifi:state: auth -> init (0x600)[0m
+[0;32mI (91454) WATER_CTRL: pH=20.89[0m
+[0;32mI (91464) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (91464) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;33mW (91484) WATER_CTRL: Khong doc duoc HC-SR04[0m
+[0;32mI (92484) WATER_CTRL: pH=20.89[0m
+[0;32mI (92494) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (93524) WATER_CTRL: pH=20.89[0m
+[0;32mI (93534) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (93884) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (93894) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (93894) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (94634) WATER_CTRL: pH=20.89[0m
+[0;32mI (94644) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (95164) wifi:state: auth -> init (0x600)[0m
+[0;32mI (95184) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (95184) WIFI_PORTAL: WiFi mat ket noi, reason=202 (auth failed), dang thu ket noi lai[0m
+[0;32mI (95674) WATER_CTRL: pH=20.89[0m
+[0;32mI (95684) WATER_CTRL: dist=138.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (96714) WATER_CTRL: pH=20.89[0m
+[0;32mI (96724) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (97604) WIFI_PORTAL: WiFi mat ket noi, reason=205 (unknown), dang thu ket noi lai[0m
+[0;32mI (97754) WATER_CTRL: pH=20.89[0m
+[0;32mI (97764) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (98794) WATER_CTRL: pH=20.89[0m
+[0;32mI (98804) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (99834) WATER_CTRL: pH=20.89[0m
+[0;32mI (99844) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (100024) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (100034) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (100034) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (100874) WATER_CTRL: pH=20.89[0m
+[0;32mI (100884) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (101914) WATER_CTRL: pH=20.89[0m
+[0;32mI (101924) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (102954) WATER_CTRL: pH=20.89[0m
+[0;32mI (102964) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (103994) WATER_CTRL: pH=20.89[0m
+[0;32mI (104004) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (104764) wifi:state: auth -> init (0x200)[0m
+[0;32mI (104774) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (104774) WIFI_PORTAL: WiFi mat ket noi, reason=2 (unknown), dang thu ket noi lai[0m
+[0;32mI (105034) WATER_CTRL: pH=20.89[0m
+[0;32mI (105044) WATER_CTRL: dist=162.2 cm, level=0.0 cm, mode=1[0m
+[0;32mI (106074) WATER_CTRL: pH=20.89[0m
+[0;32mI (106084) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (107114) WATER_CTRL: pH=20.89[0m
+[0;32mI (107124) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (107194) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (108154) WATER_CTRL: pH=20.89[0m
+[0;32mI (108164) WATER_CTRL: dist=180.4 cm, level=0.0 cm, mode=1[0m
+[0;32mI (109194) WATER_CTRL: pH=20.89[0m
+[0;32mI (109204) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (109614) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (110234) WATER_CTRL: pH=20.89[0m
+[0;32mI (110244) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (111274) WATER_CTRL: pH=20.89[0m
+[0;32mI (111284) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (112024) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (112314) WATER_CTRL: pH=20.89[0m
+[0;32mI (112324) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (113354) WATER_CTRL: pH=20.89[0m
+[0;32mI (113364) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (114394) WATER_CTRL: pH=20.89[0m
+[0;32mI (114404) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (114444) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (115434) WATER_CTRL: pH=20.89[0m
+[0;32mI (115444) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+Guru Meditation Error: Core  0 panic'ed (Interrupt wdt timeout on CPU0). 
+
+Core  0 register dump:
+PC      : 0x400855e8  PS      : 0x00050034  A0      : 0x4008351c  A1      : 0x3ffb1ff0  
+A2      : 0x3ffc8004  A3      : 0x00000400  A4      : 0x3ffc8818  A5      : 0x3ff53000  
+A6      : 0x00000000  A7      : 0x00002000  A8      : 0x00000000  A9      : 0x3ffb0880  
+A10     : 0x3ffc8804  A11     : 0x00000001  A12     : 0x8008b855  A13     : 0x3ffba8f0  
+A14     : 0x00000003  A15     : 0x00060a23  SAR     : 0x00000016  EXCCAUSE: 0x00000005  
+EXCVADDR: 0x00000000  LBEG    : 0x4000c2e0  LEND    : 0x4000c2f6  LCOUNT  : 0x00000000  
+Core  0 was running in ISR context:
+EPC1    : 0x400d3f3f  EPC2    : 0x00000000  EPC3    : 0x00000000  EPC4    : 0x400855e8
+
+
+Backtrace: 0x400855e5:0x3ffb1ff0 0x40083519:0x3ffb2040 0x40085509:0x3ffba910 0x400e5779:0x3ffba950 0x400da0a1:0x3ffba990 0x400da0c7:0x3ffba9b0 0x400da144:0x3ffba9d0 0x400d9da2:0x3ffba9f0 0x40172a6b:0x3ffbaa60 0x4008b4d9:0x3ffbaa90
+
+
+Core  1 register dump:
+PC      : 0x40088a5a  PS      : 0x00060734  A0      : 0x800d3dd6  A1      : 0x3ffbb640  
+A2      : 0x00000000  A3      : 0x00000000  A4      : 0x3ffaf7c0  A5      : 0x3ffaf7a0  
+A6      : 0x40081f50  A7      : 0x00000001  A8      : 0x800e0516  A9      : 0x3ffbb600  
+A10     : 0x00000000  A11     : 0x00000000  A12     : 0x3ffaf7a0  A13     : 0x3ffaf780  
+A14     : 0x00000001  A15     : 0x3ffafdf8  SAR     : 0x00000000  EXCCAUSE: 0x00000005  
+EXCVADDR: 0x00000000  LBEG    : 0x00000000  LEND    : 0x00000000  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x40088a57:0x3ffbb640 0x400d3dd3:0x3ffbb660 0x4008c571:0x3ffbb680 0x4008b4d9:0x3ffbb6a0
+
+
+
+
+ELF file SHA256: 104d239e5
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=32dcch (208332) map[0m
+[0;32mI (160) esp_image: segment 1: paddr=00042df4 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00046de8 vaddr=40080000 size=09230h ( 37424) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a4b08h (674568) map[0m
+[0;32mI (412) esp_image: segment 4: paddr=000f4b30 vaddr=40089230 size=0fd50h ( 64848) load[0m
+[0;32mI (437) esp_image: segment 5: paddr=00104888 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (450) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (460) cpu_start: Multicore app[0m
+[0;32mI (469) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (469) app_init: Project name:     iot[0m
+[0;32mI (472) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 27 2026 18:36:26[0m
+[0;32mI (481) app_init: ELF file SHA256:  104d239e5...[0m
+[0;32mI (485) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (490) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (502) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (513) heap_init: At 3FFB8768 len 00027898 (158 KiB): DRAM[0m
+[0;32mI (518) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (524) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (529) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (536) spi_flash: detected chip: generic[0m
+[0;32mI (538) spi_flash: flash io: dio[0m
+[0;33mW (541) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (553) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (564) main_task: Started on CPU0[0m
+[0;32mI (574) main_task: Calling app_main()[0m
+[0;32mI (604) WIFI_PORTAL: Dang ket noi WiFi SSID: ipx[0m
+[0;32mI (614) wifi:wifi driver task: 3ffc07b8, prio:23, stack:6656, core=0[0m
+[0;32mI (624) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (624) wifi:wifi certification version: v7.0[0m
+[0;32mI (624) wifi:config NVS flash: enabled[0m
+[0;32mI (634) wifi:config nano formatting: disabled[0m
+[0;32mI (634) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (634) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (644) wifi:Init management short buffer num: 32[0m
+[0;32mI (644) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (654) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (654) wifi:Init static rx buffer num: 10[0m
+[0;32mI (654) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (664) wifi_init: rx ba win: 6[0m
+[0;32mI (664) wifi_init: accept mbox: 6[0m
+[0;32mI (664) wifi_init: tcpip mbox: 32[0m
+[0;32mI (674) wifi_init: udp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp tx win: 5760[0m
+[0;32mI (684) wifi_init: tcp rx win: 5760[0m
+[0;32mI (684) wifi_init: tcp mss: 1440[0m
+[0;32mI (684) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (694) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (694) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (724) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (804) wifi:mode : sta (78:1c:3c:b7:7e:c0)[0m
+[0;32mI (804) wifi:enable tsf[0m
+[0;32mI (814) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (814) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+Guru Meditation Error: Core  0 panic'ed (Interrupt wdt timeout on CPU0). 
+
+Core  0 register dump:
+PC      : 0x400834ec  PS      : 0x00050034  A0      : 0x4008550c  A1      : 0x3ffb2040  
+A2      : 0x00000100  A3      : 0x3ffba910  A4      : 0x000000ff  A5      : 0x3ffb1ff0  
+A6      : 0x3ffc7eb4  A7      : 0x00000400  A8      : 0x3ffc81b0  A9      : 0x3ff53000  
+A10     : 0x00000000  A11     : 0x00002000  A12     : 0x00000000  A13     : 0x3ffb0880  
+A14     : 0x3ffc819c  A15     : 0x00000001  SAR     : 0x00000019  EXCCAUSE: 0x00000005  
+EXCVADDR: 0x00000000  LBEG    : 0x4000c2e0  LEND    : 0x4000c2f6  LCOUNT  : 0x00000000  
+Core  0 was running in ISR context:
+EPC1    : 0x400d3f3f  EPC2    : 0x00000000  EPC3    : 0x00000000  EPC4    : 0x400834ec
+
+
+Backtrace: 0x400834e9:0x3ffb2040 0x40085509:0x3ffba910 0x400e5779:0x3ffba950 0x400da0a1:0x3ffba990 0x400da118:0x3ffba9b0 0x400da1f4:0x3ffba9d0 0x400d9ba9:0x3ffba9f0 0x40172a6b:0x3ffbaa60 0x4008b4d9:0x3ffbaa90
+
+
+Core  1 register dump:
+PC      : 0x40088a5a  PS      : 0x00060734  A0      : 0x800d3dd6  A1      : 0x3ffbb640  
+A2      : 0x00000000  A3      : 0x00000000  A4      : 0x3ffaf7c0  A5      : 0x3ffaf7a0  
+A6      : 0x40081f50  A7      : 0x00000001  A8      : 0x800e0516  A9      : 0x3ffbb600  
+A10     : 0x00000000  A11     : 0x00000000  A12     : 0x3ffaf7a0  A13     : 0x3ffaf780  
+A14     : 0x00000001  A15     : 0x3ffafdf8  SAR     : 0x00000000  EXCCAUSE: 0x00000005  
+EXCVADDR: 0x00000000  LBEG    : 0x00000000  LEND    : 0x00000000  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x40088a57:0x3ffbb640 0x400d3dd3:0x3ffbb660 0x4008c571:0x3ffbb680 0x4008b4d9:0x3ffbb6a0
+
+
+
+
+ELF file SHA256: 104d239e5
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 22 2026 22:05:42[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=32dcch (208332) map[0m
+[0;32mI (160) esp_image: segment 1: paddr=00042df4 vaddr=3ffb0000 size=03fech ( 16364) load[0m
+[0;32mI (167) esp_image: segment 2: paddr=00046de8 vaddr=40080000 size=09230h ( 37424) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a4b08h (674568) map[0m
+[0;32mI (412) esp_image: segment 4: paddr=000f4b30 vaddr=40089230 size=0fd50h ( 64848) load[0m
+[0;32mI (437) esp_image: segment 5: paddr=00104888 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (450) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (460) cpu_start: Multicore app[0m
+[0;32mI (469) cpu_start: Pro cpu start user code[0m
+[0;32mI (469) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (469) app_init: Application information:[0m
+[0;32mI (469) app_init: Project name:     iot[0m
+[0;32mI (472) app_init: App version:      1[0m
+[0;32mI (476) app_init: Compile time:     Apr 27 2026 18:36:26[0m
+[0;32mI (481) app_init: ELF file SHA256:  104d239e5...[0m
+[0;32mI (485) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (490) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (494) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (498) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (502) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (508) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (513) heap_init: At 3FFB8768 len 00027898 (158 KiB): DRAM[0m
+[0;32mI (518) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (524) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (529) heap_init: At 40098F80 len 00007080 (28 KiB): IRAM[0m
+[0;32mI (536) spi_flash: detected chip: generic[0m
+[0;32mI (538) spi_flash: flash io: dio[0m
+[0;33mW (541) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (553) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (564) main_task: Started on CPU0[0m
+[0;32mI (574) main_task: Calling app_main()[0m
+[0;32mI (604) WIFI_PORTAL: Dang ket noi WiFi SSID: ipx[0m
+[0;32mI (614) wifi:wifi driver task: 3ffc07b8, prio:23, stack:6656, core=0[0m
+[0;32mI (624) wifi:wifi firmware version: e8ce6e2[0m
+[0;32mI (624) wifi:wifi certification version: v7.0[0m
+[0;32mI (624) wifi:config NVS flash: enabled[0m
+[0;32mI (634) wifi:config nano formatting: disabled[0m
+[0;32mI (634) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (634) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (644) wifi:Init management short buffer num: 32[0m
+[0;32mI (644) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (654) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (654) wifi:Init static rx buffer num: 10[0m
+[0;32mI (654) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (664) wifi_init: rx ba win: 6[0m
+[0;32mI (664) wifi_init: accept mbox: 6[0m
+[0;32mI (664) wifi_init: tcpip mbox: 32[0m
+[0;32mI (674) wifi_init: udp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp mbox: 6[0m
+[0;32mI (674) wifi_init: tcp tx win: 5760[0m
+[0;32mI (684) wifi_init: tcp rx win: 5760[0m
+[0;32mI (684) wifi_init: tcp mss: 1440[0m
+[0;32mI (684) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (694) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (694) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (704) phy_init: phy_version 4861,b71b5ad,Aug  5 2025,11:16:06[0m
+[0;32mI (784) wifi:mode : sta (78:1c:3c:b7:7e:c0)[0m
+[0;32mI (784) wifi:enable tsf[0m
+[0;32mI (794) gpio: GPIO[16]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (794) gpio: GPIO[17]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (874) gpio: GPIO[5]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (874) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (874) WATER_CTRL: pH=20.89[0m
+[0;32mI (884) WATER_CTRL: dist=63.0 cm, level=0.0 cm, mode=1[0m
+[0;32mI (1924) WATER_CTRL: pH=20.89[0m
+[0;32mI (1934) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (2964) WATER_CTRL: pH=18.74[0m
+[0;32mI (2974) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (3204) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (4004) WATER_CTRL: pH=15.08[0m
+[0;32mI (4014) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (5044) WATER_CTRL: pH=16.56[0m
+[0;32mI (5054) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;33mW (5624) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (6084) WATER_CTRL: pH=20.89[0m
+[0;32mI (6094) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (7124) WATER_CTRL: pH=20.89[0m
+[0;32mI (7134) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (8044) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (8164) WATER_CTRL: pH=20.89[0m
+[0;32mI (8174) WATER_CTRL: dist=138.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (9204) WATER_CTRL: pH=20.89[0m
+[0;32mI (9214) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (10244) WATER_CTRL: pH=20.89[0m
+[0;32mI (10254) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (10454) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (11284) WATER_CTRL: pH=20.89[0m
+[0;32mI (11294) WATER_CTRL: dist=162.1 cm, level=0.0 cm, mode=1[0m
+[0;32mI (12324) WATER_CTRL: pH=18.50[0m
+[0;32mI (12334) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (12874) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (13364) WATER_CTRL: pH=15.15[0m
+[0;32mI (13374) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (14404) WATER_CTRL: pH=20.85[0m
+[0;32mI (14414) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;33mW (15294) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (15444) WATER_CTRL: pH=20.89[0m
+[0;32mI (15454) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (16484) WATER_CTRL: pH=20.89[0m
+[0;32mI (16494) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (17524) WATER_CTRL: pH=20.89[0m
+[0;32mI (17534) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (17704) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (18564) WATER_CTRL: pH=20.89[0m
+[0;32mI (18574) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (19604) WATER_CTRL: pH=20.55[0m
+[0;32mI (19614) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (20124) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (20644) WATER_CTRL: pH=14.35[0m
+[0;32mI (20654) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (21684) WATER_CTRL: pH=15.64[0m
+[0;32mI (21694) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (22534) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (22724) WATER_CTRL: pH=20.89[0m
+[0;32mI (22734) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (23764) WATER_CTRL: pH=20.89[0m
+[0;32mI (23774) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (24804) WATER_CTRL: pH=20.89[0m
+[0;32mI (24814) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (24954) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (25844) WATER_CTRL: pH=20.87[0m
+[0;32mI (25854) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (26884) WATER_CTRL: pH=14.29[0m
+[0;32mI (26894) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (27374) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (27924) WATER_CTRL: pH=15.80[0m
+[0;32mI (27934) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (28964) WATER_CTRL: pH=20.89[0m
+[0;32mI (28974) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (29784) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (30004) WATER_CTRL: pH=20.89[0m
+[0;32mI (30014) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (31044) WATER_CTRL: pH=20.89[0m
+[0;32mI (31054) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (32084) WATER_CTRL: pH=20.89[0m
+[0;32mI (32094) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;33mW (32204) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (33124) WATER_CTRL: pH=15.93[0m
+[0;32mI (33134) WATER_CTRL: dist=163.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (34164) WATER_CTRL: pH=13.97[0m
+[0;32mI (34174) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (34624) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (35204) WATER_CTRL: pH=20.88[0m
+[0;32mI (35214) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (36244) WATER_CTRL: pH=20.89[0m
+[0;32mI (36254) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (37034) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (37284) WATER_CTRL: pH=20.89[0m
+[0;32mI (37294) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (38324) WATER_CTRL: pH=20.89[0m
+[0;32mI (38334) WATER_CTRL: dist=156.9 cm, level=0.0 cm, mode=1[0m
+[0;32mI (39364) WATER_CTRL: pH=20.89[0m
+[0;32mI (39374) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (39454) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (40404) WATER_CTRL: pH=16.26[0m
+[0;32mI (40414) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (41444) WATER_CTRL: pH=13.44[0m
+[0;32mI (41454) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (41874) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (42484) WATER_CTRL: pH=20.01[0m
+[0;32mI (42494) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (43524) WATER_CTRL: pH=20.89[0m
+[0;32mI (43534) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;33mW (44284) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (44564) WATER_CTRL: pH=20.89[0m
+[0;32mI (44574) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (45604) WATER_CTRL: pH=20.89[0m
+[0;32mI (45614) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (46644) WATER_CTRL: pH=20.89[0m
+[0;32mI (46654) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;33mW (46704) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (47684) WATER_CTRL: pH=20.89[0m
+[0;32mI (47694) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (48724) WATER_CTRL: pH=18.30[0m
+[0;32mI (48734) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;33mW (49124) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (49764) WATER_CTRL: pH=13.29[0m
+[0;32mI (49774) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (50804) WATER_CTRL: pH=16.22[0m
+[0;32mI (50814) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;33mW (51534) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (51844) WATER_CTRL: pH=20.89[0m
+[0;32mI (51854) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (52884) WATER_CTRL: pH=20.89[0m
+[0;32mI (52894) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (53924) WATER_CTRL: pH=20.89[0m
+[0;32mI (53934) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (53954) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (54974) WATER_CTRL: pH=20.89[0m
+[0;32mI (54984) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (56014) WATER_CTRL: pH=20.89[0m
+[0;32mI (56024) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (56374) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (57054) WATER_CTRL: pH=20.89[0m
+[0;32mI (57064) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (58094) WATER_CTRL: pH=20.89[0m
+[0;32mI (58104) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (58784) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (59134) WATER_CTRL: pH=20.52[0m
+[0;32mI (59144) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (60174) WATER_CTRL: pH=20.19[0m
+[0;32mI (60184) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (61204) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (61214) WATER_CTRL: pH=20.89[0m
+[0;32mI (61224) WATER_CTRL: dist=155.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (62254) WATER_CTRL: pH=20.89[0m
+[0;32mI (62264) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (63294) WATER_CTRL: pH=20.89[0m
+[0;32mI (63304) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (63624) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (64334) WATER_CTRL: pH=20.89[0m
+[0;32mI (64344) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (65374) WATER_CTRL: pH=18.88[0m
+[0;32mI (65384) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (66034) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (66414) WATER_CTRL: pH=20.61[0m
+[0;32mI (66424) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (67454) WATER_CTRL: pH=20.89[0m
+[0;32mI (67464) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;33mW (68454) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (68494) WATER_CTRL: pH=20.89[0m
+[0;32mI (68504) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (69534) WATER_CTRL: pH=20.89[0m
+[0;32mI (69544) WATER_CTRL: dist=184.3 cm, level=0.0 cm, mode=1[0m
+[0;32mI (70574) WATER_CTRL: pH=20.89[0m
+[0;32mI (70584) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (70864) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (71614) WATER_CTRL: pH=20.46[0m
+[0;32mI (71624) WATER_CTRL: dist=161.6 cm, level=0.0 cm, mode=1[0m
+[0;32mI (72654) WATER_CTRL: pH=19.91[0m
+[0;32mI (72664) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (73284) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (73694) WATER_CTRL: pH=20.89[0m
+[0;32mI (73704) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;32mI (74734) WATER_CTRL: pH=20.89[0m
+[0;32mI (74744) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
+[0;33mW (75704) WIFI_PORTAL: WiFi mat ket noi, reason=201 (AP not found), dang thu ket noi lai[0m
+[0;32mI (75774) WATER_CTRL: pH=20.89[0m
+[0;32mI (75784) WATER_CTRL: dist=161.8 cm, level=0.0 cm, mode=1[0m
+[0;32mI (76814) WATER_CTRL: pH=20.89[0m
+[0;32mI (76824) WATER_CTRL: dist=161.7 cm, level=0.0 cm, mode=1[0m
